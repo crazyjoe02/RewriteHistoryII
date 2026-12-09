@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}{% if is_postseason_game %}{{ season }} Postseason Game {{ game.game_number }}{% elif is_regular_season_game %}{{ game.away }} @ {{ game.home }} &ndash; {{ game.date }}{% else %}{{ season }} All-Star Game{% endif %}{% endblock %}
+{% block breadcrumb %}
+<div class="breadcrumb">
+<a href="{{ root }}index.html">Home</a> &rsaquo;
+<a href="{{ root }}years/{{ season }}.html">{{ season }} Season</a> &rsaquo;
+{% if is_postseason_game %}<a href="{{ root }}postseason/{{ season }}.html">Postseason</a> &rsaquo; Game {{ game.game_number }}
+{% elif is_regular_season_game %}<a href="{{ root }}teams/{{ game.home }}/{{ season }}.html">{{ game.home }}</a> Schedule &rsaquo; {{ game.date }}
+{% else %}All-Star Game{% endif %}
+</div>
+{% endblock %}
+{% block content %}
+<h1 class="page-title">{% if is_postseason_game %}{{ series.series_name }} &mdash; Game {{ game.game_number }}{% elif is_regular_season_game %}{{ game.away }} @ {{ game.home }}{% else %}{{ season }} All-Star Game{% endif %}</h1>
+<div class="subtitle">{{ game.subtitle }}{% if game.player_of_game %} &middot; Player of the Game: {{ game.player_of_game.player }} ({{ game.player_of_game.team }}) &mdash; {{ game.player_of_game.note }}{% endif %}</div>
+
+<div class="table-wrap">
+<table class="stats">
+    <thead>
+    <tr>
+        <th class="left">Team</th>
+        {% for inn in game.linescore.innings %}<th class="inn-col">{{ inn }}</th>{% endfor %}
+        <th class="rhe-col">R</th><th class="rhe-col">H</th><th class="rhe-col">E</th>
+    </tr>
+    </thead>
+    <tbody>
+    {% for row in game.linescore.rows %}
+    <tr>
+        <td class="left">{{ row.label }}</td>
+        {% for val in row.by_inning %}<td class="inn-col">{{ val if val is not none else 'x' }}</td>{% endfor %}
+        <td class="rhe-col">{{ row.R }}</td><td class="rhe-col">{{ row.H }}</td><td class="rhe-col">{{ row.E }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+
+<h2 class="section-title">Batting</h2>
+{% for lsrow in game.linescore.rows %}
+{% set teamcode = lsrow.team %}
+{% set b = game.batting[teamcode] %}
+<h3>{{ lsrow.label }}</h3>
+<div class="table-wrap">
+<table class="stats">
+    <thead>
+    <tr>
+        <th class="left">Player</th><th>Pos</th><th>AB</th><th>R</th><th>H</th><th>RBI</th>
+        <th>BB</th><th>SO</th><th>2B</th><th>3B</th><th>HR</th><th>SB</th><th>CS</th>
+    </tr>
+    </thead>
+    <tbody>
+    {% for p in b.rows %}
+    <tr>
+        <td class="left">{% if p.pid %}<a href="{{ root }}players/{{ p.pid }}.html">{{ p.player }}</a>{% else %}{{ p.player }}{% endif %}</td>
+        <td>{{ p.pos }}</td><td>{{ p.ab }}</td><td>{{ p.r }}</td><td>{{ p.h }}</td><td>{{ p.rbi }}</td>
+        <td>{{ p.bb }}</td><td>{{ p.so }}</td><td>{{ p['2b'] }}</td><td>{{ p['3b'] }}</td><td>{{ p.hr }}</td>
+        <td>{{ p.sb }}</td><td>{{ p.cs }}</td>
+    </tr>
+    {% endfor %}
+    <tr style="font-weight:bold; background:#eef2f7;">
+        <td class="left">Totals</td><td>&mdash;</td>
+        <td>{{ b.totals.ab }}</td><td>{{ b.totals.r }}</td><td>{{ b.totals.h }}</td><td>{{ b.totals.rbi }}</td>
+        <td>{{ b.totals.bb }}</td><td>{{ b.totals.so }}</td><td>{{ b.totals['2b'] }}</td><td>{{ b.totals['3b'] }}</td>
+        <td>{{ b.totals.hr }}</td><td>{{ b.totals.sb }}</td><td>{{ b.totals.cs }}</td>
+    </tr>
+    </tbody>
+</table>
+</div>
+<div class="standings-note">
+{% for label, text in b.footnotes.items() %}<strong>{{ label }}:</strong> {{ text }}<br>{% endfor %}
+</div>
+{% endfor %}
+
+<h2 class="section-title">Pitching</h2>
+{% for lsrow in game.linescore.rows %}
+{% set teamcode = lsrow.team %}
+{% set p = game.pitching[teamcode] %}
+<h3>{{ lsrow.label }}</h3>
+<div class="table-wrap">
+<table class="stats">
+    <thead>
+    <tr>
+        <th class="left">Player</th><th class="left">Dec</th><th>IP</th><th>H</th><th>R</th><th>ER</th>
+        <th>BB</th><th>SO</th><th>HR</th><th>ERA</th>
+    </tr>
+    </thead>
+    <tbody>
+    {% for row in p.rows %}
+    <tr>
+        <td class="left">{% if row.pid %}<a href="{{ root }}players/{{ row.pid }}.html">{{ row.player }}</a>{% else %}{{ row.player }}{% endif %}</td>
+        <td class="left">{{ row.decision }}</td>
+        <td>{{ row.ip }}</td><td>{{ row.h }}</td><td>{{ row.r }}</td><td>{{ row.er }}</td>
+        <td>{{ row.bb }}</td><td>{{ row.so }}</td><td>{{ row.hr }}</td><td>{{ row.era }}</td>
+    </tr>
+    {% endfor %}
+    <tr style="font-weight:bold; background:#eef2f7;">
+        <td class="left">Totals</td><td>&mdash;</td>
+        <td>{{ p.totals.ip }}</td><td>{{ p.totals.h }}</td><td>{{ p.totals.r }}</td><td>{{ p.totals.er }}</td>
+        <td>{{ p.totals.bb }}</td><td>{{ p.totals.so }}</td><td>{{ p.totals.hr }}</td><td>&mdash;</td>
+    </tr>
+    </tbody>
+</table>
+</div>
+{% endfor %}
+
+{% if game.playbyplay %}
+<h2 class="section-title">Play-by-Play</h2>
+{% for half in game.playbyplay %}
+<details class="pbp-inning">
+    <summary>{{ half.half }} {{ half.inning }} &mdash; {{ half.team }} batting</summary>
+    <ul>
+    {% for play in half.plays %}<li>{{ play }}</li>{% endfor %}
+    </ul>
+    {% if half.score_after %}
+    <table class="pbp-mini-score">
+        <tbody>
+        <tr><td class="left">{{ team_name_by_abbr.get(half.score_after.away.team, half.score_after.away.team) }}</td><td>{{ half.score_after.away.r }}</td><td>{{ half.score_after.away.h }}</td><td>{{ half.score_after.away.e }}</td></tr>
+        <tr><td class="left">{{ team_name_by_abbr.get(half.score_after.home.team, half.score_after.home.team) }}</td><td>{{ half.score_after.home.r }}</td><td>{{ half.score_after.home.h }}</td><td>{{ half.score_after.home.e }}</td></tr>
+        </tbody>
+    </table>
+    {% endif %}
+</details>
+{% endfor %}
+{% endif %}
+{% endblock %}

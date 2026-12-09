@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+{% if postseason %}
+<div class="champion-banner">
+    <svg class="champion-cup-icon" width="42" height="49" viewBox="0 0 60 70" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f4f4f7"/>
+                <stop offset="45%" stop-color="#c7c9d1"/>
+                <stop offset="55%" stop-color="#e8e9ee"/>
+                <stop offset="100%" stop-color="#9a9ca6"/>
+            </linearGradient>
+        </defs>
+        <path d="M12 6 h36 v10 c0 14 -8 22 -18 24 c-10 -2 -18 -10 -18 -24 z" fill="url(#cupGrad)" stroke="#6b6d78" stroke-width="1.2"/>
+        <path d="M12 10 c-9 0 -12 5 -12 11 c0 8 6 13 13 14" fill="none" stroke="#6b6d78" stroke-width="2.4"/>
+        <path d="M48 10 c9 0 12 5 12 11 c0 8 -6 13 -13 14" fill="none" stroke="#6b6d78" stroke-width="2.4"/>
+        <rect x="27" y="40" width="6" height="10" fill="url(#cupGrad)" stroke="#6b6d78" stroke-width="1"/>
+        <path d="M18 50 h24 l-3 8 h-18 z" fill="url(#cupGrad)" stroke="#6b6d78" stroke-width="1.2"/>
+        <rect x="14" y="58" width="32" height="6" rx="1.5" fill="url(#cupGrad)" stroke="#6b6d78" stroke-width="1.2"/>
+    </svg>
+    <div class="champion-banner-text">
+        Congratulations to {{ postseason.winner.owner }} and the {{ postseason.winner.team_name }} for winning the {{ postseason.season }}
+        <a href="{{ root }}postseason/{{ postseason.season }}.html">World's Championship Series</a>
+        in {{ postseason.games|length }} games over {{ postseason.loser.owner }}'s {{ postseason.loser.team_name }}.
+    </div>
+</div>
+{% endif %}
+{% if upcoming_draft %}
+<div class="standings-note"><strong>Offseason:</strong> the <a href="{{ root }}draft/{{ upcoming_draft }}.html">{{ upcoming_draft }} Rookie Draft</a> is underway &mdash; {{ upcoming_draft_picks }} picks so far.</div>
+{% endif %}
+{% if live_series %}
+<div class="standings-note"><strong>Now playing:</strong> the <a href="{{ root }}postseason/{{ live_series.season }}.html">{{ live_series.series_name }}</a> &mdash; {% for t in live_series.teams_list %}{{ t.team_name }} {{ live_series.wins[t.team] }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+{% endif %}
+<img class="masthead-image" src="{{ root }}static/masthead.jpg" alt="Rewrite History Reference">
+<div class="subtitle">Reimagined major league baseball history, {{ first_season }}&ndash;present. {% if is_live or is_preseason %}Currently rewriting the {{ latest_season }} season.{% else %}Currently through the {{ latest_season }} season.{% endif %}</div>
+
+<h2 class="section-title">{{ latest_season }} {% if is_preseason %}Standings{% elif is_live %}Standings{% else %}Final Standings{% endif %}</h2>
+<div class="league-columns">
+{% for lg_name, lg_code, teams in leagues %}
+<div>
+    {% if is_live %}
+    <h3>{{ lg_name }} Standings</h3>
+    <div class="table-wrap">
+    <table class="stats">
+        <thead><tr><th class="left">Team</th><th>W</th><th>L</th><th>PCT</th><th>GB</th><th>RS</th><th>RA</th><th>STRK</th><th>Home</th><th>Away</th><th>1-Run</th></tr></thead>
+        <tbody>
+        {% for t in teams %}
+        <tr>
+            <td class="left"><a href="{{ root }}teams/{{ t.TeamAbbr }}/{{ season }}.html">{{ t.TeamName }}</a></td>
+            <td>{{ t.W }}</td>
+            <td>{{ t.L }}</td>
+            <td>{{ '%.3f'|format(t.PCT) }}</td>
+            <td>{{ t.GB }}</td>
+            <td>{{ t.RS }}</td>
+            <td>{{ t.RA }}</td>
+            <td>{{ t.Streak }}</td>
+            <td>{{ t.Home }}</td>
+            <td>{{ t.Away }}</td>
+            <td>{{ t.OneRun }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    {% else %}
+    <h3>{{ lg_name }}</h3>
+    {% if is_preseason %}
+    <div class="table-wrap">
+    <table class="stats">
+        <thead><tr><th class="left">Team</th><th>W</th><th>L</th><th>PCT</th><th>GB</th></tr></thead>
+        <tbody>
+        {% for t in teams %}
+        <tr><td class="left"><a href="{{ root }}teams/{{ hub_abbr.get(t.Abbr, t.Abbr) }}/index.html">{{ t.FranchiseName }}</a></td>
+            <td>0</td><td>0</td><td>.000</td><td>-</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    {% else %}
+    <div class="table-wrap">
+    <table class="stats">
+        <thead><tr><th class="left">Team</th><th>W</th><th>L</th><th>PCT</th><th>GB</th></tr></thead>
+        <tbody>
+        {% for t in teams %}
+        <tr>
+            <td class="left"><a href="{{ root }}teams/{{ t.TeamAbbr }}/{{ season }}.html">{{ t.TeamName }}</a></td>
+            <td>{{ t.W }}</td><td>{{ t.L }}</td><td>{{ '%.3f'|format(t.PCT|float) }}</td><td>{{ t.GB }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    {% endif %}
+    {% endif %}
+</div>
+{% endfor %}
+</div>
+
+<h2 class="section-title">Franchises</h2>
+<div class="team-grid">
+{% for t in all_teams %}
+<div class="team-card">
+    <div class="team-bar" style="background: linear-gradient(90deg, {{ t.ColorPrimary }}, {{ t.ColorSecondary }});"></div>
+    <a href="{{ root }}teams/{{ hub_abbr.get(t.Abbr, t.Abbr) }}/index.html">{{ t.FranchiseName }}</a>
+    <div class="rec">{{ t.League }} &middot; {{ t.City }}</div>
+</div>
+{% endfor %}
+</div>
+
+{% endblock %}
