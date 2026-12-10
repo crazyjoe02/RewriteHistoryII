@@ -68,7 +68,7 @@
     {% if bio and bio.Born %}<p><strong>Born:</strong> {{ bio.Born }}{% if bio.BirthPlace %} in {{ bio.BirthPlace }}{% endif %}</p>{% endif %}
     {% if bio and bio.Died and x.died_visible %}<p><strong>Died:</strong> {{ bio.Died }}{% if bio.DeathPlace %} in {{ bio.DeathPlace }}{% endif %}</p>{% endif %}
     {% if x.debut %}<p><strong>League Debut:</strong> {{ x.debut.date_text }} (<a href="{{ root }}{{ x.debut.url }}">{{ x.debut.label }}, box score</a>){% if B and B|length %}{% set a0 = B[0].Age %}{% if a0 %} &bull; Age {{ a0 }}{% endif %}{% endif %}</p>{% endif %}
-    {% if not bio %}<p class="muted">Rewrite League prospect &mdash; a WhatIfSports-generated player with no real-world record.</p>{% endif %}
+    {% if not bio and is_generated %}<p class="muted">Rewrite League prospect &mdash; a WhatIfSports-generated player with no real-world record.</p>{% endif %}
     {% if allstar_count or awards_won %}
     <div class="badge-row">
     {% if allstar_count %}<span class="allstar-line">&#9733; {{ allstar_count }}&times; All-Star ({{ allstar_years|join(', ') }})</span>{% endif %}

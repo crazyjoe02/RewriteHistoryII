@@ -1,0 +1,2360 @@
+Season,Award,League,Pos,Player,WISTeam
+1919,MVP,NL,3B,Rogers Hornsby,Boston Braves
+1919,MVP,AL,OF,Bobby Veach,Boston Red Sox
+1919,CY,NL,P,Jim Shaw,Boston Braves
+1919,CY,AL,P,Walter Johnson,Cleveland Indians 1919
+1919,ROY,NL,1B,Jim Adcock,Boston Braves
+1919,ROY,AL,P,Geoffrey Ertel,Boston Red Sox
+1919,FM,NL,P,Dolf Luque,Cincinnati Reds '19
+1919,FM,AL,P,Ray Caldwell,Boston Red Sox
+1919,SS,NL,P,Jim Bagby Sr.,Pittsburgh Pirates '19
+1919,SS,NL,C,Hank Severeid,Cincinnati Reds '19
+1919,SS,NL,1B,George Sisler,Boston Braves
+1919,SS,NL,2B,Rogers Hornsby,Boston Braves
+1919,SS,NL,3B,Heinie Groh,Cincinnati Reds '19
+1919,SS,NL,SS,Rabbit Maranville,Boston Braves
+1919,SS,NL,LF,Nemo Leibold,New York Giants
+1919,SS,NL,CF,Ross Youngs,New York Giants
+1919,SS,NL,RF,Hy Myers,Cincinnati Reds '19
+1919,SS,AL,P,Carl Mays,Boston Red Sox
+1919,SS,AL,C,Wally Schang,Philadelphia Athletics
+1919,SS,AL,1B,Joe Judge,Boston Red Sox
+1919,SS,AL,2B,Del Pratt,Boston Red Sox
+1919,SS,AL,3B,Larry Gardner,Cleveland Indians 1919
+1919,SS,AL,SS,Ray Chapman,Cleveland Indians 1919
+1919,SS,AL,LF,Babe Ruth,New York Yankees
+1919,SS,AL,CF,Ty Cobb,Philadelphia Athletics
+1919,SS,AL,RF,Baby Doll Jacobson,Philadelphia Athletics
+1919,GG,NL,P,Lee Meadows,Philadelphia Phillies '19
+1919,GG,NL,C,Hank Severeid,Cincinnati Reds '19
+1919,GG,NL,1B,Walter Holke,New York Giants
+1919,GG,NL,2B,Rogers Hornsby,Boston Braves
+1919,GG,NL,3B,Heinie Groh,Cincinnati Reds '19
+1919,GG,NL,SS,Art Fletcher,New York Giants
+1919,GG,NL,LF,George Burns,Cincinnati Reds '19
+1919,GG,NL,CF,Carson Bigbee,Pittsburgh Pirates '19
+1919,GG,NL,RF,Hy Myers,Cincinnati Reds '19
+1919,GG,AL,P,Hooks Dauss,Detroit Tigers
+1919,GG,AL,C,Eddie Ainsmith,Cleveland Indians 1919
+1919,GG,AL,1B,Wally Pipp,Detroit Tigers
+1919,GG,AL,2B,Del Pratt,Boston Red Sox
+1919,GG,AL,3B,Frank Baker,New York Yankees
+1919,GG,AL,SS,Roger Peckinpaugh,Chicago White Sox
+1919,GG,AL,LF,Edd Roush,Chicago White Sox
+1919,GG,AL,CF,Tris Speaker,Boston Red Sox
+1919,GG,AL,RF,Harry Hooper,Chicago White Sox
+1920,MVP,NL,1B,George Sisler,Boston Braves
+1920,MVP,AL,OF,Babe Ruth,New York Yankees
+1920,CY,NL,P,Art Nehf,Boston Braves
+1920,CY,AL,P,Red Faber,Chicago White Sox
+1920,ROY,NL,P,Joshua Lachmann,Boston Braves
+1920,ROY,AL,SS,Douglass Crain,Boston Red Sox
+1920,FM,NL,P,Rube Marquard,Boston Braves
+1920,FM,AL,P,Herb Pennock,Philadelphia Athletics
+1920,SS,NL,P,Jim Bagby Sr.,Pittsburgh Pirates '20
+1920,SS,NL,C,Cy Perkins,Boston Braves
+1920,SS,NL,1B,George Sisler,Boston Braves
+1920,SS,NL,2B,Rogers Hornsby,Boston Braves
+1920,SS,NL,3B,Ed Konetchy,1920 St. Louis Cardinals
+1920,SS,NL,SS,Dave Bancroft,Philadelphia Phillies '20
+1920,SS,NL,LF,Casey Stengel,Pittsburgh Pirates '20
+1920,SS,NL,CF,Ross Youngs,New York Giants
+1920,SS,NL,RF,Elmer Smith,Philadelphia Phillies '20
+1920,SS,AL,P,Dixie Davis,Chicago White Sox
+1920,SS,AL,C,Wally Schang,Philadelphia Athletics
+1920,SS,AL,1B,Joe Judge,Boston Red Sox
+1920,SS,AL,2B,Eddie Collins,Chicago White Sox
+1920,SS,AL,3B,Buck Weaver,Chicago White Sox
+1920,SS,AL,SS,Donie Bush,Detroit Tigers
+1920,SS,AL,LF,Babe Ruth,New York Yankees
+1920,SS,AL,CF,Baby Doll Jacobson,Philadelphia Athletics
+1920,SS,AL,RF,Edd Roush,Chicago White Sox
+1920,GG,NL,P,Bill Hubbell,1920 St. Louis Cardinals
+1920,GG,NL,C,Patsy Gharrity,Philadelphia Phillies '20
+1920,GG,NL,1B,George Kelly,Pittsburgh Pirates '20
+1920,GG,NL,2B,Morrie Rath,Cincinnati Reds '20
+1920,GG,NL,3B,Frankie Frisch,New York Giants
+1920,GG,NL,SS,Dave Bancroft,Philadelphia Phillies '20
+1920,GG,NL,LF,Tris Speaker,Cincinnati Reds '20
+1920,GG,NL,CF,Cy Williams,Philadelphia Phillies '20
+1920,GG,NL,RF,Pat Duncan,Pittsburgh Pirates '20
+1920,GG,AL,P,Dana Fillingim,Philadelphia Athletics
+1920,GG,AL,C,Steve O'Neill,Boston Red Sox
+1920,GG,AL,1B,Wally Pipp,Detroit Tigers
+1920,GG,AL,2B,Eddie Collins,Chicago White Sox
+1920,GG,AL,3B,Aaron Ward,New York Yankees
+1920,GG,AL,SS,Douglass Crain,Boston Red Sox
+1920,GG,AL,LF,Zack Wheat,Philadelphia Athletics
+1920,GG,AL,CF,Sam Rice,1920 Cleveland Indians
+1920,GG,AL,RF,Billy Southworth,1920 Cleveland Indians
+1921,MVP,NL,OF,Bobby Veach,1921 St. Louis Cardinals
+1921,MVP,AL,OF,Babe Ruth,New York Yankees
+1921,CY,NL,P,Pete Donohue,Cincinnati Reds
+1921,CY,AL,P,George Mogridge,New York Yankees
+1921,ROY,NL,2B,Chris Candella,Boston Braves
+1921,ROY,AL,P,Jacob Wanamaker,New York Yankees
+1921,FM,NL,P,Jesse Barnes,Boston Braves
+1921,FM,AL,P,Lefty York,Philadelphia A's
+1921,SS,NL,P,Pete Alexander,1921 St. Louis Cardinals
+1921,SS,NL,C,Hank Severeid,Cincinnati Reds
+1921,SS,NL,1B,George Sisler,Boston Braves
+1921,SS,NL,2B,Rogers Hornsby,Boston Braves
+1921,SS,NL,3B,Jack Fournier,1921 St. Louis Cardinals
+1921,SS,NL,SS,Dave Bancroft,Philadelphia Phillies '21
+1921,SS,NL,LF,Austin McHenry,1921 St. Louis Cardinals
+1921,SS,NL,CF,Bobby Veach,1921 St. Louis Cardinals
+1921,SS,NL,RF,Irish Meusel,Philadelphia Phillies '21
+1921,SS,AL,P,Dutch Ruether,New York Yankees
+1921,SS,AL,C,Wally Schang,Philadelphia A's
+1921,SS,AL,1B,Babe Ruth,New York Yankees
+1921,SS,AL,2B,Del Pratt,Boston Red Sox
+1921,SS,AL,3B,Larry Gardner,Cleveland Indians
+1921,SS,AL,SS,Joe Sewell,Cleveland Indians
+1921,SS,AL,LF,Zack Wheat,Philadelphia A's
+1921,SS,AL,CF,Ty Cobb,Philadelphia A's
+1921,SS,AL,RF,Harry Heilmann,Detroit Tigers
+1921,GG,NL,P,Art Nehf,Boston Braves
+1921,GG,NL,C,Walter Schmidt,Pittsburgh Pirates '21
+1921,GG,NL,1B,George Kelly,Pittsburgh Pirates '21
+1921,GG,NL,2B,Frankie Frisch,New York Giants
+1921,GG,NL,3B,Jimmy Johnston,New York Giants
+1921,GG,NL,SS,Dave Bancroft,Philadelphia Phillies '21
+1921,GG,NL,LF,Tris Speaker,Cincinnati Reds
+1921,GG,NL,CF,Max Carey,Pittsburgh Pirates '21
+1921,GG,NL,RF,Carson Bigbee,Pittsburgh Pirates '21
+1921,GG,AL,P,Eddie Rommel,Philadelphia A's
+1921,GG,AL,C,Johnny Bassler,Cleveland Indians
+1921,GG,AL,1B,Wally Pipp,Detroit Tigers
+1921,GG,AL,2B,Eddie Collins,Chicago White Sox
+1921,GG,AL,3B,Aaron Ward,New York Yankees
+1921,GG,AL,SS,Everett Scott,Boston Red Sox
+1921,GG,AL,LF,Mike Menosky,Detroit Tigers
+1921,GG,AL,CF,Edd Roush,Chicago White Sox
+1921,GG,AL,RF,Baby Doll Jacobson,Philadelphia A's
+1922,MVP,NL,2B,Rogers Hornsby,Boston Braves
+1922,MVP,AL,OF,Ty Cobb,Philadelphia A's
+1922,CY,NL,P,Pete Donohue,Cincinnati Reds '22
+1922,CY,AL,P,Red Faber,Chicago Black Sox
+1922,ROY,NL,1B,Randal Grichuk,1922 St. Louis Cardinals
+1922,ROY,AL,C,Boyd Grieme,New York Yankees
+1922,FM,NL,P,Hub Pruett,Philadelphia Phillies '22
+1922,FM,AL,P,Dana Fillingim,Philadelphia A's
+1922,SS,NL,P,Art Nehf,Boston Braves
+1922,SS,NL,C,Butch Henline,Philadelphia Phillies '22
+1922,SS,NL,1B,George Sisler,Boston Braves
+1922,SS,NL,2B,Rogers Hornsby,Boston Braves
+1922,SS,NL,3B,Frankie Frisch,New York Giants
+1922,SS,NL,SS,Dave Bancroft,Philadelphia Phillies '22
+1922,SS,NL,LF,Irish Meusel,Philadelphia Phillies '22
+1922,SS,NL,CF,Cy Williams,Philadelphia Phillies '22
+1922,SS,NL,RF,Ken Williams,Cincinnati Reds '22
+1922,SS,AL,P,Elam Vangilder,Detroit Tigers
+1922,SS,AL,C,Wally Schang,Philadelphia A's
+1922,SS,AL,1B,Lu Blue,Chicago Black Sox
+1922,SS,AL,2B,Eddie Collins,Chicago Black Sox
+1922,SS,AL,3B,Jimmy Dykes,Philadelphia A's
+1922,SS,AL,SS,Charlie Hollocher,New York Yankees
+1922,SS,AL,LF,Bob Meusel,New York Yankees
+1922,SS,AL,CF,Ty Cobb,Philadelphia A's
+1922,SS,AL,RF,Harry Heilmann,Detroit Tigers
+1922,GG,NL,P,Carl Mays,Philadelphia Phillies '22
+1922,GG,NL,C,Butch Henline,Philadelphia Phillies '22
+1922,GG,NL,1B,George Kelly,Pittsburgh Pirates 1923
+1922,GG,NL,2B,Jimmy Johnston,New York Giants
+1922,GG,NL,3B,Walter Barbare,Pittsburgh Pirates 1923
+1922,GG,NL,SS,Dave Bancroft,Philadelphia Phillies '22
+1922,GG,NL,LF,Tris Speaker,Cincinnati Reds '22
+1922,GG,NL,CF,Max Carey,Pittsburgh Pirates 1923
+1922,GG,NL,RF,Ken Williams,Cincinnati Reds '22
+1922,GG,AL,P,Herb Pennock,Philadelphia A's
+1922,GG,AL,C,Steve O'Neill,Boston Red Sox
+1922,GG,AL,1B,Wally Pipp,Detroit Tigers
+1922,GG,AL,2B,Frank Parkinson,Cleveland Indians
+1922,GG,AL,3B,Bob Jones,Boston Red Sox
+1922,GG,AL,SS,Everett Scott,Boston Red Sox
+1922,GG,AL,LF,Shano Collins,Boston Red Sox
+1922,GG,AL,CF,Sam Rice,Cleveland Indians
+1922,GG,AL,RF,Bing Miller,Philadelphia A's
+1923,MVP,NL,OF,Babe Ruth,Cincinnati Reds '23
+1923,MVP,AL,OF,Harry Heilmann,Detroit Tigers
+1923,CY,NL,P,Dave Danforth,Cincinnati Reds '23
+1923,CY,AL,P,Dolf Luque,New York Yankees
+1923,ROY,NL,OF,Blake Maupin,Boston Braves
+1923,ROY,AL,SS,Antwan Razzano,New York Yankees
+1923,FM,NL,P,Clyde Barfoot,Cincinnati Reds '23
+1923,FM,AL,P,Johnny Cooney,New York Yankees
+1923,SS,NL,P,Lee Meadows,Philadelphia Phillies '23
+1923,SS,NL,C,Bob O'Farrell,1923 St. Louis Cardinals
+1923,SS,NL,1B,Jim Bottomley,Cincinnati Reds '23
+1923,SS,NL,2B,Frankie Frisch,New York Giants
+1923,SS,NL,3B,Pie Traynor,Pittsburgh Pirates '23
+1923,SS,NL,SS,Jimmy Johnston,New York Giants
+1923,SS,NL,LF,Babe Ruth,Cincinnati Reds '23
+1923,SS,NL,CF,Ken Williams,Cincinnati Reds '23
+1923,SS,NL,RF,Tris Speaker,Cincinnati Reds '23
+1923,SS,AL,P,Jack Bentley,Cleveland Indians
+1923,SS,AL,C,Bubbles Hargrave,New York Yankees
+1923,SS,AL,1B,Charlie Grimm,Philadelphia Athletics
+1923,SS,AL,2B,Eddie Collins,Chicago Black Sox
+1923,SS,AL,3B,Willie Kamm,Cleveland Indians
+1923,SS,AL,SS,Joe Sewell,Cleveland Indians
+1923,SS,AL,LF,Harry Heilmann,Detroit Tigers
+1923,SS,AL,CF,Charlie Jamieson,Cleveland Indians
+1923,SS,AL,RF,Goose Goslin,Detroit Tigers
+1923,GG,NL,P,Burleigh Grimes,Pittsburgh Pirates '23
+1923,GG,NL,C,Hank Severeid,Cincinnati Reds '23
+1923,GG,NL,1B,George Kelly,Pittsburgh Pirates '23
+1923,GG,NL,2B,Sam Bohne,Cincinnati Reds '23
+1923,GG,NL,3B,Homer Ezzell,Boston Braves
+1923,GG,NL,SS,Jimmy Johnston,New York Giants
+1923,GG,NL,LF,Babe Ruth,Cincinnati Reds '23
+1923,GG,NL,CF,Max Carey,Pittsburgh Pirates '23
+1923,GG,NL,RF,Tris Speaker,Cincinnati Reds '23
+1923,GG,AL,P,Howard Ehmke,Detroit Tigers
+1923,GG,AL,C,Johnny Bassler,Cleveland Indians
+1923,GG,AL,1B,Lu Blue,Chicago Black Sox
+1923,GG,AL,2B,Aaron Ward,New York Yankees
+1923,GG,AL,3B,Norm McMillan,New York Yankees
+1923,GG,AL,SS,Heinie Sand,Boston Red Sox
+1923,GG,AL,LF,Frank Welch,Boston Red Sox
+1923,GG,AL,CF,Jigger Statz,Detroit Tigers
+1923,GG,AL,RF,Edd Roush,Chicago Black Sox
+1924,MVP,NL,OF,Babe Ruth,Cincinnati Reds '24
+1924,MVP,AL,OF,Zack Wheat,Philadelphia Athletics
+1924,CY,NL,P,Johnny Morrison,Pittsburgh Pirates 24
+1924,CY,AL,P,Dazzy Vance,New York Yankees
+1924,ROY,NL,P,Trinity Heller,Boston Braves
+1924,ROY,AL,C,Sparky Weber,New York Yankees
+1924,FM,NL,P,Claude Jonnard,New York Giants
+1924,FM,AL,P,Johnny Cooney,New York Yankees
+1924,SS,NL,P,Carl Mays,Philadelphia Phillies '24
+1924,SS,NL,C,Hank Severeid,Cincinnati Reds '24
+1924,SS,NL,1B,George Kelly,Pittsburgh Pirates 24
+1924,SS,NL,2B,Rogers Hornsby,Boston Braves
+1924,SS,NL,3B,Pie Traynor,Pittsburgh Pirates 24
+1924,SS,NL,SS,Glenn Wright,Pittsburgh Pirates 24
+1924,SS,NL,LF,Babe Ruth,Cincinnati Reds '24
+1924,SS,NL,CF,Cy Williams,Philadelphia Phillies '24
+1924,SS,NL,RF,Tris Speaker,Cincinnati Reds '24
+1924,SS,AL,P,Joe Shaute,Cleveland Indians
+1924,SS,AL,C,Johnny Bassler,Cleveland Indians
+1924,SS,AL,1B,Wally Pipp,Detroit Tigers 24
+1924,SS,AL,2B,Eddie Collins,Chicago Black Sox
+1924,SS,AL,3B,Joe Dugan,Philadelphia Athletics
+1924,SS,AL,SS,Topper Rigney,Detroit Tigers 24
+1924,SS,AL,LF,Zack Wheat,Philadelphia Athletics
+1924,SS,AL,CF,Goose Goslin,Detroit Tigers 24
+1924,SS,AL,RF,Harry Heilmann,Detroit Tigers 24
+1924,GG,NL,P,Carl Mays,Philadelphia Phillies '24
+1924,GG,NL,C,Mike Gonzalez,Pittsburgh Pirates 24
+1924,GG,NL,1B,George Kelly,Pittsburgh Pirates 24
+1924,GG,NL,2B,Frankie Frisch,New York Giants
+1924,GG,NL,3B,Pie Traynor,Pittsburgh Pirates 24
+1924,GG,NL,SS,Glenn Wright,Pittsburgh Pirates 24
+1924,GG,NL,LF,Babe Ruth,Cincinnati Reds '24
+1924,GG,NL,CF,Ira Flagstead,Boston Braves
+1924,GG,NL,RF,Tris Speaker,Cincinnati Reds '24
+1924,GG,AL,P,Sherry Smith,Detroit Tigers 24
+1924,GG,AL,C,Muddy Ruel,Chicago Black Sox
+1924,GG,AL,1B,Charlie Grimm,Philadelphia Athletics
+1924,GG,AL,2B,Marty McManus,Boston Red Sox
+1924,GG,AL,3B,Babe Pinelli,Boston Red Sox
+1924,GG,AL,SS,Charlie Hollocher,New York Yankees
+1924,GG,AL,LF,Charlie Jamieson,Cleveland Indians
+1924,GG,AL,CF,Al Simmons,Boston Red Sox
+1924,GG,AL,RF,Whitey Witt,New York Yankees
+1925,MVP,NL,OF,Kiki Cuyler,Pittsburgh Pirates '25
+1925,MVP,AL,OF,Al Simmons,Boston Red Sox
+1925,CY,NL,P,Pete Donohue,Cincinnati Reds '25
+1925,CY,AL,P,Dolf Luque,New York Yankees
+1925,ROY,NL,3B,Billy Bruton,Boston Braves
+1925,ROY,AL,P,Ryan Herm,Chicago White Sox
+1925,FM,NL,P,Stan Baumgartner,New York Giants
+1925,FM,AL,P,Percy Jones,Cleveland Indians
+1925,SS,NL,P,Pete Donohue,Cincinnati Reds '25
+1925,SS,NL,C,Gabby Hartnett,New York Giants
+1925,SS,NL,1B,Jim Bottomley,Cincinnati Reds '25
+1925,SS,NL,2B,Frankie Frisch,New York Giants
+1925,SS,NL,3B,Pie Traynor,Pittsburgh Pirates '25
+1925,SS,NL,SS,Glenn Wright,Pittsburgh Pirates '25
+1925,SS,NL,LF,Ty Cobb,1925 St. Louis Cardinals
+1925,SS,NL,CF,Max Carey,Pittsburgh Pirates '25
+1925,SS,NL,RF,Kiki Cuyler,Pittsburgh Pirates '25
+1925,SS,AL,P,Walter Johnson,Cleveland Indians
+1925,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1925,SS,AL,1B,Phil Todt,Boston Red Sox
+1925,SS,AL,2B,Marty McManus,Boston Red Sox
+1925,SS,AL,3B,Jimmy Dykes,Philadelphia Athletics
+1925,SS,AL,SS,Joe Sewell,Cleveland Indians
+1925,SS,AL,LF,Al Simmons,Boston Red Sox
+1925,SS,AL,CF,Goose Goslin,Detroit Tigers '25
+1925,SS,AL,RF,Harry Heilmann,Detroit Tigers '25
+1925,GG,NL,P,Burleigh Grimes,Pittsburgh Pirates '25
+1925,GG,NL,C,Gabby Hartnett,New York Giants
+1925,GG,NL,1B,Jim Bottomley,Cincinnati Reds '25
+1925,GG,NL,2B,Hughie Critz,Boston Braves
+1925,GG,NL,3B,Pie Traynor,Pittsburgh Pirates '25
+1925,GG,NL,SS,Dave Bancroft,Philadelphia Phillies '25
+1925,GG,NL,LF,Ty Cobb,1925 St. Louis Cardinals
+1925,GG,NL,CF,Johnny Mostil,Cincinnati Reds '25
+1925,GG,NL,RF,Gus Felix,Boston Braves
+1925,GG,AL,P,Sloppy Thurston,Chicago White Sox
+1925,GG,AL,C,Johnny Bassler,Cleveland Indians
+1925,GG,AL,1B,Earl Sheely,Cleveland Indians
+1925,GG,AL,2B,Marty McManus,Boston Red Sox
+1925,GG,AL,3B,Jimmy Dykes,Philadelphia Athletics
+1925,GG,AL,SS,Ike Davis,Chicago White Sox
+1925,GG,AL,LF,Al Simmons,Boston Red Sox
+1925,GG,AL,CF,Mandy Brooks,Boston Red Sox
+1925,GG,AL,RF,Curt Walker,New York Yankees
+1926,MVP,NL,OF,Babe Ruth,Cincinnati Reds '26
+1926,MVP,AL,OF,Al Simmons,Boston Red Sox
+1926,CY,NL,P,Pete Donohue,Cincinnati Reds '26
+1926,CY,AL,P,George Uhle,Detroit Tigers '26
+1926,ROY,NL,P,Tyler Lyons,1926 St. Louis Cardinals
+1926,ROY,AL,P,Brandon Fangman,Chicago White Sox(26)
+1926,FM,NL,P,Hi Bell,New York Giants
+1926,FM,AL,P,Firpo Marberry,Detroit Tigers '26
+1926,SS,NL,P,Pete Donohue,Cincinnati Reds '26
+1926,SS,NL,1B,Jim Bottomley,Cincinnati Reds '26
+1926,SS,NL,2B,Rogers Hornsby,Cincinnati Reds '26
+1926,SS,NL,3B,Les Bell,1926 St. Louis Cardinals
+1926,SS,NL,SS,Dave Bancroft,Philadelphia Phillies '26
+1926,SS,NL,LF,Babe Ruth,Cincinnati Reds '26
+1926,SS,NL,CF,Hack Wilson,Philadelphia Phillies '26
+1926,SS,NL,RF,Tris Speaker,Cincinnati Reds '26
+1926,SS,AL,P,George Uhle,Detroit Tigers '26
+1926,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1926,SS,AL,1B,Lou Gehrig,New York Yankees
+1926,SS,AL,2B,Tony Lazzeri,New York Yankees
+1926,SS,AL,3B,Willie Kamm,Cleveland Indians
+1926,SS,AL,SS,Joe Sewell,Cleveland Indians
+1926,SS,AL,LF,Al Simmons,Boston Red Sox
+1926,SS,AL,CF,Goose Goslin,Detroit Tigers '26
+1926,SS,AL,RF,Harry Heilmann,Detroit Tigers '26
+1926,GG,NL,P,Ted Lyons,Cincinnati Reds '26
+1926,GG,NL,C,Gabby Hartnett,New York Giants
+1926,GG,NL,1B,Jim Bottomley,Cincinnati Reds '26
+1926,GG,NL,2B,Hughie Critz,Boston Braves
+1926,GG,NL,3B,Chuck Dressen,Cincinnati Reds '26
+1926,GG,NL,SS,Dave Bancroft,Philadelphia Phillies '26
+1926,GG,NL,LF,Jack Smith,New York Giants
+1926,GG,NL,CF,Johnny Mostil,Cincinnati Reds '26
+1926,GG,NL,RF,Tris Speaker,Cincinnati Reds '26
+1926,GG,AL,P,Howard Ehmke,Detroit Tigers '26
+1926,GG,AL,C,Zack Taylor,Boston Red Sox
+1926,GG,AL,1B,Phil Todt,Boston Red Sox
+1926,GG,AL,2B,Ski Melillo,Boston Red Sox
+1926,GG,AL,3B,Willie Kamm,Cleveland Indians
+1926,GG,AL,SS,Topper Rigney,Detroit Tigers '26
+1926,GG,AL,LF,Al Simmons,Boston Red Sox
+1926,GG,AL,CF,Goose Goslin,Detroit Tigers '26
+1926,GG,AL,RF,Earle Combs,New York Yankees
+1927,MVP,NL,OF,Babe Ruth,Cincinnati Reds '27
+1927,MVP,AL,1B,Lou Gehrig,New York Yankees
+1927,CY,NL,P,Ted Lyons,Cincinnati Reds '27
+1927,CY,AL,P,Dazzy Vance,New York Yankees
+1927,ROY,NL,P,Juan Azbill,Boston Braves
+1927,ROY,AL,OF,Whit Hancock,Chicago White Sox(27)
+1927,FM,NL,P,George Mogridge,New York Giants
+1927,FM,AL,P,Garland Braxton,New York Yankees
+1927,SS,NL,P,Red Lucas,Boston Braves
+1927,SS,NL,C,Gabby Hartnett,New York Giants
+1927,SS,NL,1B,Jim Bottomley,Cincinnati Reds '27
+1927,SS,NL,2B,Rogers Hornsby,Cincinnati Reds '27
+1927,SS,NL,3B,Pie Traynor,Pittsburgh Pirates '27
+1927,SS,NL,SS,Travis Jackson,New York Giants
+1927,SS,NL,LF,Babe Ruth,Cincinnati Reds '27
+1927,SS,NL,CF,Hack Wilson,Philadelphia Phillies '27
+1927,SS,NL,RF,Lloyd Waner,Boston Braves
+1927,SS,AL,P,Milt Gaston,Philadelphia Athletics
+1927,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1927,SS,AL,1B,Lou Gehrig,New York Yankees
+1927,SS,AL,2B,Charlie Gehringer,Detroit Tigers '27
+1927,SS,AL,3B,Tony Lazzeri,New York Yankees
+1927,SS,AL,SS,Joe Sewell,Cleveland Indians
+1927,SS,AL,LF,Harry Heilmann,Detroit Tigers '27
+1927,SS,AL,CF,Earle Combs,New York Yankees
+1927,SS,AL,RF,Goose Goslin,Detroit Tigers '27
+1927,GG,NL,P,Ownie Carroll,1927 St. Louis Cardinals
+1927,GG,NL,C,Zack Taylor,Philadelphia Phillies '27
+1927,GG,NL,1B,Bill Terry,New York Giants
+1927,GG,NL,2B,Frankie Frisch,New York Giants
+1927,GG,NL,3B,Pie Traynor,Pittsburgh Pirates '27
+1927,GG,NL,SS,Travis Jackson,New York Giants
+1927,GG,NL,LF,Babe Ruth,Cincinnati Reds '27
+1927,GG,NL,CF,Jigger Statz,New York Giants
+1927,GG,NL,RF,Lloyd Waner,Boston Braves
+1927,GG,AL,P,Wilcy Moore,New York Yankees
+1927,GG,AL,C,Luke Sewell,Cleveland Indians
+1927,GG,AL,1B,Lou Gehrig,New York Yankees
+1927,GG,AL,2B,Charlie Gehringer,Detroit Tigers '27
+1927,GG,AL,3B,Ossie Bluege,Boston Red Sox
+1927,GG,AL,SS,Mark Koenig,Detroit Tigers '27
+1927,GG,AL,LF,Bibb Falk,Chicago White Sox(27)
+1927,GG,AL,CF,Alex Metzler,Philadelphia Athletics
+1927,GG,AL,RF,Goose Goslin,Detroit Tigers '27
+1928,MVP,NL,OF,Babe Ruth,Cincinnati Reds '28
+1928,MVP,AL,1B,Lou Gehrig,New York Yankees
+1928,CY,NL,P,Carl Hubbell,New York Giants
+1928,CY,AL,P,Lefty Grove,Boston Red Sox
+1928,ROY,NL,P,Dallas Plummer,New York Giants
+1928,ROY,AL,C,Andres Richard,Boston Red Sox
+1928,FM,NL,P,Carl Hubbell,New York Giants
+1928,FM,AL,P,Garland Braxton,New York Yankees
+1928,SS,NL,P,Burleigh Grimes,Pittsburgh Pirates '28
+1928,SS,NL,C,Shanty Hogan,New York Giants
+1928,SS,NL,1B,Jim Bottomley,Cincinnati Reds '28
+1928,SS,NL,2B,Rogers Hornsby,Cincinnati Reds '28
+1928,SS,NL,3B,Freddy Lindstrom,New York Giants
+1928,SS,NL,SS,Travis Jackson,New York Giants
+1928,SS,NL,LF,Babe Ruth,Cincinnati Reds '28
+1928,SS,NL,CF,Kiki Cuyler,Pittsburgh Pirates '28
+1928,SS,NL,RF,Chick Hafey,1928 St. Louis Cardinals
+1928,SS,AL,P,George Uhle,Detroit Tigers 28
+1928,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1928,SS,AL,1B,Lou Gehrig,New York Yankees
+1928,SS,AL,2B,Buddy Myer,Boston Red Sox
+1928,SS,AL,3B,Willie Kamm,Cleveland Indians
+1928,SS,AL,SS,Joe Sewell,Cleveland Indians
+1928,SS,AL,LF,Al Simmons,Boston Red Sox
+1928,SS,AL,CF,Heinie Manush,Boston Red Sox
+1928,SS,AL,RF,Goose Goslin,Detroit Tigers 28
+1928,GG,NL,P,Joe Genewich,Boston Braves(28)
+1928,GG,NL,C,Zack Taylor,Philadelphia Phillies '28
+1928,GG,NL,1B,Bill Terry,New York Giants
+1928,GG,NL,2B,Frankie Frisch,New York Giants
+1928,GG,NL,3B,Pie Traynor,Pittsburgh Pirates '28
+1928,GG,NL,SS,Travis Jackson,New York Giants
+1928,GG,NL,LF,Paul Waner,Boston Braves(28)
+1928,GG,NL,CF,Taylor Douthit,Cincinnati Reds '28
+1928,GG,NL,RF,Lance Richbourg,Boston Braves(28)
+1928,GG,AL,P,George Blaeholder,Philadelphia Athletics
+1928,GG,AL,C,Luke Sewell,Cleveland Indians
+1928,GG,AL,1B,Lu Blue,Chicago White Sox (28)
+1928,GG,AL,2B,Charlie Gehringer,Detroit Tigers 28
+1928,GG,AL,3B,Sammy Hale,Detroit Tigers 28
+1928,GG,AL,SS,Doc Farrell,New York Yankees
+1928,GG,AL,LF,Bing Miller,Philadelphia Athletics
+1928,GG,AL,CF,Harry Rice,New York Yankees
+1928,GG,AL,RF,Fred Schulte,Boston Red Sox
+1929,MVP,NL,OF,Johnny Frederick,Brooklyn Dodgers
+1929,MVP,AL,OF,Al Simmons,Boston Red Sox
+1929,CY,NL,P,Ben Cantwell,Brooklyn Dodgers
+1929,CY,AL,P,Bump Hadley,New York Yankees
+1929,ROY,NL,P,Fritz Topper,Boston Braves(29)
+1929,ROY,AL,3B,Jesus Nabb,Chicago White Sox(29)
+1929,FM,NL,P,Heinie Meine,Pittsburgh Pirates '29
+1929,FM,AL,P,Fred Heimach,Philadelphia Athletics
+1929,SS,NL,P,Burleigh Grimes,Pittsburgh Pirates '29
+1929,SS,NL,1B,Bill Terry,Brooklyn Dodgers
+1929,SS,NL,2B,Rogers Hornsby,Cincinnati Reds '29
+1929,SS,NL,3B,Jimmie Foxx,Philadelphia Phillies '29
+1929,SS,NL,SS,Travis Jackson,Brooklyn Dodgers
+1929,SS,NL,LF,Babe Ruth,Cincinnati Reds '29
+1929,SS,NL,CF,Hack Wilson,Philadelphia Phillies '29
+1929,SS,NL,RF,Chick Hafey,1929 St. Louis Cardinals
+1929,SS,AL,P,George Uhle,Detroit Tigers '29
+1929,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1929,SS,AL,1B,Dale Alexander,Detroit Tigers '29
+1929,SS,AL,2B,Charlie Gehringer,Detroit Tigers '29
+1929,SS,AL,3B,Marty McManus,New York Yankees
+1929,SS,AL,SS,Red Kress,Chicago White Sox(29)
+1929,SS,AL,LF,Lefty O'Doul,Boston Red Sox
+1929,SS,AL,CF,Earl Averill,Detroit Tigers '29
+1929,SS,AL,RF,Al Simmons,Boston Red Sox
+1929,GG,NL,P,Freddie Fitzsimmons,Brooklyn Dodgers
+1929,GG,NL,C,Walt Lerian,Boston Braves(29)
+1929,GG,NL,1B,George Kelly,Pittsburgh Pirates '29
+1929,GG,NL,2B,Freddie Maguire,Boston Braves(29)
+1929,GG,NL,3B,Pinky Whitney,Boston Braves(29)
+1929,GG,NL,SS,Travis Jackson,Brooklyn Dodgers
+1929,GG,NL,LF,Mel Ott,Brooklyn Dodgers
+1929,GG,NL,CF,Lloyd Waner,Boston Braves(29)
+1929,GG,NL,RF,Taylor Douthit,Cincinnati Reds '29
+1929,GG,AL,P,George Blaeholder,Philadelphia Athletics
+1929,GG,AL,C,Mickey Cochrane,Philadelphia Athletics
+1929,GG,AL,1B,Lu Blue,Chicago White Sox(29)
+1929,GG,AL,2B,Charlie Gehringer,Detroit Tigers '29
+1929,GG,AL,3B,Joe Sewell,Cleveland Indians
+1929,GG,AL,SS,Bill Cissell,Cleveland Indians
+1929,GG,AL,LF,Edd Roush,Chicago White Sox(29)
+1929,GG,AL,CF,Sam West,Chicago White Sox(29)
+1929,GG,AL,RF,Harry Rice,New York Yankees
+1930,MVP,NL,OF,Babe Ruth,Cincinnati Reds '30
+1930,MVP,AL,OF,Babe Herman,Detroit Tigers '30
+1930,CY,NL,P,Charlie Root,Brooklyn Dodgers
+1930,CY,AL,P,Dazzy Vance,New York Yankees
+1930,ROY,NL,P,Manuel Reece,Brooklyn Dodgers
+1930,ROY,AL,P,Rob Plater,Chicago White Sox(30)
+1930,FM,NL,P,Steve Swetonic,Pittsburgh Pirates '30
+1930,FM,AL,P,Pete Appleton,Boston Red Sox
+1930,SS,NL,P,Larry French,Pittsburgh Pirates '30
+1930,SS,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1930,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '30
+1930,SS,NL,2B,Frankie Frisch,Brooklyn Dodgers
+1930,SS,NL,3B,Freddy Lindstrom,Brooklyn Dodgers
+1930,SS,NL,SS,Joe Cronin,Pittsburgh Pirates '30
+1930,SS,NL,LF,Babe Ruth,Cincinnati Reds '30
+1930,SS,NL,CF,Wally Berger,Philadelphia Phillies '30
+1930,SS,NL,RF,Adam Comorosky,Pittsburgh Pirates '30
+1930,SS,AL,P,Red Ruffing,New York Yankees
+1930,SS,AL,C,Mickey Cochrane,Philadelphia Athletics
+1930,SS,AL,1B,Lou Gehrig,New York Yankees
+1930,SS,AL,2B,Charlie Gehringer,Detroit Tigers '30
+1930,SS,AL,3B,Marty McManus,New York Yankees
+1930,SS,AL,SS,Red Kress,Chicago White Sox(30)
+1930,SS,AL,LF,Babe Herman,Detroit Tigers '30
+1930,SS,AL,CF,Carl Reynolds,Cleveland Indians
+1930,SS,AL,RF,Al Simmons,Boston Red Sox
+1930,GG,NL,P,Freddie Fitzsimmons,Brooklyn Dodgers
+1930,GG,NL,C,Rollie Hemsley,Cincinnati Reds '30
+1930,GG,NL,1B,Del Bissonette,Pittsburgh Pirates '30
+1930,GG,NL,2B,Frankie Frisch,Brooklyn Dodgers
+1930,GG,NL,3B,Wally Gilbert,Philadelphia Phillies '30
+1930,GG,NL,SS,Joe Cronin,Pittsburgh Pirates '30
+1930,GG,NL,LF,Mel Ott,Brooklyn Dodgers
+1930,GG,NL,CF,Johnny Frederick,Brooklyn Dodgers
+1930,GG,NL,RF,Taylor Douthit,Cincinnati Reds '30
+1930,GG,AL,P,Alvin Crowder,Detroit Tigers '30
+1930,GG,AL,C,Mickey Cochrane,Philadelphia Athletics
+1930,GG,AL,1B,Ed Morgan,Boston Red Sox
+1930,GG,AL,2B,Johnny Hodapp,Chicago White Sox(30)
+1930,GG,AL,3B,Ossie Bluege,Boston Red Sox
+1930,GG,AL,SS,Frank O'Rourke,Boston Red Sox
+1930,GG,AL,LF,Harry Heilmann,Philadelphia Athletics
+1930,GG,AL,CF,Sam West,Chicago White Sox(30)
+1930,GG,AL,RF,Mule Haas,Philadelphia Athletics
+1931,MVP,NL,OF,Wally Berger,Philadelphia Phillies '31
+1931,MVP,AL,OF,Al Simmons,Boston Red Sox
+1931,CY,NL,P,Carl Hubbell,Brooklyn Dodgers
+1931,CY,AL,P,Red Ruffing,New York Yankees
+1931,ROY,NL,SS,Delvin Perez,1931 St. Louis Cardinals
+1931,ROY,AL,3B,Gregory Bel,Detroit Tigers 1931
+1931,FM,NL,P,Jim Lindsey,Boston Braves(31)
+1931,FM,AL,P,Bump Hadley,New York Yankees
+1931,SS,NL,P,Wes Ferrell,Boston Braves(31)
+1931,SS,NL,C,Eddie Phillips,Boston Braves(31)
+1931,SS,NL,1B,Bill Terry,Brooklyn Dodgers
+1931,SS,NL,2B,Ben Chapman,Philadelphia Phillies '31
+1931,SS,NL,3B,Jimmie Foxx,Philadelphia Phillies '31
+1931,SS,NL,SS,Joe Cronin,Pittsburgh Pirates 1931
+1931,SS,NL,LF,Babe Ruth,Cincinnati Reds '31
+1931,SS,NL,CF,Wally Berger,Philadelphia Phillies '31
+1931,SS,NL,RF,Chuck Klein,Philadelphia Phillies '31
+1931,SS,AL,P,Lefty Stewart,Cleveland Indians
+1931,SS,AL,C,Rick Ferrell,Boston Red Sox
+1931,SS,AL,1B,Lou Gehrig,New York Yankees
+1931,SS,AL,2B,Buddy Myer,Boston Red Sox
+1931,SS,AL,3B,Red Kress,Chicago White Sox(31)
+1931,SS,AL,SS,Johnny Burnett,Cleveland Indians
+1931,SS,AL,LF,Goose Goslin,Detroit Tigers 1931
+1931,SS,AL,CF,Earl Averill,Detroit Tigers 1931
+1931,SS,AL,RF,Al Simmons,Boston Red Sox
+1931,GG,NL,P,Freddie Fitzsimmons,Brooklyn Dodgers
+1931,GG,NL,C,Shanty Hogan,Brooklyn Dodgers
+1931,GG,NL,1B,Paul Waner,Boston Braves(31)
+1931,GG,NL,2B,Tony Cuccinello,Boston Braves(31)
+1931,GG,NL,3B,Jimmie Foxx,Philadelphia Phillies '31
+1931,GG,NL,SS,Hal Rhyne,Philadelphia Phillies '31
+1931,GG,NL,LF,Buzz Arlett,Philadelphia Phillies '31
+1931,GG,NL,CF,Lloyd Waner,Boston Braves(31)
+1931,GG,NL,RF,Johnny Frederick,Brooklyn Dodgers
+1931,GG,AL,P,Wilcy Moore,New York Yankees
+1931,GG,AL,C,Mickey Cochrane,Philadelphia Athletics
+1931,GG,AL,1B,Lew Fonseca,Cleveland Indians
+1931,GG,AL,2B,Max Bishop,Philadelphia Athletics
+1931,GG,AL,3B,Marty McManus,New York Yankees
+1931,GG,AL,SS,Dib Williams,Boston Red Sox
+1931,GG,AL,LF,Lefty O'Doul,Boston Red Sox
+1931,GG,AL,CF,Sam West,Chicago White Sox(31)
+1931,GG,AL,RF,Al Simmons,Boston Red Sox
+1932,MVP,NL,OF,Mel Ott,Brooklyn Dodgers
+1932,MVP,AL,OF,Babe Herman,Detroit Tigers '32
+1932,CY,NL,P,Carl Hubbell,Brooklyn Dodgers
+1932,CY,AL,P,Alvin Crowder,Detroit Tigers '32
+1932,ROY,NL,P,Petey Mcdavid,Philadelphia Phillies '32
+1932,ROY,AL,P,Barry Harden,Detroit Tigers '32
+1932,FM,NL,P,Ben Cantwell,Brooklyn Dodgers
+1932,FM,AL,P,Wilcy Moore,New York Yankees
+1932,SS,NL,P,Wes Ferrell,Boston Braves(32)
+1932,SS,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1932,SS,NL,1B,Don Hurst,Philadelphia Phillies '32
+1932,SS,NL,2B,Billy Herman,Boston Braves(32)
+1932,SS,NL,3B,Jimmie Foxx,Philadelphia Phillies '32
+1932,SS,NL,SS,Joe Cronin,Pittsburgh Pirates '32
+1932,SS,NL,LF,Mel Ott,Brooklyn Dodgers
+1932,SS,NL,CF,Lloyd Waner,Boston Braves(32)
+1932,SS,NL,RF,Hal Lee,Cincinnati Reds '32
+1932,SS,AL,P,Dizzy Dean,St. Louis Browns
+1932,SS,AL,C,Mickey Cochrane,St. Louis Browns
+1932,SS,AL,1B,Lou Gehrig,New York Yankees
+1932,SS,AL,2B,Tony Lazzeri,New York Yankees
+1932,SS,AL,3B,Willie Kamm,Cleveland Indians
+1932,SS,AL,SS,Billy Rogell,Boston Red Sox
+1932,SS,AL,LF,Lefty O'Doul,Boston Red Sox
+1932,SS,AL,CF,Heinie Manush,Boston Red Sox
+1932,SS,AL,RF,Al Simmons,Boston Red Sox
+1932,GG,NL,P,Carl Hubbell,Brooklyn Dodgers
+1932,GG,NL,C,Al Lopez,Pittsburgh Pirates '32
+1932,GG,NL,1B,Bill Terry,Brooklyn Dodgers
+1932,GG,NL,2B,Rabbit Maranville,Cincinnati Reds '32
+1932,GG,NL,3B,Pie Traynor,Pittsburgh Pirates '32
+1932,GG,NL,SS,Billy Jurges,Brooklyn Dodgers
+1932,GG,NL,LF,Paul Waner,Boston Braves(32)
+1932,GG,NL,CF,Lloyd Waner,Boston Braves(32)
+1932,GG,NL,RF,Hal Lee,Cincinnati Reds '32
+1932,GG,AL,P,Tommy Thomas,Chicago White Sox
+1932,GG,AL,C,Mickey Cochrane,St. Louis Browns
+1932,GG,AL,1B,Charlie Grimm,St. Louis Browns
+1932,GG,AL,2B,Bill Cissell,Cleveland Indians
+1932,GG,AL,3B,Ossie Bluege,Boston Red Sox
+1932,GG,AL,SS,Dick Bartell,Detroit Tigers '32
+1932,GG,AL,LF,Mule Haas,St. Louis Browns
+1932,GG,AL,CF,Sam West,Chicago White Sox
+1932,GG,AL,RF,Joe Vosmik,Cleveland Indians
+1933,MVP,NL,OF,Chuck Klein,Philadelphia Phillies '33
+1933,MVP,AL,1B,Lou Gehrig,New York Yankees
+1933,CY,NL,P,Carl Hubbell,Brooklyn Dodgers
+1933,CY,AL,P,Bump Hadley,New York Yankees
+1933,ROY,NL,P,Brandon Neely,Philadelphia Phillies '33
+1933,ROY,AL,P,Sam Reeves,Cleveland Indians
+1933,FM,NL,P,Reggie Grabowski,Philadelphia Phillies '33
+1933,FM,AL,P,Jesse Haines,Boston Red Sox
+1933,SS,NL,P,Ted Lyons,Cincinnati Reds '33
+1933,SS,NL,C,Spud Davis,1933 St. Louis Cardinals
+1933,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '33
+1933,SS,NL,2B,Pepper Martin,1933 St. Louis Cardinals
+1933,SS,NL,3B,Pie Traynor,Pittsburgh Pirates 33
+1933,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates 33
+1933,SS,NL,LF,Chuck Klein,Philadelphia Phillies '33
+1933,SS,NL,CF,Wally Berger,Philadelphia Phillies '33
+1933,SS,NL,RF,Joe Medwick,1933 St. Louis Cardinals
+1933,SS,AL,P,Gordon Rhodes,Boston Red Sox
+1933,SS,AL,C,Bill Dickey,New York Yankees
+1933,SS,AL,1B,Lou Gehrig,New York Yankees
+1933,SS,AL,2B,Charlie Gehringer,Detroit Tigers 33
+1933,SS,AL,3B,Pinky Higgins,Detroit Tigers 33
+1933,SS,AL,SS,Billy Rogell,Boston Red Sox
+1933,SS,AL,LF,Bob Johnson,Washington Senators
+1933,SS,AL,CF,Earl Averill,Detroit Tigers 33
+1933,SS,AL,RF,Al Simmons,Boston Red Sox
+1933,GG,NL,P,Lloyd Brown,Philadelphia Phillies '33
+1933,GG,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1933,GG,NL,1B,Bill Terry,Brooklyn Dodgers
+1933,GG,NL,2B,Billy Herman,Boston Braves(33)
+1933,GG,NL,3B,Joe Stripp,1933 St. Louis Cardinals
+1933,GG,NL,SS,Billy Jurges,Brooklyn Dodgers
+1933,GG,NL,LF,Chick Fullis,1933 St. Louis Cardinals
+1933,GG,NL,CF,Freddy Lindstrom,Brooklyn Dodgers
+1933,GG,NL,RF,Randy Moore,Boston Braves(33)
+1933,GG,AL,P,Mel Harder,Cleveland Indians
+1933,GG,AL,C,Bill Dickey,New York Yankees
+1933,GG,AL,1B,Charlie Grimm,Washington Senators
+1933,GG,AL,2B,Charlie Gehringer,Detroit Tigers 33
+1933,GG,AL,3B,Marty McManus,New York Yankees
+1933,GG,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1933,GG,AL,LF,Heinie Manush,Boston Red Sox
+1933,GG,AL,CF,Fred Schulte,Boston Red Sox
+1933,GG,AL,RF,Al Simmons,Boston Red Sox
+1934,MVP,NL,1B,Jimmie Foxx,Philadelphia Phillies '34
+1934,MVP,AL,OF,Earl Averill,1934 Detroit Tigers
+1934,CY,NL,P,Van Mungo,Brooklyn Dodgers
+1934,CY,AL,P,Tommy Bridges,1934 Detroit Tigers
+1934,ROY,NL,3B,Daniel Shap,Philadelphia Phillies '34
+1934,ROY,AL,OF,Gerry Maggard,Cleveland Indians
+1934,FM,NL,P,Joe Bowman,Pittsburgh Pirates 34
+1934,FM,AL,P,Jimmie Deshong,New York Yankees
+1934,SS,NL,P,Schoolboy Rowe,Philadelphia Phillies '34
+1934,SS,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1934,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '34
+1934,SS,NL,2B,Odell Hale,Pittsburgh Pirates 34
+1934,SS,NL,3B,Pepper Martin,1934 St. Louis Cardinals
+1934,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates 34
+1934,SS,NL,LF,Paul Waner,Boston Braves(34)
+1934,SS,NL,CF,Kiki Cuyler,Pittsburgh Pirates 34
+1934,SS,NL,RF,Mel Ott,Brooklyn Dodgers
+1934,SS,AL,P,Hal Schumacher,CHICAGO WHITE SOX
+1934,SS,AL,C,Mickey Cochrane,Washington Senators
+1934,SS,AL,1B,Lou Gehrig,New York Yankees
+1934,SS,AL,2B,Charlie Gehringer,1934 Detroit Tigers
+1934,SS,AL,3B,Pinky Higgins,1934 Detroit Tigers
+1934,SS,AL,SS,Billy Werber,New York Yankees
+1934,SS,AL,LF,Heinie Manush,Boston Red Sox
+1934,SS,AL,CF,Earl Averill,1934 Detroit Tigers
+1934,SS,AL,RF,Al Simmons,Boston Red Sox
+1934,GG,NL,P,Ted Lyons,Cincinnati Reds '34
+1934,GG,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1934,GG,NL,1B,Bill Terry,Brooklyn Dodgers
+1934,GG,NL,2B,Odell Hale,Pittsburgh Pirates 34
+1934,GG,NL,3B,Travis Jackson,Brooklyn Dodgers
+1934,GG,NL,SS,Billy Jurges,Brooklyn Dodgers
+1934,GG,NL,LF,Paul Waner,Boston Braves(34)
+1934,GG,NL,CF,Lloyd Waner,Boston Braves(34)
+1934,GG,NL,RF,Wally Berger,Philadelphia Phillies '34
+1934,GG,AL,P,Hal Schumacher,CHICAGO WHITE SOX
+1934,GG,AL,C,Mickey Cochrane,Washington Senators
+1934,GG,AL,1B,Zeke Bonura,CHICAGO WHITE SOX
+1934,GG,AL,2B,Charlie Gehringer,1934 Detroit Tigers
+1934,GG,AL,3B,Ossie Bluege,Boston Red Sox
+1934,GG,AL,SS,Joe Cronin,Cleveland Indians
+1934,GG,AL,LF,Heinie Manush,Boston Red Sox
+1934,GG,AL,CF,Doc Cramer,Boston Red Sox
+1934,GG,AL,RF,Al Simmons,Boston Red Sox
+1935,MVP,NL,1B,Jimmie Foxx,Philadelphia Phillies '35
+1935,MVP,AL,OF,Joe Vosmik,Cleveland Indians
+1935,CY,NL,P,Bill Lee,Boston Braves(35)
+1935,CY,AL,P,Mel Harder,Cleveland Indians
+1935,ROY,NL,P,Robin Duckworth,Boston Braves(35)
+1935,ROY,AL,P,Alex Bruggeman,Cleveland Indians
+1935,FM,NL,P,Don Brennan,Cincinnati Reds '35
+1935,FM,AL,P,Jimmie Deshong,New York Yankees
+1935,SS,NL,P,Wes Ferrell,Boston Braves(35)
+1935,SS,NL,C,Gabby Hartnett,Brooklyn Dodgers
+1935,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '35
+1935,SS,NL,2B,Billy Herman,Boston Braves(35)
+1935,SS,NL,3B,Travis Jackson,Brooklyn Dodgers
+1935,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1935,SS,NL,LF,Hank Leiber,Cincinnati Reds '35
+1935,SS,NL,CF,Augie Galan,Cincinnati Reds '35
+1935,SS,NL,RF,Wally Berger,Philadelphia Phillies '35
+1935,SS,AL,P,Red Ruffing,New York Yankees
+1935,SS,AL,C,Mickey Cochrane,Washington Senators
+1935,SS,AL,1B,Hank Greenberg,1935 Detroit Tigers
+1935,SS,AL,2B,Buddy Myer,Boston Red Sox
+1935,SS,AL,3B,Harlond Clift,Washington Senators
+1935,SS,AL,SS,Billy Rogell,Boston Red Sox
+1935,SS,AL,LF,Babe Herman,Cleveland Indians
+1935,SS,AL,CF,Bob Johnson,Washington Senators
+1935,SS,AL,RF,Joe Vosmik,Cleveland Indians
+1935,GG,NL,P,Curt Davis,Brooklyn Dodgers
+1935,GG,NL,C,Al Lopez,Pittsburgh Pirates
+1935,GG,NL,1B,Bill Terry,Brooklyn Dodgers
+1935,GG,NL,2B,Billy Herman,Boston Braves(35)
+1935,GG,NL,3B,Joe Stripp,1935 St. Louis Cardinals
+1935,GG,NL,SS,Billy Jurges,Brooklyn Dodgers
+1935,GG,NL,LF,Hank Leiber,Cincinnati Reds '35
+1935,GG,NL,CF,Terry Moore,1935 St. Louis Cardinals
+1935,GG,NL,RF,Wally Berger,Philadelphia Phillies '35
+1935,GG,AL,P,Hal Schumacher,CHICAGO WHITE SOX
+1935,GG,AL,C,Bill Dickey,New York Yankees
+1935,GG,AL,1B,Phil Cavarretta,CHICAGO WHITE SOX
+1935,GG,AL,2B,Buddy Myer,Boston Red Sox
+1935,GG,AL,3B,Billy Werber,New York Yankees
+1935,GG,AL,SS,Red Rolfe,New York Yankees
+1935,GG,AL,LF,Doc Cramer,Boston Red Sox
+1935,GG,AL,CF,Sam West,CHICAGO WHITE SOX
+1935,GG,AL,RF,Joe Vosmik,Cleveland Indians
+1936,MVP,NL,1B,Jimmie Foxx,Philadelphia Phillies '36
+1936,MVP,AL,OF,Earl Averill,1936 Detroit Tigers
+1936,CY,NL,P,Van Mungo,Brooklyn Dodgers
+1936,CY,AL,P,Danny Macfayden,CHICAGO WHITE SOX
+1936,ROY,NL,OF,Brian Stahl,Boston Braves(36)
+1936,ROY,AL,P,Brian Musser,Washington Senators
+1936,FM,NL,P,Pat Malone,Pittsburgh Pirates
+1936,FM,AL,P,Jack Tising,New York Yankees
+1936,SS,NL,P,Gene Schott,Philadelphia Phillies '36
+1936,SS,NL,C,Al Lopez,Pittsburgh Pirates
+1936,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '36
+1936,SS,NL,2B,Billy Herman,Boston Braves(36)
+1936,SS,NL,3B,Odell Hale,Philadelphia Phillies '36
+1936,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1936,SS,NL,LF,Joe Medwick,1936 St. Louis Cardinals
+1936,SS,NL,CF,Gee Walker,Cincinnati Reds '36
+1936,SS,NL,RF,Mel Ott,Brooklyn Dodgers
+1936,SS,AL,P,Elden Auker,1936 Detroit Tigers
+1936,SS,AL,C,Bill Dickey,New York Yankees
+1936,SS,AL,1B,Hal Trosky,Cleveland Indians
+1936,SS,AL,2B,Charlie Gehringer,1936 Detroit Tigers
+1936,SS,AL,3B,Red Rolfe,New York Yankees
+1936,SS,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1936,SS,AL,LF,Beau Bell,Cleveland Indians
+1936,SS,AL,CF,Earl Averill,1936 Detroit Tigers
+1936,SS,AL,RF,Goose Goslin,1936 Detroit Tigers
+1936,GG,NL,P,Gene Schott,Philadelphia Phillies '36
+1936,GG,NL,C,Al Lopez,Pittsburgh Pirates
+1936,GG,NL,1B,Sam Leslie,Pittsburgh Pirates
+1936,GG,NL,2B,Burgess Whitehead,Pittsburgh Pirates
+1936,GG,NL,3B,Odell Hale,Philadelphia Phillies '36
+1936,GG,NL,SS,Rabbit Warstler,Boston Braves(36)
+1936,GG,NL,LF,Jo-jo Moore,Brooklyn Dodgers
+1936,GG,NL,CF,Terry Moore,1936 St. Louis Cardinals
+1936,GG,NL,RF,Lou Chiozza,Cincinnati Reds '36
+1936,GG,AL,P,Danny Macfayden,CHICAGO WHITE SOX
+1936,GG,AL,C,Rick Ferrell,Boston Red Sox
+1936,GG,AL,1B,Joe Kuhel,CHICAGO WHITE SOX
+1936,GG,AL,2B,Jackie Hayes,Washington Senators
+1936,GG,AL,3B,Red Rolfe,New York Yankees
+1936,GG,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1936,GG,AL,LF,Wally Moses,Boston Red Sox
+1936,GG,AL,CF,Doc Cramer,Boston Red Sox
+1936,GG,AL,RF,Al Simmons,Boston Red Sox
+1937,MVP,NL,OF,Joe Medwick,1937 St. Louis Cardinals
+1937,MVP,AL,OF,Joe Dimaggio,New York Yankees
+1937,CY,NL,P,Jim Turner,Cincinnati Reds '37
+1937,CY,AL,P,Lefty Gomez,New York Yankees
+1937,ROY,NL,P,Eric Biancaniello,Philadelphia Phillies '37
+1937,ROY,AL,OF,Uncle Miltie,CHICAGO WHITE SOX
+1937,FM,NL,P,Ed Brandt,Pittsburgh Pirates
+1937,FM,AL,P,Milt Shoffner,Boston Red Sox
+1937,SS,NL,P,Jim Turner,Cincinnati Reds '37
+1937,SS,NL,C,Al Todd,Philadelphia Phillies '37
+1937,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '37
+1937,SS,NL,2B,Billy Herman,Boston Braves(37)
+1937,SS,NL,3B,Stan Hack,Cincinnati Reds '37
+1937,SS,NL,SS,Dick Bartell,Cincinnati Reds '37
+1937,SS,NL,LF,Joe Medwick,1937 St. Louis Cardinals
+1937,SS,NL,CF,Gee Walker,Cincinnati Reds '37
+1937,SS,NL,RF,Mel Ott,Brooklyn Dodgers
+1937,SS,AL,P,Elden Auker,1937 Detroit Tigers
+1937,SS,AL,C,Bill Dickey,New York Yankees
+1937,SS,AL,1B,Lou Gehrig,New York Yankees
+1937,SS,AL,2B,Charlie Gehringer,1937 Detroit Tigers
+1937,SS,AL,3B,Billy Werber,CHICAGO WHITE SOX
+1937,SS,AL,SS,Billy Rogell,Boston Red Sox
+1937,SS,AL,LF,Wally Moses,Boston Red Sox
+1937,SS,AL,CF,Joe Dimaggio,New York Yankees
+1937,SS,AL,RF,Johnny Mize,New York Yankees
+1937,GG,NL,P,Wes Ferrell,Boston Braves(37)
+1937,GG,NL,C,Al Todd,Philadelphia Phillies '37
+1937,GG,NL,1B,Ripper Collins,1937 St. Louis Cardinals
+1937,GG,NL,2B,Billy Herman,Boston Braves(37)
+1937,GG,NL,3B,Lew Riggs,Pittsburgh Pirates
+1937,GG,NL,SS,Dick Bartell,Cincinnati Reds '37
+1937,GG,NL,LF,John Stone,Pittsburgh Pirates
+1937,GG,NL,CF,Terry Moore,1937 St. Louis Cardinals
+1937,GG,NL,RF,Hersh Martin,Philadelphia Phillies '37
+1937,GG,AL,P,Willis Hudlin,Cleveland Indians
+1937,GG,AL,C,Rick Ferrell,Boston Red Sox
+1937,GG,AL,1B,Hank Greenberg,1937 Detroit Tigers
+1937,GG,AL,2B,Jackie Hayes,Senators of Washington
+1937,GG,AL,3B,Red Rolfe,New York Yankees
+1937,GG,AL,SS,Billy Rogell,Boston Red Sox
+1937,GG,AL,LF,Jake Powell,Cleveland Indians
+1937,GG,AL,CF,Joe Dimaggio,New York Yankees
+1937,GG,AL,RF,Mel Almada,Boston Red Sox
+1938,MVP,NL,1B,Jimmie Foxx,Philadelphia Phillies '38
+1938,MVP,AL,1B,Johnny Mize,New York Yankees
+1938,CY,NL,P,Bob Klinger,Pittsburgh Pirates
+1938,CY,AL,P,Lefty Gomez,New York Yankees
+1938,ROY,NL,P,Jordan Hicks,1938 St. Louis Cardinals
+1938,ROY,AL,P,Rick Vach,CHICAGO WHITE SOX
+1938,FM,NL,P,Bob Klinger,Pittsburgh Pirates
+1938,FM,AL,P,Jumbo Brown,New York Yankees
+1938,SS,NL,P,Lon Warneke,1938 St. Louis Cardinals
+1938,SS,NL,C,Ernie Lombardi,Cincinnati Reds '38
+1938,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '38
+1938,SS,NL,2B,Pep Young,1938 St. Louis Cardinals
+1938,SS,NL,3B,Mel Ott,Brooklyn Dodgers
+1938,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1938,SS,NL,LF,Jo-jo Moore,Brooklyn Dodgers
+1938,SS,NL,CF,Ernie Koy,Brooklyn Dodgers
+1938,SS,NL,RF,Ival Goodman,Cincinnati Reds '38
+1938,SS,AL,P,Clay Bryant,1938 Detroit Tigers
+1938,SS,AL,C,Rudy York,1938 Detroit Tigers
+1938,SS,AL,1B,Hal Trosky,Cleveland Indians
+1938,SS,AL,2B,Charlie Gehringer,1938 Detroit Tigers
+1938,SS,AL,3B,Harlond Clift,Athletics of Philadelphia
+1938,SS,AL,SS,Joe Cronin,Cleveland Indians
+1938,SS,AL,LF,Wally Moses,Boston Red Sox
+1938,SS,AL,CF,Earl Averill,1938 Detroit Tigers
+1938,SS,AL,RF,Jeff Heath,Cleveland Indians
+1938,GG,NL,P,Freddie Fitzsimmons,Cincinnati Reds '38
+1938,GG,NL,C,Harry Danning,1938 St. Louis Cardinals
+1938,GG,NL,1B,Elbie Fletcher,Boston Bees (38)
+1938,GG,NL,2B,Pep Young,1938 St. Louis Cardinals
+1938,GG,NL,3B,Lew Riggs,Pittsburgh Pirates
+1938,GG,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1938,GG,NL,LF,Goody Rosen,Cincinnati Reds '38
+1938,GG,NL,CF,Vince Dimaggio,Pittsburgh Pirates
+1938,GG,NL,RF,Ival Goodman,Cincinnati Reds '38
+1938,GG,AL,P,Spud Chandler,New York Yankees
+1938,GG,AL,C,Rick Ferrell,Boston Red Sox
+1938,GG,AL,1B,Dolph Camilli,Boston Red Sox
+1938,GG,AL,2B,Joe Gordon,Cleveland Indians
+1938,GG,AL,3B,Billy Werber,CHICAGO WHITE SOX
+1938,GG,AL,SS,Frankie Crosetti,New York Yankees
+1938,GG,AL,LF,Wally Moses,Boston Red Sox
+1938,GG,AL,CF,Mel Almada,Boston Red Sox
+1938,GG,AL,RF,Doc Cramer,Boston Red Sox
+1939,MVP,NL,1B,Jimmie Foxx,Philadelphia Phillies '39
+1939,MVP,AL,1B,Dolph Camilli,Boston Red Sox
+1939,CY,NL,P,Clint Brown,Philadelphia Phillies '39
+1939,CY,AL,P,Bob Feller,Cleveland Indians
+1939,ROY,NL,P,Thomas Schaefer,Pittsburgh Pirates
+1939,ROY,AL,P,Christian Cotugno,Cleveland Indians
+1939,FM,NL,P,Clint Brown,Philadelphia Phillies '39
+1939,FM,AL,P,Marius Russo,New York Yankees
+1939,SS,NL,P,Curt Davis,Philadelphia Phillies '39
+1939,SS,NL,C,Harry Danning,1939 St. Louis Cardinals
+1939,SS,NL,1B,Jimmie Foxx,Philadelphia Phillies '39
+1939,SS,NL,2B,Lonny Frey,Cincinnati Reds '39
+1939,SS,NL,3B,Cookie Lavagetto,Brooklyn Dodgers
+1939,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1939,SS,NL,LF,Ival Goodman,Cincinnati Reds '39
+1939,SS,NL,CF,Bob Johnson,Cincinnati Reds '39
+1939,SS,NL,RF,Mel Ott,Brooklyn Dodgers
+1939,SS,AL,P,Bucky Walters,Boston Red Sox
+1939,SS,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1939,SS,AL,1B,Johnny Mize,New York Yankees
+1939,SS,AL,2B,Joe Gordon,Cleveland Indians
+1939,SS,AL,3B,Red Rolfe,New York Yankees
+1939,SS,AL,SS,Joe Cronin,Cleveland Indians
+1939,SS,AL,LF,Ted Williams,Boston Red Sox
+1939,SS,AL,CF,Barney McCosky,1939 Detroit Tigers
+1939,SS,AL,RF,Charlie Keller,1939 Detroit Tigers
+1939,GG,NL,P,Harry Gumbert,Pittsburgh Pirates
+1939,GG,NL,C,Al Lopez,Pittsburgh Pirates
+1939,GG,NL,1B,Buddy Hassett,Brooklyn Dodgers
+1939,GG,NL,2B,Lonny Frey,Cincinnati Reds '39
+1939,GG,NL,3B,Pinky May,Philadelphia Phillies '39
+1939,GG,NL,SS,Billy Jurges,Brooklyn Dodgers
+1939,GG,NL,LF,Morrie Arnovich,Philadelphia Phillies '39
+1939,GG,NL,CF,Terry Moore,1939 St. Louis Cardinals
+1939,GG,NL,RF,Joe Medwick,1939 St. Louis Cardinals
+1939,GG,AL,P,Danny Macfayden,CHICAGO WHITE SOX
+1939,GG,AL,C,Bill Dickey,New York Yankees
+1939,GG,AL,1B,Dolph Camilli,Boston Red Sox
+1939,GG,AL,2B,Joe Gordon,Cleveland Indians
+1939,GG,AL,3B,Billy Werber,CHICAGO WHITE SOX
+1939,GG,AL,SS,Frankie Crosetti,New York Yankees
+1939,GG,AL,LF,Enos Slaughter,Philadelphia Athletics
+1939,GG,AL,CF,Barney McCosky,1939 Detroit Tigers
+1939,GG,AL,RF,Tommy Henrich,New York Yankees
+1940,MVP,NL,OF,Hank Greenberg,Pittsburgh Pirates
+1940,MVP,AL,OF,Ted Williams,Boston Red Sox
+1940,CY,NL,P,Claude Passeau,Pittsburgh Pirates
+1940,CY,AL,P,Bucky Walters,Boston Red Sox
+1940,ROY,NL,P,Alejandro Martinez,Pittsburgh Pirates
+1940,ROY,AL,P,Donte Currier,Philadelphia Athletics
+1940,FM,NL,P,Johnny Podgajny,Pittsburgh Pirates
+1940,FM,AL,P,Johnny Allen,Cleveland Indians
+1940,SS,NL,P,Al Smith,Philadelphia Phillies '40
+1940,SS,NL,C,Jimmie Foxx,Philadelphia Phillies '40
+1940,SS,NL,1B,Elbie Fletcher,Boston Bees (40)
+1940,SS,NL,2B,Johnny Berardino,1940 St. Louis Cardinals
+1940,SS,NL,3B,Stan Hack,Cincinnati Reds '40
+1940,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1940,SS,NL,LF,Hank Greenberg,Pittsburgh Pirates
+1940,SS,NL,CF,Terry Moore,1940 St. Louis Cardinals
+1940,SS,NL,RF,Jim Gleeson,1940 St. Louis Cardinals
+1940,SS,AL,P,Vern Kennedy,New York Yankees
+1940,SS,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1940,SS,AL,1B,Dolph Camilli,Boston Red Sox
+1940,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1940,SS,AL,3B,Jim Tabor,Boston Red Sox
+1940,SS,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1940,SS,AL,LF,Ted Williams,Boston Red Sox
+1940,SS,AL,CF,Barney McCosky,1940 Detroit Tigers
+1940,SS,AL,RF,Wally Moses,Boston Red Sox
+1940,GG,NL,P,Claude Passeau,Pittsburgh Pirates
+1940,GG,NL,C,Jimmie Foxx,Philadelphia Phillies '40
+1940,GG,NL,1B,Frank McCormick,Philadelphia Phillies '40
+1940,GG,NL,2B,Billy Herman,Boston Bees (40)
+1940,GG,NL,3B,Stan Hack,Cincinnati Reds '40
+1940,GG,NL,SS,Eddie Miller,1940 St. Louis Cardinals
+1940,GG,NL,LF,Bob Johnson,Cincinnati Reds '40
+1940,GG,NL,CF,Terry Moore,1940 St. Louis Cardinals
+1940,GG,NL,RF,Wally Judnich,Pittsburgh Pirates
+1940,GG,AL,P,Elden Auker,1940 Detroit Tigers
+1940,GG,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1940,GG,AL,1B,Joe Kuhel,CHICAGO WHITE SOX
+1940,GG,AL,2B,Joe Gordon,Cleveland Indians
+1940,GG,AL,3B,Red Rolfe,New York Yankees
+1940,GG,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1940,GG,AL,LF,Joe Vosmik,Cleveland Indians
+1940,GG,AL,CF,Sam Chapman,Cleveland Indians
+1940,GG,AL,RF,Moose Solters,Cleveland Indians
+1941,MVP,NL,OF,Danny Litwhiler,Cincinnati Reds '41
+1941,MVP,AL,OF,Joe Dimaggio,New York Yankees
+1941,CY,NL,P,Elmer Riddle,Cincinnati Reds '41
+1941,CY,AL,P,Thornton Lee,Cleveland Indians
+1941,ROY,NL,P,Tyson Buczkowski,Philadelphia Phillies '41
+1941,ROY,AL,2B,Priddy Pair,CHICAGO WHITE SOX
+1941,FM,NL,P,Atley Donald,Boston Braves (41)
+1941,FM,AL,P,Jumbo Brown,New York Yankees
+1941,SS,NL,P,Elmer Riddle,Cincinnati Reds '41
+1941,SS,NL,C,Mickey Owen,Brooklyn Dodgers
+1941,SS,NL,1B,Elbie Fletcher,Boston Braves (41)
+1941,SS,NL,2B,Creepy Crespi,1941 St. Louis Cardinals
+1941,SS,NL,3B,Stan Hack,Cincinnati Reds '41
+1941,SS,NL,SS,Dick Bartell,Cincinnati Reds '41
+1941,SS,NL,LF,Joe Medwick,1941 St. Louis Cardinals
+1941,SS,NL,CF,Wally Judnich,Pittsburgh Pirates
+1941,SS,NL,RF,Danny Litwhiler,Cincinnati Reds '41
+1941,SS,AL,P,Red Ruffing,New York Yankees
+1941,SS,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1941,SS,AL,1B,Roy Cullenbine,Cleveland Indians
+1941,SS,AL,2B,Joe Gordon,Cleveland Indians
+1941,SS,AL,3B,Ken Keltner,Cleveland Indians
+1941,SS,AL,SS,Cecil Travis,Philadelphia Athletics
+1941,SS,AL,LF,Joe Dimaggio,New York Yankees
+1941,SS,AL,CF,Pete Reiser,Cleveland Indians
+1941,SS,AL,RF,Tommy Henrich,New York Yankees
+1941,GG,NL,P,Harry Gumbert,Pittsburgh Pirates
+1941,GG,NL,C,Mickey Owen,Brooklyn Dodgers
+1941,GG,NL,1B,Elbie Fletcher,Boston Braves (41)
+1941,GG,NL,2B,Creepy Crespi,1941 St. Louis Cardinals
+1941,GG,NL,3B,Pinky May,Philadelphia Phillies '41
+1941,GG,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1941,GG,NL,LF,Bob Johnson,Cincinnati Reds '41
+1941,GG,NL,CF,Terry Moore,1941 St. Louis Cardinals
+1941,GG,NL,RF,Danny Litwhiler,Cincinnati Reds '41
+1941,GG,AL,P,Johnny Gorsica,1941 Detroit Tigers
+1941,GG,AL,C,Bill Dickey,New York Yankees
+1941,GG,AL,1B,Johnny Mize,New York Yankees
+1941,GG,AL,2B,Lou Stringer,Philadelphia Athletics
+1941,GG,AL,3B,Jimmy Brown,Philadelphia Athletics
+1941,GG,AL,SS,Phil Rizzuto,New York Yankees
+1941,GG,AL,LF,Joe Dimaggio,New York Yankees
+1941,GG,AL,CF,Pete Reiser,Cleveland Indians
+1941,GG,AL,RF,Sam Chapman,Cleveland Indians
+1942,MVP,NL,1B,Les Fleming,Pittsburgh Pirates
+1942,MVP,AL,OF,Ted Williams,Boston Red Sox
+1942,CY,NL,P,Mort Cooper,Boston Braves
+1942,CY,AL,P,Tex Hughson,Boston Red Sox
+1942,ROY,NL,C,James Salazar,Philadelphia Phillies '42
+1942,ROY,AL,OF,Chief Wahoo,Cleveland Indians
+1942,FM,NL,P,Larry French,Pittsburgh Pirates
+1942,FM,AL,P,Dave Koslo,Boston Red Sox
+1942,SS,NL,P,Oscar Judd,Philadelphia Phillies '42
+1942,SS,NL,C,Walker Cooper,Pittsburgh Pirates
+1942,SS,NL,1B,Les Fleming,Pittsburgh Pirates
+1942,SS,NL,2B,Lonny Frey,Cincinnati Reds '42
+1942,SS,NL,3B,Stan Hack,Cincinnati Reds '42
+1942,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers '42
+1942,SS,NL,LF,Mel Ott,Brooklyn Dodgers '42
+1942,SS,NL,CF,Bob Johnson,Cincinnati Reds '42
+1942,SS,NL,RF,Bill Nicholson,Philadelphia Phillies '42
+1942,SS,AL,P,Jim Tobin,1942 Detroit Tigers
+1942,SS,AL,C,Ray Lamanno,1942 Detroit Tigers
+1942,SS,AL,1B,Johnny Mize,New York Yankees
+1942,SS,AL,2B,Joe Gordon,Cleveland Indians
+1942,SS,AL,3B,Harlond Clift,Philadelphia Athletics
+1942,SS,AL,SS,Johnny Pesky,Boston Red Sox
+1942,SS,AL,LF,Ted Williams,Boston Red Sox
+1942,SS,AL,CF,Enos Slaughter,Philadelphia Athletics
+1942,SS,AL,RF,Chet Laabs,Boston Red Sox
+1942,GG,NL,P,Lon Warneke,1942 St. Louis Cardinals
+1942,GG,NL,C,Mickey Owen,Brooklyn Dodgers '42
+1942,GG,NL,1B,Frank McCormick,Philadelphia Phillies '42
+1942,GG,NL,2B,Don Kolloway,Pittsburgh Pirates
+1942,GG,NL,3B,Nanny Fernandez,Boston Braves
+1942,GG,NL,SS,Pee Wee Reese,Brooklyn Dodgers '42
+1942,GG,NL,LF,Wally Judnich,Pittsburgh Pirates
+1942,GG,NL,CF,Tommy Holmes,Brooklyn Dodgers '42
+1942,GG,NL,RF,Stan Musial,1942 St. Louis Cardinals
+1942,GG,AL,P,Mel Harder,Cleveland Indians
+1942,GG,AL,C,Ray Lamanno,1942 Detroit Tigers
+1942,GG,AL,1B,Johnny Mize,New York Yankees
+1942,GG,AL,2B,Bobby Doerr,Boston Red Sox
+1942,GG,AL,3B,Ken Keltner,Cleveland Indians
+1942,GG,AL,SS,Phil Rizzuto,New York Yankees
+1942,GG,AL,LF,Ted Williams,Boston Red Sox
+1942,GG,AL,CF,Dom Dimaggio,New York Yankees
+1942,GG,AL,RF,Joe Dimaggio,New York Yankees
+1943,MVP,NL,OF,Bill Nicholson,Philadelphia Phillies '43
+1943,MVP,AL,1B,Rudy York,1943 Detroit Tigers
+1943,CY,NL,P,Johnny Vander Meer,Cincinnati Reds '43
+1943,CY,AL,P,Butch Wensloff,Cleveland Indians
+1943,ROY,NL,1B,John Spiker,Pittsburgh Pirates
+1943,ROY,AL,C,Ian Drury,CHICAGO WHITE SOX
+1943,FM,NL,P,Ace Adams,Philadelphia Phillies '43
+1943,FM,AL,P,Howie Pollet,1943 Detroit Tigers
+1943,SS,NL,P,Schoolboy Rowe,Philadelphia Phillies '43
+1943,SS,NL,1B,George McQuinn,Cincinnati Reds '43
+1943,SS,NL,2B,Lonny Frey,Cincinnati Reds '43
+1943,SS,NL,3B,Stan Hack,Cincinnati Reds '43
+1943,SS,NL,SS,Arky Vaughan,Pittsburgh Pirates
+1943,SS,NL,LF,Bill Nicholson,Philadelphia Phillies '43
+1943,SS,NL,CF,Stan Musial,1943 St. Louis Cardinals
+1943,SS,NL,RF,Harry Walker,Cincinnati Reds '43
+1943,SS,AL,P,Whit Wyatt,CHICAGO WHITE SOX
+1943,SS,AL,C,Jake Early,1943 Detroit Tigers
+1943,SS,AL,1B,Rudy York,1943 Detroit Tigers
+1943,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1943,SS,AL,3B,Bob Elliott,CHICAGO WHITE SOX
+1943,SS,AL,SS,Luke Appling,CHICAGO WHITE SOX
+1943,SS,AL,LF,Roy Cullenbine,Cleveland Indians
+1943,SS,AL,CF,Charlie Keller,1943 Detroit Tigers
+1943,SS,AL,RF,Jeff Heath,Cleveland Indians
+1943,GG,NL,P,Johnny Niggeling,Cincinnati Reds '43
+1943,GG,NL,C,Mickey Livingston,Brooklyn Dodgers
+1943,GG,NL,1B,Frank McCormick,Philadelphia Phillies '43
+1943,GG,NL,2B,Lonny Frey,Cincinnati Reds '43
+1943,GG,NL,3B,Pinky May,Philadelphia Phillies '43
+1943,GG,NL,SS,Eddie Miller,1943 St. Louis Cardinals
+1943,GG,NL,LF,Augie Galan,Cincinnati Reds '43
+1943,GG,NL,CF,Tommy Holmes,Brooklyn Dodgers
+1943,GG,NL,RF,Harry Walker,Cincinnati Reds '43
+1943,GG,AL,P,Al Javery,CHICAGO WHITE SOX
+1943,GG,AL,C,Buddy Rosar,Philadelphia Athletics
+1943,GG,AL,1B,Babe Dahlgren,New York Yankees
+1943,GG,AL,2B,Bobby Doerr,Boston Red Sox
+1943,GG,AL,3B,Harlond Clift,Philadelphia Athletics
+1943,GG,AL,SS,Lou Boudreau,Cleveland Indians
+1943,GG,AL,LF,Doc Cramer,Boston Red Sox
+1943,GG,AL,CF,Thurman Tucker,Cleveland Indians
+1943,GG,AL,RF,Wally Moses,Boston Red Sox
+1944,MVP,NL,OF,Stan Musial,1944 St. Louis Cardinals
+1944,MVP,AL,OF,Stan Spence,Boston Red Sox
+1944,CY,NL,P,Ken Raffensberger,1944 St. Louis Cardinals
+1944,CY,AL,P,Hal Newhouser,1944 Detroit Tigers
+1944,ROY,NL,P,Peck Houston,Forbes Pirates
+1944,ROY,AL,P,Lefty Spinner,Cleveland Indians
+1944,FM,NL,P,Blix Donnelly,Philadelphia Blue Jays
+1944,FM,AL,P,Joe Berry,Cleveland Indians
+1944,SS,NL,P,Russ Christopher,Philadelphia Blue Jays
+1944,SS,NL,C,Ray Mueller,Boston Braves
+1944,SS,NL,1B,Frank McCormick,Philadelphia Blue Jays
+1944,SS,NL,2B,Don Johnson,Forbes Pirates
+1944,SS,NL,3B,Mark Christman,Philadelphia Blue Jays
+1944,SS,NL,SS,Buddy Kerr,Forbes Pirates
+1944,SS,NL,LF,Stan Musial,1944 St. Louis Cardinals
+1944,SS,NL,CF,Bob Johnson,Cincinnati Reds '44
+1944,SS,NL,RF,Jim Russell,Forbes Pirates
+1944,SS,AL,P,Dizzy Trout,Boston Red Sox
+1944,SS,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1944,SS,AL,1B,Nick Etten,Philadelphia Athletics
+1944,SS,AL,2B,Snuffy Stirnweiss,Cleveland Indians
+1944,SS,AL,3B,Ken Keltner,Cleveland Indians
+1944,SS,AL,SS,Lou Boudreau,Cleveland Indians
+1944,SS,AL,LF,Roy Cullenbine,Cleveland Indians
+1944,SS,AL,CF,Stan Spence,Boston Red Sox
+1944,SS,AL,RF,Eric Tipton,Boston Red Sox
+1944,GG,NL,P,Harry Gumbert,Forbes Pirates
+1944,GG,NL,C,Ray Mueller,Boston Braves
+1944,GG,NL,1B,Frank McCormick,Philadelphia Blue Jays
+1944,GG,NL,2B,Woody Williams,Philadelphia Blue Jays
+1944,GG,NL,3B,Mark Christman,Philadelphia Blue Jays
+1944,GG,NL,SS,Eddie Miller,1944 St. Louis Cardinals
+1944,GG,NL,LF,Stan Musial,1944 St. Louis Cardinals
+1944,GG,NL,CF,Buster Adams,Philadelphia Blue Jays
+1944,GG,NL,RF,Jim Russell,Forbes Pirates
+1944,GG,AL,P,Jim Tobin,1944 Detroit Tigers
+1944,GG,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1944,GG,AL,1B,Tony Lupien,Cleveland Indians
+1944,GG,AL,2B,Snuffy Stirnweiss,Cleveland Indians
+1944,GG,AL,3B,Ken Keltner,Cleveland Indians
+1944,GG,AL,SS,Lou Boudreau,Cleveland Indians
+1944,GG,AL,LF,Johnny Barrett,Boston Red Sox
+1944,GG,AL,CF,Thurman Tucker,Cleveland Indians
+1944,GG,AL,RF,Eric Tipton,Boston Red Sox
+1945,MVP,NL,OF,Tommy Holmes,Brooklyn Dodgers
+1945,MVP,AL,2B,Snuffy Stirnweiss,Cleveland Indians
+1945,CY,NL,P,Claude Passeau,Forbes Pirates
+1945,CY,AL,P,Hal Newhouser,1945 Detroit Tigers
+1945,ROY,NL,P,Jacob Luongo,Philadelphia Blue Jays '45
+1945,ROY,AL,P,Tim Stahl,Cleveland Indians
+1945,FM,NL,P,Jim Turner,Cincinnati Reds '45
+1945,FM,AL,P,Otie Clark,1945 Detroit Tigers
+1945,SS,NL,P,Hank Borowy,Forbes Pirates
+1945,SS,NL,C,Ernie Lombardi,Cincinnati Reds '45
+1945,SS,NL,1B,Augie Galan,Cincinnati Reds '45
+1945,SS,NL,2B,Peanuts Lowrey,Philadelphia Blue Jays '45
+1945,SS,NL,3B,Stan Hack,Cincinnati Reds '45
+1945,SS,NL,SS,Skeeter Newsome,Cincinnati Reds '45
+1945,SS,NL,LF,Tommy Holmes,Brooklyn Dodgers
+1945,SS,NL,CF,Jim Russell,Forbes Pirates
+1945,SS,NL,RF,Dixie Walker,Forbes Pirates
+1945,SS,AL,P,Nels Potter,Boston Red Sox
+1945,SS,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1945,SS,AL,1B,Nick Etten,Philadelphia Athletics
+1945,SS,AL,2B,Snuffy Stirnweiss,Cleveland Indians
+1945,SS,AL,3B,Whitey Kurowski,CHICAGO WHITE SOX
+1945,SS,AL,SS,Vern Stephens,CHICAGO WHITE SOX
+1945,SS,AL,LF,Wally Moses,Boston Red Sox
+1945,SS,AL,CF,Oris Hockett,New York Yankees
+1945,SS,AL,RF,Roy Cullenbine,Cleveland Indians
+1945,GG,NL,P,Bill Lee,NY Giants
+1945,GG,NL,C,Ernie Lombardi,Cincinnati Reds '45
+1945,GG,NL,1B,Dick Siebert,1945 St. Louis Cardinals
+1945,GG,NL,2B,Eddie Mayo,Cincinnati Reds '45
+1945,GG,NL,3B,Stan Hack,Cincinnati Reds '45
+1945,GG,NL,SS,Buddy Kerr,Forbes Pirates
+1945,GG,NL,LF,Bobby Estalella,Philadelphia Blue Jays '45
+1945,GG,NL,CF,Carden Gillenwater,1945 St. Louis Cardinals
+1945,GG,NL,RF,Andy Pafko,Brooklyn Dodgers
+1945,GG,AL,P,Jim Tobin,1945 Detroit Tigers
+1945,GG,AL,C,Frankie Hayes,CHICAGO WHITE SOX
+1945,GG,AL,1B,Rudy York,1945 Detroit Tigers
+1945,GG,AL,2B,Snuffy Stirnweiss,Cleveland Indians
+1945,GG,AL,3B,George Kell,Boston Red Sox
+1945,GG,AL,SS,Eddie Lake,1945 Detroit Tigers
+1945,GG,AL,LF,Wally Moses,Boston Red Sox
+1945,GG,AL,CF,Dain Clay,Cleveland Indians
+1945,GG,AL,RF,Roy Cullenbine,Cleveland Indians
+1946,MVP,NL,1B,Hank Greenberg,Forbes Pirates
+1946,MVP,AL,OF,Ted Williams,Boston Red Sox
+1946,CY,NL,P,Schoolboy Rowe,Philadelphia Phillies '46
+1946,CY,AL,P,Bob Feller,Cleveland Indians
+1946,ROY,NL,P,Ryan Helsley,1946 St. Louis Cardinals
+1946,ROY,AL,P,Knuckles Perrywinkle,Cleveland Indians
+1946,FM,NL,P,Hugh Casey,Brooklyn Dodgers
+1946,FM,AL,P,Red Ruffing,New York Yankees
+1946,SS,NL,P,Oscar Judd,Philadelphia Phillies '46
+1946,SS,NL,C,Andy Seminick,Philadelphia Phillies '46
+1946,SS,NL,1B,Hank Greenberg,Forbes Pirates
+1946,SS,NL,2B,Eddie Stanky,Brooklyn Dodgers
+1946,SS,NL,3B,Sid Gordon,Forbes Pirates
+1946,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1946,SS,NL,LF,Dixie Walker,Forbes Pirates
+1946,SS,NL,CF,Sam Chapman,Philadelphia Phillies '46
+1946,SS,NL,RF,Willard Marshall,Cincinnati Reds '46
+1946,SS,AL,P,Fred Hutchinson,1946 Detroit Tigers
+1946,SS,AL,C,Buddy Rosar,Philadelphia Athletics
+1946,SS,AL,1B,Mickey Vernon,Cleveland Indians
+1946,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1946,SS,AL,3B,Whitey Kurowski,CHICAGO WHITE SOX
+1946,SS,AL,SS,Johnny Pesky,Boston Red Sox
+1946,SS,AL,LF,Ted Williams,Boston Red Sox
+1946,SS,AL,CF,Stan Spence,Boston Red Sox
+1946,SS,AL,RF,Joe Dimaggio,New York Yankees
+1946,GG,NL,P,Oscar Judd,Philadelphia Phillies '46
+1946,GG,NL,C,Bruce Edwards,Cincinnati Reds '46
+1946,GG,NL,1B,Bert Haas,Brooklyn Dodgers
+1946,GG,NL,2B,Don Kolloway,Forbes Pirates
+1946,GG,NL,3B,Lee Handley,Philadelphia Phillies '46
+1946,GG,NL,SS,Billy Cox,Forbes Pirates
+1946,GG,NL,LF,Peanuts Lowrey,Philadelphia Phillies '46
+1946,GG,NL,CF,Johnny Wyrostek,Cincinnati Reds '46
+1946,GG,NL,RF,Willard Marshall,Cincinnati Reds '46
+1946,GG,AL,P,Ewell Blackwell,New York Yankees
+1946,GG,AL,C,Buddy Rosar,Philadelphia Athletics
+1946,GG,AL,1B,Johnny Mize,New York Yankees
+1946,GG,AL,2B,Bobby Doerr,Boston Red Sox
+1946,GG,AL,3B,Billy Johnson,New York Yankees
+1946,GG,AL,SS,Phil Rizzuto,New York Yankees
+1946,GG,AL,LF,Taffy Wright,CHICAGO WHITE SOX
+1946,GG,AL,CF,Wally Judnich,Cleveland Indians
+1946,GG,AL,RF,Pete Reiser,Cleveland Indians
+1947,MVP,NL,OF,Ralph Kiner,Forbes Pirates
+1947,MVP,AL,OF,Ted Williams,Boston Red Sox
+1947,CY,NL,P,Warren Spahn,Ny Giants
+1947,CY,AL,P,Johnny Sain,Cleveland Indians
+1947,ROY,NL,2B,Tam Martin,Forbes Pirates
+1947,ROY,AL,1B,Carl Houge,CHICAGO WHITE SOX
+1947,FM,NL,P,Si Johnson,Cincinnati Reds '47
+1947,FM,AL,P,Spud Chandler,New York Yankees
+1947,SS,NL,P,Clint Hartung,Ny Giants
+1947,SS,NL,C,Walker Cooper,Forbes Pirates
+1947,SS,NL,1B,Stan Musial,1947 St. Louis Cardinals
+1947,SS,NL,2B,Connie Ryan,Cincinnati Reds '47
+1947,SS,NL,3B,Grady Hatton,Cincinnati Reds '47
+1947,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1947,SS,NL,LF,Dixie Walker,Forbes Pirates
+1947,SS,NL,CF,Harry Walker,Cincinnati Reds '47
+1947,SS,NL,RF,Ralph Kiner,Forbes Pirates
+1947,SS,AL,P,Fred Hutchinson,1947 Detroit Tigers
+1947,SS,AL,1B,Johnny Mize,New York Yankees
+1947,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1947,SS,AL,3B,Bob Elliott,CHICAGO WHITE SOX
+1947,SS,AL,SS,Johnny Pesky,Boston Red Sox
+1947,SS,AL,LF,Ted Williams,Boston Red Sox
+1947,SS,AL,CF,Joe Dimaggio,New York Yankees
+1947,SS,AL,RF,Vern Stephens,CHICAGO WHITE SOX
+1947,GG,NL,P,Denny Galehouse,Brooklyn Dodgers
+1947,GG,NL,C,Bruce Edwards,Cincinnati Reds '47
+1947,GG,NL,1B,Catfish Metkovich,Ny Giants
+1947,GG,NL,2B,Eddie Stanky,Brooklyn Dodgers
+1947,GG,NL,3B,Floyd Baker,Philadelphia Phillies '47
+1947,GG,NL,SS,Marty Marion,1947 St. Louis Cardinals
+1947,GG,NL,LF,Bert Haas,Brooklyn Dodgers
+1947,GG,NL,CF,Sam Chapman,Philadelphia Phillies '47
+1947,GG,NL,RF,Ralph Kiner,Forbes Pirates
+1947,GG,AL,P,Hal Newhouser,1947 Detroit Tigers
+1947,GG,AL,C,Birdie Tebbetts,Boston Red Sox
+1947,GG,AL,1B,Jake Jones,Boston Red Sox
+1947,GG,AL,2B,Joe Gordon,Cleveland Indians
+1947,GG,AL,3B,Frankie Gustine,1947 Detroit Tigers
+1947,GG,AL,SS,Lou Boudreau,Cleveland Indians
+1947,GG,AL,LF,Hoot Evers,1947 Detroit Tigers
+1947,GG,AL,CF,Stan Spence,Boston Red Sox
+1947,GG,AL,RF,Bobby Thomson,Boston Red Sox
+1948,MVP,NL,OF,Stan Musial,1948 St. Louis Cardinals
+1948,MVP,AL,OF,Ted Williams,Boston Red Sox
+1948,CY,NL,P,Harry Brecheen,1948 St. Louis Cardinals
+1948,CY,AL,P,Bob Lemon,Cleveland Indians
+1948,ROY,NL,2B,Tim Dobbins,Forbes Pirates
+1948,ROY,AL,P,Wally Cleaver,Cleveland Indians
+1948,FM,NL,P,Russ Christopher,Philadelphia Phillies '48
+1948,FM,AL,P,Satchel Paige,Cleveland Indians
+1948,SS,NL,P,Carl Scheib,Cincinnati Reds '48
+1948,SS,NL,C,Bruce Edwards,Cincinnati Reds '48
+1948,SS,NL,1B,Del Ennis,1948 St. Louis Cardinals
+1948,SS,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1948,SS,NL,3B,Sid Gordon,Forbes Pirates
+1948,SS,NL,SS,Stan Rojek,Forbes Pirates
+1948,SS,NL,LF,Ralph Kiner,Forbes Pirates
+1948,SS,NL,CF,Stan Musial,1948 St. Louis Cardinals
+1948,SS,NL,RF,Tommy Holmes,Brooklyn Dodgers
+1948,SS,AL,P,Gene Bearden,Saint Louis Browns
+1948,SS,AL,C,Birdie Tebbetts,Boston Red Sox
+1948,SS,AL,1B,Johnny Mize,New York Yankees
+1948,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1948,SS,AL,3B,Ken Keltner,Cleveland Indians
+1948,SS,AL,SS,Lou Boudreau,Cleveland Indians
+1948,SS,AL,LF,Ted Williams,Boston Red Sox
+1948,SS,AL,CF,Larry Doby,CHICAGO WHITE SOX
+1948,SS,AL,RF,Joe Dimaggio,New York Yankees
+1948,GG,NL,P,Bob Chesnes,Cincinnati Reds '48
+1948,GG,NL,C,Les Moss,Brooklyn Dodgers
+1948,GG,NL,1B,Eddie Waitkus,Philadelphia Phillies '48
+1948,GG,NL,2B,Don Kolloway,Forbes Pirates
+1948,GG,NL,3B,Andy Pafko,Brooklyn Dodgers
+1948,GG,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1948,GG,NL,LF,Sam Chapman,Philadelphia Phillies '48
+1948,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '48
+1948,GG,NL,RF,Carl Furillo,Ny Giants 48
+1948,GG,AL,P,Bob Lemon,Cleveland Indians
+1948,GG,AL,C,Buddy Rosar,Saint Louis Browns
+1948,GG,AL,1B,Eddie Robinson,1948 Detroit Tigers
+1948,GG,AL,2B,Jerry Priddy,New York Yankees
+1948,GG,AL,3B,Hank Majeski,New York Yankees
+1948,GG,AL,SS,Lou Boudreau,Cleveland Indians
+1948,GG,AL,LF,Tommy Henrich,New York Yankees
+1948,GG,AL,CF,Dom Dimaggio,New York Yankees
+1948,GG,AL,RF,Dave Philley,Saint Louis Browns
+1949,MVP,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1949,MVP,AL,OF,Ted Williams,Boston Red Sox
+1949,CY,NL,P,Don Newcombe,Brooklyn Dodgers
+1949,CY,AL,P,Virgil Trucks,Chicago White Sox
+1949,ROY,NL,P,Frankie Patterson,Forbes Pirates
+1949,ROY,AL,P,Adrain Schafer,Chicago White Sox
+1949,FM,NL,P,Nels Potter,Philadelphia Phillies '49
+1949,FM,AL,P,Mickey McDermott,New York Yankees
+1949,SS,NL,P,Don Newcombe,Brooklyn Dodgers
+1949,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1949,SS,NL,1B,Gil Hodges,Brooklyn Dodgers
+1949,SS,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1949,SS,NL,3B,Sid Gordon,Forbes Pirates
+1949,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1949,SS,NL,LF,Ralph Kiner,Forbes Pirates
+1949,SS,NL,CF,Stan Musial,1949 St. Louis Cardinals
+1949,SS,NL,RF,Del Ennis,1949 St. Louis Cardinals
+1949,SS,AL,P,Bob Lemon,Cleveland Indians
+1949,SS,AL,C,Yogi Berra,New York Yankees
+1949,SS,AL,1B,Ferris Fain,Saint Louis Browns
+1949,SS,AL,2B,Bobby Doerr,Boston Red Sox
+1949,SS,AL,3B,Bob Elliott,Chicago White Sox
+1949,SS,AL,SS,Eddie Joost,Boston Red Sox
+1949,SS,AL,LF,Ted Williams,Boston Red Sox
+1949,SS,AL,CF,Bobby Thomson,Boston Red Sox
+1949,SS,AL,RF,Dave Philley,Saint Louis Browns
+1949,GG,NL,P,Murry Dickson,Philadelphia Phillies '49
+1949,GG,NL,C,Roy Campanella,Brooklyn Dodgers
+1949,GG,NL,1B,Chuck Kress,Forbes Pirates
+1949,GG,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1949,GG,NL,3B,Red Schoendienst,NY Giants
+1949,GG,NL,SS,Marty Marion,1949 St. Louis Cardinals
+1949,GG,NL,LF,Sam Chapman,Philadelphia Phillies '49
+1949,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '49
+1949,GG,NL,RF,Clyde Vollmer,NY Giants
+1949,GG,AL,P,Johnny Schmitz,New York Yankees
+1949,GG,AL,C,Birdie Tebbetts,Boston Red Sox
+1949,GG,AL,1B,Mickey Vernon,Cleveland Indians
+1949,GG,AL,2B,Bobby Doerr,Boston Red Sox
+1949,GG,AL,3B,George Kell,Boston Red Sox
+1949,GG,AL,SS,Phil Rizzuto,New York Yankees
+1949,GG,AL,LF,Enos Slaughter,Saint Louis Browns
+1949,GG,AL,CF,Bobby Thomson,Boston Red Sox
+1949,GG,AL,RF,Dave Philley,Saint Louis Browns
+1950,MVP,NL,OF,Andy Pafko,Brooklyn Dodgers
+1950,MVP,AL,OF,Joe Dimaggio,New York Yankees
+1950,CY,NL,P,Billy Pierce,NY Giants
+1950,CY,AL,P,Ewell Blackwell,New York Yankees
+1950,ROY,NL,P,Joaquiin Andujar,1950 St. Louis Cardinals
+1950,ROY,AL,P,Leopold Fiction,Cleveland Indians
+1950,FM,NL,P,Mickey Harris,Brooklyn Dodgers
+1950,FM,AL,P,Whitey Ford,New York Yankees
+1950,SS,NL,P,Billy Pierce,NY Giants
+1950,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1950,SS,NL,1B,Gil Hodges,Brooklyn Dodgers
+1950,SS,NL,2B,Eddie Stanky,NY Giants
+1950,SS,NL,3B,Hank Thompson,NY Giants
+1950,SS,NL,SS,Alvin Dark,NY Giants
+1950,SS,NL,LF,Del Ennis,1950 St. Louis Cardinals
+1950,SS,NL,CF,Andy Pafko,Brooklyn Dodgers
+1950,SS,NL,RF,Carl Furillo,NY Giants
+1950,SS,AL,P,Fred Hutchinson,1950 Detroit Tigers
+1950,SS,AL,C,Yogi Berra,New York Yankees
+1950,SS,AL,1B,Walt Dropo,Boston Red Sox
+1950,SS,AL,2B,Jerry Priddy,New York Yankees
+1950,SS,AL,3B,George Kell,Boston Red Sox
+1950,SS,AL,SS,Vern Stephens,Chicago White Sox
+1950,SS,AL,LF,Vic Wertz,1950 Detroit Tigers
+1950,SS,AL,CF,Larry Doby,Chicago White Sox
+1950,SS,AL,RF,Don Lenhardt,Saint Louis Browns '50
+1950,GG,NL,P,Howie Fox,Philadelphia Phillies '50
+1950,GG,NL,C,Andy Seminick,Philadelphia Phillies '50
+1950,GG,NL,1B,Eddie Waitkus,Philadelphia Phillies '50
+1950,GG,NL,2B,Eddie Stanky,NY Giants
+1950,GG,NL,3B,Johnny Pesky,Philadelphia Phillies '50
+1950,GG,NL,SS,Alvin Dark,NY Giants
+1950,GG,NL,LF,Sam Chapman,Philadelphia Phillies '50
+1950,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '50
+1950,GG,NL,RF,Whitey Lockman,Cincinnati Reds '50
+1950,GG,AL,P,Sid Hudson,1950 Detroit Tigers
+1950,GG,AL,C,Yogi Berra,New York Yankees
+1950,GG,AL,1B,Earl Torgeson,Chicago White Sox
+1950,GG,AL,2B,Jerry Priddy,New York Yankees
+1950,GG,AL,3B,Al Rosen,Cleveland Indians
+1950,GG,AL,SS,Roy Smalley,Saint Louis Browns '50
+1950,GG,AL,LF,Johnny Groth,Chicago White Sox
+1950,GG,AL,CF,Bobby Thomson,Boston Red Sox
+1950,GG,AL,RF,Dick Kokos,Boston Red Sox
+1951,MVP,NL,OF,Stan Musial,1951 St. Louis Cardinals
+1951,MVP,AL,OF,Ted Williams,Boston Red Sox
+1951,CY,NL,P,Warren Spahn,NY Giants
+1951,CY,AL,P,Early Wynn,Chicago White Sox
+1951,ROY,NL,OF,Peter Tork,Forbes Pirates
+1951,ROY,AL,OF,Ivan Oder,Cleveland Indians
+1951,FM,NL,P,Frank Smith,Cincinnati Reds '51
+1951,FM,AL,P,Luis Aloma,Chicago White Sox
+1951,SS,NL,P,Carl Scheib,Cincinnati Reds '51
+1951,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1951,SS,NL,1B,Stan Musial,1951 St. Louis Cardinals
+1951,SS,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1951,SS,NL,3B,Willie Jones,Brooklyn Dodgers
+1951,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1951,SS,NL,LF,Hank Sauer,1951 St. Louis Cardinals
+1951,SS,NL,CF,Richie Ashburn,Philadelphia Phillies '51
+1951,SS,NL,RF,Carl Furillo,NY Giants
+1951,SS,AL,P,Mel Parnell,Boston Red Sox
+1951,SS,AL,C,Yogi Berra,New York Yankees
+1951,SS,AL,1B,Eddie Robinson,1951 Detroit Tigers
+1951,SS,AL,2B,Bobby Avila,Cleveland Indians
+1951,SS,AL,3B,Dave Philley,Saint Louis Browns
+1951,SS,AL,SS,Eddie Joost,Boston Red Sox
+1951,SS,AL,LF,Ted Williams,Boston Red Sox
+1951,SS,AL,CF,Gus Zernial,1951 Detroit Tigers
+1951,SS,AL,RF,Ralph Kiner,Boston Red Sox
+1951,GG,NL,P,Jim Hearn,NY Giants
+1951,GG,NL,C,Roy Campanella,Brooklyn Dodgers
+1951,GG,NL,1B,Stan Musial,1951 St. Louis Cardinals
+1951,GG,NL,2B,Eddie Stanky,NY Giants
+1951,GG,NL,3B,Randy Jackson,Philadelphia Phillies '51
+1951,GG,NL,SS,Alvin Dark,NY Giants
+1951,GG,NL,LF,Willie Mays,NY Giants
+1951,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '51
+1951,GG,NL,RF,Carl Furillo,NY Giants
+1951,GG,AL,P,Johnny Sain,Cleveland Indians
+1951,GG,AL,C,Yogi Berra,New York Yankees
+1951,GG,AL,1B,Eddie Robinson,1951 Detroit Tigers
+1951,GG,AL,2B,Bobby Avila,Cleveland Indians
+1951,GG,AL,3B,Vern Stephens,Chicago White Sox
+1951,GG,AL,SS,Chico Carrasquel,Chicago White Sox
+1951,GG,AL,LF,Jim Delsing,Saint Louis Browns
+1951,GG,AL,CF,Jim Busby,Cleveland Indians
+1951,GG,AL,RF,Gil Coan,Cleveland Indians
+1952,MVP,NL,OF,Stan Musial,1952 St. Louis Cardinals
+1952,MVP,AL,OF,Minnie Minoso,Chicago White Sox
+1952,CY,NL,P,Warren Spahn,NY Giants
+1952,CY,AL,P,Bob Rush,Chicago White Sox
+1952,ROY,NL,SS,Jerry Downing,Forbes Pirates
+1952,ROY,AL,OF,Jett Reardon,Cleveland Indians
+1952,FM,NL,P,Andy Hansen,Forbes Pirates
+1952,FM,AL,P,Harry Dorish,Boston Red Sox
+1952,SS,NL,P,Paul Minner,Brooklyn Dodgers
+1952,SS,NL,C,Smoky Burgess,Cincinnati Reds '52
+1952,SS,NL,1B,Gil Hodges,Brooklyn Dodgers
+1952,SS,NL,2B,Jackie Robinson,Brooklyn Dodgers
+1952,SS,NL,3B,Hank Thompson,NY Giants
+1952,SS,NL,SS,Alvin Dark,NY Giants
+1952,SS,NL,LF,Hank Sauer,1952 St. Louis Cardinals
+1952,SS,NL,CF,Stan Musial,1952 St. Louis Cardinals
+1952,SS,NL,RF,Andy Pafko,Brooklyn Dodgers
+1952,SS,AL,P,Spec Shea,New York Yankees
+1952,SS,AL,C,Yogi Berra,New York Yankees
+1952,SS,AL,1B,Ferris Fain,Saint Louis Browns
+1952,SS,AL,2B,Bobby Avila,Cleveland Indians
+1952,SS,AL,3B,Al Rosen,Cleveland Indians
+1952,SS,AL,SS,Eddie Joost,Boston Red Sox
+1952,SS,AL,LF,Ralph Kiner,Boston Red Sox
+1952,SS,AL,CF,Minnie Minoso,Chicago White Sox
+1952,SS,AL,RF,Hank Bauer,New York Yankees
+1952,GG,NL,P,Murry Dickson,Philadelphia Phillies '52
+1952,GG,NL,C,Roy Campanella,Brooklyn Dodgers
+1952,GG,NL,1B,Eddie Waitkus,Philadelphia Phillies '52
+1952,GG,NL,2B,Red Schoendienst,NY Giants
+1952,GG,NL,3B,Willie Jones,Brooklyn Dodgers
+1952,GG,NL,SS,Johnny Logan,Forbes Pirates
+1952,GG,NL,LF,Hank Sauer,1952 St. Louis Cardinals
+1952,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '52
+1952,GG,NL,RF,Frank Baumholtz,Philadelphia Phillies '52
+1952,GG,AL,P,Dizzy Trout,Boston Red Sox
+1952,GG,AL,C,Clint Courtney,Saint Louis Browns
+1952,GG,AL,1B,Dick Sisler,Chicago White Sox
+1952,GG,AL,2B,Nellie Fox,Chicago White Sox
+1952,GG,AL,3B,Gil McDougald,New York Yankees
+1952,GG,AL,SS,Phil Rizzuto,New York Yankees
+1952,GG,AL,LF,Larry Doby,Chicago White Sox
+1952,GG,AL,CF,Jim Rivera,Saint Louis Browns
+1952,GG,AL,RF,Dave Philley,Saint Louis Browns
+1953,MVP,NL,OF,Duke Snider,NY Giants
+1953,MVP,AL,3B,Al Rosen,Cleveland Indians
+1953,CY,NL,P,Warren Spahn,NY Giants
+1953,CY,AL,P,Mike Garcia,Cleveland Indians
+1953,ROY,NL,1B,Jonathan Allen,Philadelphia Phillies '53
+1953,ROY,AL,P,Benjamin Beast,CHICAGO WHITE SOX
+1953,FM,NL,P,Clem Labine,Forbes Pirates
+1953,FM,AL,P,Chuck Stobbs,Boston Red Sox
+1953,SS,NL,P,Johnny Lindell,Cincinnati Reds '53
+1953,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1953,SS,NL,1B,Ted Kluszewski,Cincinnati Reds '53
+1953,SS,NL,2B,Red Schoendienst,NY Giants
+1953,SS,NL,3B,Hank Thompson,NY Giants
+1953,SS,NL,SS,Alvin Dark,NY Giants
+1953,SS,NL,LF,Enos Slaughter,Cincinnati Reds '53
+1953,SS,NL,CF,Stan Musial,1953 St. Louis Cardinals
+1953,SS,NL,RF,Gus Bell,Cincinnati Reds '53
+1953,SS,AL,P,Early Wynn,CHICAGO WHITE SOX
+1953,SS,AL,C,Yogi Berra,New York Yankees
+1953,SS,AL,1B,Mickey Vernon,Cleveland Indians
+1953,SS,AL,2B,Eddie Yost,1953 Detroit Tigers
+1953,SS,AL,3B,Al Rosen,Cleveland Indians
+1953,SS,AL,SS,Harvey Kuenn,1953 Detroit Tigers
+1953,SS,AL,LF,Minnie Minoso,CHICAGO WHITE SOX
+1953,SS,AL,CF,Gus Zernial,1953 Detroit Tigers
+1953,SS,AL,RF,Ralph Kiner,Boston Red Sox
+1953,GG,NL,P,Jim Hearn,NY Giants
+1953,GG,NL,C,Roy Campanella,Brooklyn Dodgers
+1953,GG,NL,1B,Steve Bilko,1953 St. Louis Cardinals
+1953,GG,NL,2B,Red Schoendienst,NY Giants
+1953,GG,NL,3B,Hank Thompson,NY Giants
+1953,GG,NL,SS,Johnny Logan,Forbes Pirates
+1953,GG,NL,LF,Tom Umphlett,Forbes Pirates
+1953,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '53
+1953,GG,NL,RF,Gus Bell,Cincinnati Reds '53
+1953,GG,AL,P,Bob Lemon,Cleveland Indians
+1953,GG,AL,C,Yogi Berra,New York Yankees
+1953,GG,AL,1B,Mickey Vernon,Cleveland Indians
+1953,GG,AL,2B,Nellie Fox,CHICAGO WHITE SOX
+1953,GG,AL,3B,Gil McDougald,New York Yankees
+1953,GG,AL,SS,Chico Carrasquel,CHICAGO WHITE SOX
+1953,GG,AL,LF,Jim Delsing,Saint Louis Browns
+1953,GG,AL,CF,Jim Busby,Cleveland Indians
+1953,GG,AL,RF,Larry Doby,CHICAGO WHITE SOX
+1954,MVP,NL,OF,Willie Mays,NY Giants
+1954,MVP,AL,OF,Ted Williams,Boston Red Sox
+1954,CY,NL,P,Steve Gromek,NY Giants
+1954,CY,AL,P,Early Wynn,Chicago White Sox
+1954,ROY,NL,1B,Brian Gust,Philadelphia Phillies '54
+1954,ROY,AL,C,Dickie Nicholas,Chicago White Sox
+1954,FM,NL,P,Frank Smith,NY Giants
+1954,FM,AL,P,Don Mossi,1954 Detroit Tigers
+1954,SS,NL,P,Harvey Haddix,Forbes Pirates
+1954,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1954,SS,NL,1B,Ted Kluszewski,Cincinnati Redlegs
+1954,SS,NL,2B,Red Schoendienst,NY Giants
+1954,SS,NL,3B,Hank Thompson,NY Giants
+1954,SS,NL,SS,Pee Wee Reese,Brooklyn Dodgers
+1954,SS,NL,LF,Duke Snider,NY Giants
+1954,SS,NL,CF,Willie Mays,NY Giants
+1954,SS,NL,RF,Hank Sauer,1954 St. Louis Cardinals
+1954,SS,AL,P,Art Houtteman,1954 Detroit Tigers
+1954,SS,AL,C,Yogi Berra,New York Yankees
+1954,SS,AL,1B,Mickey Vernon,Cleveland Indians
+1954,SS,AL,2B,Bobby Avila,Cleveland Indians
+1954,SS,AL,3B,Eddie Mathews,1954 Detroit Tigers
+1954,SS,AL,SS,Pete Runnels,Boston Red Sox
+1954,SS,AL,LF,Ted Williams,Boston Red Sox
+1954,SS,AL,CF,Mickey Mantle,New York Yankees
+1954,SS,AL,RF,Ralph Kiner,Boston Red Sox
+1954,GG,NL,P,Johnny Klippstein,Cincinnati Redlegs
+1954,GG,NL,C,Roy Campanella,Brooklyn Dodgers
+1954,GG,NL,1B,Gil Hodges,Brooklyn Dodgers
+1954,GG,NL,2B,Red Schoendienst,NY Giants
+1954,GG,NL,3B,Andy Carey,Brooklyn Dodgers
+1954,GG,NL,SS,Johnny Logan,Forbes Pirates
+1954,GG,NL,LF,Duke Snider,NY Giants
+1954,GG,NL,CF,Willie Mays,NY Giants
+1954,GG,NL,RF,Gus Bell,Cincinnati Redlegs
+1954,GG,AL,P,Tom Morgan,1954 Detroit Tigers
+1954,GG,AL,C,Frank House,1954 Detroit Tigers
+1954,GG,AL,1B,Whitey Lockman,Baltimore Orioles
+1954,GG,AL,2B,Bobby Avila,Cleveland Indians
+1954,GG,AL,3B,Ray Boone,Boston Red Sox
+1954,GG,AL,SS,Harvey Kuenn,1954 Detroit Tigers
+1954,GG,AL,LF,Minnie Minoso,Chicago White Sox
+1954,GG,AL,CF,Jim Busby,Cleveland Indians
+1954,GG,AL,RF,Roy Sievers,Baltimore Orioles
+1955,MVP,NL,OF,Willie Mays,Ny Giants
+1955,MVP,AL,OF,Mickey Mantle,New York Yankees
+1955,CY,NL,P,Robin Roberts,Philadelphia Phillies '55
+1955,CY,AL,P,Whitey Ford,New York Yankees
+1955,ROY,NL,3B,Charlie Martin,Forbes Pirates
+1955,ROY,AL,3B,Otto Willenbrink,New York Yankees
+1955,FM,NL,P,Hersh Freeman,Cincinnati Redlegs
+1955,FM,AL,P,Ellis Kinder,Chicago White Sox
+1955,SS,NL,P,Don Newcombe,Brooklyn Dodgers
+1955,SS,NL,C,Roy Campanella,Brooklyn Dodgers
+1955,SS,NL,1B,Ted Kluszewski,Cincinnati Redlegs
+1955,SS,NL,2B,Johnny Temple,Cincinnati Redlegs
+1955,SS,NL,3B,Hank Thompson,Ny Giants
+1955,SS,NL,SS,Ernie Banks,Cincinnati Redlegs
+1955,SS,NL,LF,Wally Post,Cincinnati Redlegs
+1955,SS,NL,CF,Willie Mays,Ny Giants
+1955,SS,NL,RF,Carl Furillo,Ny Giants
+1955,SS,AL,P,Willard Nixon,Boston Red Sox
+1955,SS,AL,C,Yogi Berra,New York Yankees
+1955,SS,AL,1B,Walt Dropo,1955 Detroit Tigers
+1955,SS,AL,2B,Bobby Avila,Cleveland Indians
+1955,SS,AL,3B,Eddie Mathews,1955 Detroit Tigers
+1955,SS,AL,SS,Harvey Kuenn,1955 Detroit Tigers
+1955,SS,AL,LF,Ted Williams,Boston Red Sox
+1955,SS,AL,CF,Mickey Mantle,New York Yankees
+1955,SS,AL,RF,Al Smith,Boston Red Sox
+1955,GG,NL,P,Chet Nichols Jr.,Cincinnati Redlegs
+1955,GG,NL,C,Del Crandall,Ny Giants
+1955,GG,NL,1B,Ted Kluszewski,Cincinnati Redlegs
+1955,GG,NL,2B,Gene Baker,Philadelphia Phillies '55
+1955,GG,NL,3B,Don Hoak,Cincinnati Redlegs
+1955,GG,NL,SS,Ernie Banks,Cincinnati Redlegs
+1955,GG,NL,LF,Duke Snider,Ny Giants
+1955,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '55
+1955,GG,NL,RF,Irv Noren,1955 St. Louis Cardinals
+1955,GG,AL,P,Tom Brewer,Boston Red Sox
+1955,GG,AL,C,Sammy White,Boston Red Sox
+1955,GG,AL,1B,Norm Zauchin,Boston Red Sox
+1955,GG,AL,2B,Nellie Fox,Chicago White Sox
+1955,GG,AL,3B,Hector Lopez,New York Yankees
+1955,GG,AL,SS,Chico Carrasquel,Chicago White Sox
+1955,GG,AL,LF,Jim Piersall,Cleveland Indians
+1955,GG,AL,CF,Mickey Mantle,New York Yankees
+1955,GG,AL,RF,Gus Zernial,1955 Detroit Tigers
+1956,MVP,NL,OF,Duke Snider,NY Giants
+1956,MVP,AL,OF,Mickey Mantle,New York Yankees
+1956,CY,NL,P,Johnny Antonelli,NY Giants
+1956,CY,AL,P,Early Wynn,White Sox
+1956,ROY,NL,P,Thaddeus Lowenthal,Brooklyn Dodgers
+1956,ROY,AL,OF,Alejandro Mohrhaus,Cleveland Indians
+1956,FM,NL,P,Tom Acker,Forbes Pirates
+1956,FM,AL,P,Tom Sturdivant,New York Yankees
+1956,SS,NL,P,Jim Wilson,Forbes Pirates
+1956,SS,NL,C,Ed Bailey,NY Giants
+1956,SS,NL,1B,Hank Aaron,Cincinnati Redlegs
+1956,SS,NL,2B,Jim Gilliam,Brooklyn Dodgers
+1956,SS,NL,3B,Ken Boyer,1956 St. Louis Cardinals
+1956,SS,NL,SS,Ernie Banks,Cincinnati Redlegs
+1956,SS,NL,LF,Wally Moon,Brooklyn Dodgers
+1956,SS,NL,CF,Willie Mays,NY Giants
+1956,SS,NL,RF,Duke Snider,NY Giants
+1956,SS,AL,P,Dick Donovan,Cleveland Indians
+1956,SS,AL,C,Yogi Berra,New York Yankees
+1956,SS,AL,1B,Pete Runnels,Boston Red Sox
+1956,SS,AL,2B,Nellie Fox,White Sox
+1956,SS,AL,3B,Eddie Mathews,1956 Detroit Tigers
+1956,SS,AL,SS,Harvey Kuenn,1956 Detroit Tigers
+1956,SS,AL,LF,Ted Williams,Boston Red Sox
+1956,SS,AL,CF,Mickey Mantle,New York Yankees
+1956,SS,AL,RF,Jim Piersall,Cleveland Indians
+1956,GG,NL,P,Murry Dickson,Philadelphia Phillies '56
+1956,GG,NL,C,Ed Bailey,NY Giants
+1956,GG,NL,1B,Bill White,1956 St. Louis Cardinals
+1956,GG,NL,2B,Don Blasingame,NY Giants
+1956,GG,NL,3B,Randy Jackson,Philadelphia Phillies '56
+1956,GG,NL,SS,Johnny Logan,Forbes Pirates
+1956,GG,NL,LF,Wally Post,Cincinnati Redlegs
+1956,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '56
+1956,GG,NL,RF,Duke Snider,NY Giants
+1956,GG,AL,P,Bob Lemon,Cleveland Indians
+1956,GG,AL,C,Gus Triandos,Baltimore Orioles
+1956,GG,AL,1B,Earl Torgeson,White Sox
+1956,GG,AL,2B,Nellie Fox,White Sox
+1956,GG,AL,3B,Hector Lopez,New York Yankees
+1956,GG,AL,SS,Don Buddin,Cleveland Indians
+1956,GG,AL,LF,Alejandro Mohrhaus,Cleveland Indians
+1956,GG,AL,CF,Mickey Mantle,New York Yankees
+1956,GG,AL,RF,Jim Piersall,Cleveland Indians
+1957,MVP,NL,OF,Willie Mays,NY Giants
+1957,MVP,AL,OF,Ted Williams,Boston Red Sox
+1957,CY,NL,P,Billy Pierce,NY Giants
+1957,CY,AL,P,Billy O'Dell,Baltimore Orioles
+1957,ROY,NL,P,Dick Knauer,Brooklyn Dodgers
+1957,ROY,AL,C,Kirk Mayfield,Washington Ogre
+1957,FM,NL,P,Marv Grissom,NY Giants
+1957,FM,AL,P,Billy O'Dell,Baltimore Orioles
+1957,SS,NL,P,Curt Simmons,1957 St. Louis Cardinals
+1957,SS,NL,C,Ed Bailey,NY Giants
+1957,SS,NL,1B,Stan Musial,1957 St. Louis Cardinals
+1957,SS,NL,2B,Don Blasingame,NY Giants
+1957,SS,NL,3B,Don Hoak,Cincinnati Redlegs
+1957,SS,NL,SS,Ernie Banks,Cincinnati Redlegs
+1957,SS,NL,LF,Hank Aaron,Cincinnati Redlegs
+1957,SS,NL,CF,Willie Mays,NY Giants
+1957,SS,NL,RF,Red Schoendienst,NY Giants
+1957,SS,AL,P,Chuck Stobbs,Boston Red Sox
+1957,SS,AL,C,Yogi Berra,New York Yankees
+1957,SS,AL,1B,Vic Wertz,1957 Detroit Tigers
+1957,SS,AL,2B,Nellie Fox,Washington Ogre
+1957,SS,AL,3B,Eddie Mathews,1957 Detroit Tigers
+1957,SS,AL,SS,Gil McDougald,New York Yankees
+1957,SS,AL,LF,Ted Williams,Boston Red Sox
+1957,SS,AL,CF,Mickey Mantle,New York Yankees
+1957,SS,AL,RF,Rocky Colavito,Cleveland Indians
+1957,GG,NL,P,Don Drysdale,Brooklyn Dodgers
+1957,GG,NL,C,Ed Bailey,NY Giants
+1957,GG,NL,1B,Stan Musial,1957 St. Louis Cardinals
+1957,GG,NL,2B,Don Blasingame,NY Giants
+1957,GG,NL,3B,Dick Williams,Brooklyn Dodgers
+1957,GG,NL,SS,Johnny Logan,Forbes Pirates
+1957,GG,NL,LF,Duke Snider,NY Giants
+1957,GG,NL,CF,Richie Ashburn,Philadelphia Phillies '57
+1957,GG,NL,RF,Red Schoendienst,NY Giants
+1957,GG,AL,P,Tom Brewer,Boston Red Sox
+1957,GG,AL,C,Hal W. Smith,Baltimore Orioles
+1957,GG,AL,1B,Bill Skowron,New York Yankees
+1957,GG,AL,2B,Nellie Fox,Washington Ogre
+1957,GG,AL,3B,Eddie Mathews,1957 Detroit Tigers
+1957,GG,AL,SS,Gil McDougald,New York Yankees
+1957,GG,AL,LF,Roger Maris,Cleveland Indians
+1957,GG,AL,CF,Jim Piersall,Cleveland Indians
+1957,GG,AL,RF,Rocky Colavito,Cleveland Indians
+1958,MVP,NL,OF,Willie Mays,San Fran Giants
+1958,MVP,AL,OF,Mickey Mantle,New York Yankees
+1958,CY,NL,P,Warren Spahn,San Fran Giants
+1958,CY,AL,P,Paul Foytack,Detroit Tigers
+1958,ROY,NL,1B,Liberty Freeman,Forbes Pirates
+1958,ROY,AL,3B,Rob King,Washington Ogre
+1958,FM,NL,P,Don McMahon,San Fran Giants
+1958,FM,AL,P,Ryne Duren,Washington Ogre
+1958,SS,NL,P,Warren Spahn,San Fran Giants
+1958,SS,NL,C,Del Crandall,San Fran Giants
+1958,SS,NL,1B,Stan Musial,1958 St. Louis Cardinals
+1958,SS,NL,2B,Johnny Temple,Cincinnati Redlegs
+1958,SS,NL,3B,Vic Power,Philadelphia Phillies
+1958,SS,NL,SS,Ernie Banks,Cincinnati Redlegs
+1958,SS,NL,LF,Hank Aaron,Cincinnati Redlegs
+1958,SS,NL,CF,Willie Mays,San Fran Giants
+1958,SS,NL,RF,Jackie Jensen,Forbes Pirates
+1958,SS,AL,P,Paul Foytack,Detroit Tigers
+1958,SS,AL,C,Sherm Lollar,Cleveland Indians
+1958,SS,AL,1B,Dick Gernert,Detroit Tigers
+1958,SS,AL,2B,Pete Runnels,Boston Red Sox
+1958,SS,AL,3B,Frank Malzone,Boston Red Sox
+1958,SS,AL,SS,Luis Aparicio,Boston Red Sox
+1958,SS,AL,LF,Ted Williams,Boston Red Sox
+1958,SS,AL,CF,Mickey Mantle,New York Yankees
+1958,SS,AL,RF,Rocky Colavito,Cleveland Indians
+1958,GG,NL,P,Jim Brosnan,Cincinnati Redlegs
+1958,GG,NL,C,Clint Courtney,Forbes Pirates
+1958,GG,NL,1B,Dale Long,San Fran Giants
+1958,GG,NL,2B,Johnny Temple,Cincinnati Redlegs
+1958,GG,NL,3B,Ken Boyer,1958 St. Louis Cardinals
+1958,GG,NL,SS,Dick Groat,San Fran Giants
+1958,GG,NL,LF,Hank Aaron,Cincinnati Redlegs
+1958,GG,NL,CF,Richie Ashburn,Philadelphia Phillies
+1958,GG,NL,RF,Frank Robinson,Cincinnati Redlegs
+1958,GG,AL,P,Ned Garver,Baltimore Orioles
+1958,GG,AL,C,Gus Triandos,Baltimore Orioles
+1958,GG,AL,1B,Dick Gernert,Detroit Tigers
+1958,GG,AL,2B,Pete Runnels,Boston Red Sox
+1958,GG,AL,3B,Eddie Mathews,Detroit Tigers
+1958,GG,AL,SS,Don Buddin,Cleveland Indians
+1958,GG,AL,LF,Carl Furillo,Detroit Tigers
+1958,GG,AL,CF,Bobby Thomson,Boston Red Sox
+1958,GG,AL,RF,Bob Cerv,New York Yankees
+1959,MVP,NL,OF,Willie Mays,San Fran Giants
+1959,MVP,AL,3B,Eddie Mathews,1959 Detroit Tigers
+1959,CY,NL,P,Camilo Pascual,Cincinnati Reds '59
+1959,CY,AL,P,Early Wynn,Washington Ogre
+1959,ROY,NL,C,Carlos Sneller,Cincinnati Reds '59
+1959,ROY,AL,2B,Greg Allen,Washington Ogre
+1959,FM,NL,P,Don McMahon,San Fran Giants
+1959,FM,AL,P,Ryne Duren,Washington Ogre
+1959,SS,NL,P,Camilo Pascual,Cincinnati Reds '59
+1959,SS,NL,C,Del Crandall,San Fran Giants
+1959,SS,NL,1B,Frank Robinson,Cincinnati Reds '59
+1959,SS,NL,2B,Johnny Temple,Cincinnati Reds '59
+1959,SS,NL,3B,Don Hoak,Cincinnati Reds '59
+1959,SS,NL,SS,Ernie Banks,Cincinnati Reds '59
+1959,SS,NL,LF,Hank Aaron,Cincinnati Reds '59
+1959,SS,NL,CF,Willie Mays,San Fran Giants
+1959,SS,NL,RF,Jackie Jensen,Forbes Pirates
+1959,SS,AL,P,Early Wynn,Washington Ogre
+1959,SS,AL,C,Sherm Lollar,Cleveland Indians
+1959,SS,AL,1B,Tito Francona,Washington Ogre
+1959,SS,AL,2B,Pete Runnels,Boston Red Sox
+1959,SS,AL,3B,Eddie Mathews,1959 Detroit Tigers
+1959,SS,AL,SS,Luis Aparicio,Boston Red Sox
+1959,SS,AL,LF,Rocky Colavito,Cleveland Indians
+1959,SS,AL,CF,Mickey Mantle,New York Yankees
+1959,SS,AL,RF,Harvey Kuenn,1959 Detroit Tigers
+1959,GG,NL,P,Camilo Pascual,Cincinnati Reds '59
+1959,GG,NL,C,Del Crandall,San Fran Giants
+1959,GG,NL,1B,Joe Adcock,San Fran Giants
+1959,GG,NL,2B,Tony Taylor,Philadelphia Phillies
+1959,GG,NL,3B,Don Hoak,Cincinnati Reds '59
+1959,GG,NL,SS,Ernie Banks,Cincinnati Reds '59
+1959,GG,NL,LF,Harry Anderson,Philadelphia Phillies
+1959,GG,NL,CF,Vada Pinson,Cincinnati Reds '59
+1959,GG,NL,RF,Jackie Jensen,Forbes Pirates
+1959,GG,AL,P,Tom Brewer,Boston Red Sox
+1959,GG,AL,C,Yogi Berra,New York Yankees
+1959,GG,AL,1B,Vic Power,Cleveland Indians
+1959,GG,AL,2B,Nellie Fox,Washington Ogre
+1959,GG,AL,3B,Frank Malzone,Boston Red Sox
+1959,GG,AL,SS,Tony Kubek,New York Yankees
+1959,GG,AL,LF,Rocky Colavito,Cleveland Indians
+1959,GG,AL,CF,Jim Landis,Boston Red Sox
+1959,GG,AL,RF,Jim Piersall,Cleveland Indians
+1960,MVP,NL,1B,Frank Robinson,Cincinnati Reds '60
+1960,MVP,AL,OF,Roger Maris,Cleveland Indians
+1960,CY,NL,P,Mike McCormick,San Francisco Giants
+1960,CY,AL,P,Bob Friend,New York Yankees
+1960,ROY,NL,OF,Alex Diaz,Philadelphia Phillies
+1960,ROY,AL,P,Terry Mulholland,Washington Ogre
+1960,FM,NL,P,Johnny Antonelli,San Francisco Giants
+1960,FM,AL,P,Joe Schaffernoth,Washington Ogre
+1960,SS,NL,P,Don Drysdale,Los Angeles Dodgers '60
+1960,SS,NL,C,Ed Bailey,Cincinnati Reds '60
+1960,SS,NL,1B,Joe Adcock,San Francisco Giants
+1960,SS,NL,2B,Charlie Neal,Los Angeles Dodgers '60
+1960,SS,NL,3B,Ken Boyer,1960 St. Louis Cardinals
+1960,SS,NL,SS,Ernie Banks,Cincinnati Reds '60
+1960,SS,NL,LF,Frank Robinson,Cincinnati Reds '60
+1960,SS,NL,CF,Willie Mays,San Francisco Giants
+1960,SS,NL,RF,Hank Aaron,Cincinnati Reds '60
+1960,SS,AL,P,Frank Lary,1960 Detroit Tigers
+1960,SS,AL,1B,Norm Cash,1960 Detroit Tigers
+1960,SS,AL,2B,Jerry Lumpe,New York Yankees
+1960,SS,AL,3B,Eddie Mathews,1960 Detroit Tigers
+1960,SS,AL,SS,Woodie Held,Washington Ogre
+1960,SS,AL,LF,Roger Maris,Cleveland Indians
+1960,SS,AL,CF,Mickey Mantle,New York Yankees
+1960,SS,AL,RF,Rocky Colavito,Cleveland Indians
+1960,GG,NL,P,Lew Burdette,Forbes Pirates
+1960,GG,NL,C,Earl Battey,Philadelphia Phillies
+1960,GG,NL,1B,Joe Adcock,San Francisco Giants
+1960,GG,NL,2B,Frank Bolling,Cincinnati Reds '60
+1960,GG,NL,3B,Eddie Kasko,Forbes Pirates
+1960,GG,NL,SS,Ernie Banks,Cincinnati Reds '60
+1960,GG,NL,LF,Frank Robinson,Cincinnati Reds '60
+1960,GG,NL,CF,Vada Pinson,Cincinnati Reds '60
+1960,GG,NL,RF,Norm Siebern,San Francisco Giants
+1960,GG,AL,P,Tom Brewer,Boston Red Sox
+1960,GG,AL,C,Yogi Berra,New York Yankees
+1960,GG,AL,1B,Bill Skowron,New York Yankees
+1960,GG,AL,2B,Nellie Fox,Washington Ogre
+1960,GG,AL,3B,Brooks Robinson,Baltimore Orioles
+1960,GG,AL,SS,Luis Aparicio,Boston Red Sox
+1960,GG,AL,LF,Roger Maris,Cleveland Indians
+1960,GG,AL,CF,Jim Landis,Boston Red Sox
+1960,GG,AL,RF,Bill Tuttle,Baltimore Orioles
+1961,MVP,NL,1B,Orlando Cepeda,1961 St. Louis Cardinals
+1961,MVP,AL,OF,Mickey Mantle,New York Yankees
+1961,CY,NL,P,Camilo Pascual,1961 Cincinnati Reds
+1961,CY,AL,P,Bennie Daniels,Cleveland Indians
+1961,ROY,NL,OF,John Morris,1961 St. Louis Cardinals
+1961,ROY,AL,OF,Eric Davis,1961 Detroit Tigers
+1961,FM,NL,P,Stu Miller,San Francisco Giants
+1961,FM,AL,P,Jim Coates,New York Yankees
+1961,SS,NL,P,Curt Simmons,1961 St. Louis Cardinals
+1961,SS,NL,C,Earl Battey,Philadelphia Phillies
+1961,SS,NL,1B,Harmon Killebrew,Philadelphia Phillies
+1961,SS,NL,2B,Bobby Richardson,Philadelphia Phillies
+1961,SS,NL,3B,Ron Santo,Philadelphia Phillies
+1961,SS,NL,SS,Ernie Banks,1961 Cincinnati Reds
+1961,SS,NL,LF,Wally Moon,Los Angeles Dodgers
+1961,SS,NL,CF,Vada Pinson,1961 Cincinnati Reds
+1961,SS,NL,RF,Hank Aaron,1961 Cincinnati Reds
+1961,SS,AL,P,Frank Lary,1961 Detroit Tigers
+1961,SS,AL,C,Johnny Romano,Cleveland Indians
+1961,SS,AL,1B,Norm Cash,1961 Detroit Tigers
+1961,SS,AL,2B,Jerry Lumpe,New York Yankees
+1961,SS,AL,3B,Eddie Mathews,1961 Detroit Tigers
+1961,SS,AL,SS,Dick Howser,Cleveland Indians
+1961,SS,AL,LF,Rocky Colavito,Cleveland Indians
+1961,SS,AL,CF,Mickey Mantle,New York Yankees
+1961,SS,AL,RF,Roger Maris,Cleveland Indians
+1961,GG,NL,P,Bob Purkey,Forbes Pirates
+1961,GG,NL,C,Ed Bailey,1961 Cincinnati Reds
+1961,GG,NL,1B,Joe Adcock,San Francisco Giants
+1961,GG,NL,2B,Frank Bolling,1961 Cincinnati Reds
+1961,GG,NL,3B,Danny O'Connell,Forbes Pirates
+1961,GG,NL,SS,Roy McMillan,Philadelphia Phillies
+1961,GG,NL,LF,Frank Robinson,1961 Cincinnati Reds
+1961,GG,NL,CF,Vada Pinson,1961 Cincinnati Reds
+1961,GG,NL,RF,Hank Aaron,1961 Cincinnati Reds
+1961,GG,AL,P,Frank Lary,1961 Detroit Tigers
+1961,GG,AL,C,Gus Triandos,Baltimore Orioles
+1961,GG,AL,1B,Vic Power,Cleveland Indians
+1961,GG,AL,2B,Chuck Schilling,Baltimore Orioles
+1961,GG,AL,3B,Clete Boyer,Boston Red Sox
+1961,GG,AL,SS,Tony Kubek,New York Yankees
+1961,GG,AL,LF,Rocky Colavito,Cleveland Indians
+1961,GG,AL,CF,Jim Landis,Boston Red Sox
+1961,GG,AL,RF,Lenny Green,Boston Red Sox
+1962,MVP,NL,OF,Frank Robinson,1962 Cincinnati Reds
+1962,MVP,AL,OF,Rocky Colavito,Cleveland Indians
+1962,CY,NL,P,Camilo Pascual,1962 Cincinnati Reds
+1962,CY,AL,P,Whitey Ford,New York Yankees
+1962,ROY,NL,P,Tink Hence,1962 St. Louis Cardinals
+1962,ROY,AL,2B,Eric Young,Minni Twin Ogre
+1962,FM,NL,P,Jim Brosnan,1962 Cincinnati Reds
+1962,FM,AL,P,Ron Perranoski,Minni Twin Ogre
+1962,SS,NL,P,Ray Herbert,1962 Cincinnati Reds
+1962,SS,NL,C,Johnny Edwards,1962 Cincinnati Reds
+1962,SS,NL,1B,Ernie Banks,1962 Cincinnati Reds
+1962,SS,NL,2B,Orlando Cepeda,1962 St. Louis Cardinals
+1962,SS,NL,3B,Ken Boyer,1962 St. Louis Cardinals
+1962,SS,NL,SS,Maury Wills,Los Angeles Dodgers
+1962,SS,NL,LF,Frank Robinson,1962 Cincinnati Reds
+1962,SS,NL,CF,Tommy Davis,Los Angeles Dodgers
+1962,SS,NL,RF,Hank Aaron,1962 Cincinnati Reds
+1962,SS,AL,P,Dick Donovan,Cleveland Indians
+1962,SS,AL,C,Johnny Romano,Cleveland Indians
+1962,SS,AL,1B,Norm Cash,1962 Detroit Tigers
+1962,SS,AL,2B,Jerry Lumpe,New York Yankees
+1962,SS,AL,3B,Eddie Mathews,1962 Detroit Tigers
+1962,SS,AL,SS,Tom Tresh,New York Yankees
+1962,SS,AL,LF,Rocky Colavito,Cleveland Indians
+1962,SS,AL,CF,Mickey Mantle,New York Yankees
+1962,SS,AL,RF,Carl Yastrzemski,Boston Red Sox
+1962,GG,NL,P,Jim Kaat,Philadelphia Phillies
+1962,GG,NL,C,Johnny Edwards,1962 Cincinnati Reds
+1962,GG,NL,1B,Ernie Banks,1962 Cincinnati Reds
+1962,GG,NL,2B,Bill Mazeroski,Forbes Pirates
+1962,GG,NL,3B,Ed Charles,Los Angeles Dodgers
+1962,GG,NL,SS,Eddie Bressoud,1962 St. Louis Cardinals
+1962,GG,NL,LF,Frank Robinson,1962 Cincinnati Reds
+1962,GG,NL,CF,Willie Mays,San Francisco Giants
+1962,GG,NL,RF,Hank Aaron,1962 Cincinnati Reds
+1962,GG,AL,P,Roger Craig,Minni Twin Ogre
+1962,GG,AL,C,Johnny Romano,Cleveland Indians
+1962,GG,AL,1B,Vic Power,Cleveland Indians
+1962,GG,AL,2B,Billy Moran,Cleveland Indians
+1962,GG,AL,3B,Clete Boyer,Boston Red Sox
+1962,GG,AL,SS,Zoilo Versalles,Cleveland Indians
+1962,GG,AL,LF,Rocky Colavito,Cleveland Indians
+1962,GG,AL,CF,Bill Bruton,Minni Twin Ogre
+1962,GG,AL,RF,Carl Yastrzemski,Boston Red Sox
+1963,MVP,NL,OF,Hank Aaron,1963 Cincinnati Reds
+1963,MVP,AL,OF,Carl Yastrzemski,Boston Red Sox
+1963,CY,NL,P,Sandy Koufax,Los Angeles Dodgers
+1963,CY,AL,P,Bob Friend,New York Yankees
+1963,ROY,NL,C,Ivan Herrera,1963 St. Louis Cardinals
+1963,ROY,AL,1B,Davey Johnson,Mini Twin Ogre
+1963,FM,NL,P,Tom Cheney,1963 Cincinnati Reds
+1963,FM,AL,P,Bob Veale,Boston Red Sox
+1963,SS,NL,P,Larry Jackson,1963 St. Louis Cardinals
+1963,SS,NL,C,Earl Battey,Philadelphia Phillies
+1963,SS,NL,1B,Orlando Cepeda,1963 St. Louis Cardinals
+1963,SS,NL,2B,Jim Gilliam,Los Angeles Dodgers
+1963,SS,NL,3B,Ron Santo,Philadelphia Phillies
+1963,SS,NL,SS,Maury Wills,Los Angeles Dodgers
+1963,SS,NL,LF,Hank Aaron,1963 Cincinnati Reds
+1963,SS,NL,CF,Willie Mays,San Francisco Giants
+1963,SS,NL,RF,Johnny Callison,Philadelphia Phillies
+1963,SS,AL,P,Gary Peters,Boston Red Sox
+1963,SS,AL,C,Elston Howard,New York Yankees
+1963,SS,AL,1B,Norm Cash,1963 Detroit Tigers
+1963,SS,AL,2B,Tony Taylor,Cleveland Indians
+1963,SS,AL,3B,Pete Ward,New York Yankees
+1963,SS,AL,SS,Dick McAuliffe,1963 Detroit Tigers
+1963,SS,AL,LF,Carl Yastrzemski,Boston Red Sox
+1963,SS,AL,CF,Tom Tresh,New York Yankees
+1963,SS,AL,RF,Al Kaline,1963 Detroit Tigers
+1963,GG,NL,P,Larry Jackson,1963 St. Louis Cardinals
+1963,GG,NL,C,Johnny Edwards,1963 Cincinnati Reds
+1963,GG,NL,1B,Ernie Banks,1963 Cincinnati Reds
+1963,GG,NL,2B,Bill Mazeroski,Forbes Pirates
+1963,GG,NL,3B,Ed Charles,Los Angeles Dodgers
+1963,GG,NL,SS,Wayne Causey,Philadelphia Phillies
+1963,GG,NL,LF,Billy Williams,Philadelphia Phillies
+1963,GG,NL,CF,Willie Mays,San Francisco Giants
+1963,GG,NL,RF,Gino Cimoli,Los Angeles Dodgers
+1963,GG,AL,P,Bob Miller,1963 Detroit Tigers
+1963,GG,AL,C,John Bateman,Cleveland Indians
+1963,GG,AL,1B,Lee Thomas,New York Yankees
+1963,GG,AL,2B,Billy Moran,Mini Twin Ogre
+1963,GG,AL,3B,Eddie Mathews,1963 Detroit Tigers
+1963,GG,AL,SS,Tony Kubek,New York Yankees
+1963,GG,AL,LF,Rocky Colavito,Cleveland Indians
+1963,GG,AL,CF,Curt Flood,Houston Colt 45's
+1963,GG,AL,RF,Lou Clinton,New York Yankees
+1964,MVP,NL,C,Joe Torre,1964 St. Louis Cardinals
+1964,MVP,AL,OF,Mickey Mantle,New York Yankees
+1964,CY,NL,P,Larry Jackson,1964 St. Louis Cardinals
+1964,CY,AL,P,Wally Bunker,Minni Twin Ogre
+1964,ROY,NL,3B,J.J. Wetherholt,1964 St. Louis Cardinals
+1964,ROY,AL,SS,Chris Gomez,Minni Twin Ogre
+1964,FM,NL,P,Bob Lee,1964 Cincinnati Reds
+1964,FM,AL,P,Dick Radatz,1964 Detroit Tigers
+1964,SS,NL,P,Vern Law,Forbes Pirates
+1964,SS,NL,C,Joe Torre,1964 St. Louis Cardinals
+1964,SS,NL,1B,Harmon Killebrew,Phiadelphia Phillies
+1964,SS,NL,2B,Bill Mazeroski,Forbes Pirates
+1964,SS,NL,3B,Ron Santo,Phiadelphia Phillies
+1964,SS,NL,SS,Denis Menke,1964 Cincinnati Reds
+1964,SS,NL,LF,Billy Williams,Phiadelphia Phillies
+1964,SS,NL,CF,Frank Robinson,1964 Cincinnati Reds
+1964,SS,NL,RF,Lou Brock,1964 St. Louis Cardinals
+1964,SS,AL,P,Gary Peters,Boston Red Sox
+1964,SS,AL,C,Elston Howard,New York Yankees
+1964,SS,AL,1B,Dick Stuart,Houston Colt 45's
+1964,SS,AL,2B,Jerry Adair,Boston Red Sox
+1964,SS,AL,3B,Brooks Robinson,Houston Colt 45's
+1964,SS,AL,SS,Dick McAuliffe,1964 Detroit Tigers
+1964,SS,AL,LF,Mickey Mantle,New York Yankees
+1964,SS,AL,CF,Jimmie Hall,Minni Twin Ogre
+1964,SS,AL,RF,Floyd Robinson,Boston Red Sox
+1964,GG,NL,P,Bob Purkey,Forbes Pirates
+1964,GG,NL,C,Joe Torre,1964 St. Louis Cardinals
+1964,GG,NL,1B,Ernie Banks,1964 Cincinnati Reds
+1964,GG,NL,2B,Bill Mazeroski,Forbes Pirates
+1964,GG,NL,3B,Ron Santo,Phiadelphia Phillies
+1964,GG,NL,SS,Jim Fregosi,Forbes Pirates
+1964,GG,NL,LF,Hank Aaron,1964 Cincinnati Reds
+1964,GG,NL,CF,Willie Davis,1964 St. Louis Cardinals
+1964,GG,NL,RF,Jackie Brandt,San Francisco Giants
+1964,GG,AL,P,Ernie Broglio,Houston Colt 45's
+1964,GG,AL,C,Bill Freehan,1964 Detroit Tigers
+1964,GG,AL,1B,Bill Skowron,New York Yankees
+1964,GG,AL,2B,Jerry Adair,Boston Red Sox
+1964,GG,AL,3B,Pete Ward,New York Yankees
+1964,GG,AL,SS,Ron Hansen,Houston Colt 45's
+1964,GG,AL,LF,Carl Yastrzemski,Boston Red Sox
+1964,GG,AL,CF,Curt Flood,Houston Colt 45's
+1964,GG,AL,RF,Al Kaline,1964 Detroit Tigers
+1965,MVP,NL,OF,Willie Mays,Los Angeles Dodgers
+1965,MVP,AL,OF,Hank Aaron,Cleveland Indians
+1965,CY,NL,P,Sandy Koufax,Los Angeles Dodgers
+1965,CY,AL,P,Sonny Siebert,Cleveland Indians
+1965,ROY,NL,C,Bo McKee,FORBES PIRATES
+1965,ROY,AL,2B,Kazuo Matsui,1965 Detroit Tigers
+1965,FM,NL,P,Fred Newman,Los Angeles Dodgers
+1965,FM,AL,P,Steve Hamilton,Cleveland Indians
+1965,SS,NL,P,Don Drysdale,Los Angeles Dodgers
+1965,SS,NL,C,Joe Torre,1965 St. Louis Cardinals
+1965,SS,NL,1B,Willie McCovey,San Francisco Giants
+1965,SS,NL,2B,Pete Rose,Philadelphia Phillies
+1965,SS,NL,3B,Ron Santo,Philadelphia Phillies
+1965,SS,NL,SS,Jim Fregosi,FORBES PIRATES
+1965,SS,NL,LF,Billy Williams,Philadelphia Phillies
+1965,SS,NL,CF,Willie Mays,Los Angeles Dodgers
+1965,SS,NL,RF,Frank Robinson,1965 Cincinnati Reds
+1965,SS,AL,P,Earl Wilson,Boston Red Sox
+1965,SS,AL,C,Tim McCarver,Boston Red Sox
+1965,SS,AL,1B,Norm Cash,1965 Detroit Tigers
+1965,SS,AL,2B,Don Buford,Boston Red Sox
+1965,SS,AL,3B,Deron Johnson,New York Yankees
+1965,SS,AL,SS,Zoilo Versalles,Cleveland Indians
+1965,SS,AL,LF,Rocky Colavito,Cleveland Indians
+1965,SS,AL,CF,Hank Aaron,Cleveland Indians
+1965,SS,AL,RF,Tony Conigliaro,Cleveland Indians
+1965,GG,NL,P,Warren Spahn,San Francisco Giants
+1965,GG,NL,C,Johnny Edwards,1965 Cincinnati Reds
+1965,GG,NL,1B,Ernie Banks,1965 Cincinnati Reds
+1965,GG,NL,2B,Bill Mazeroski,FORBES PIRATES
+1965,GG,NL,3B,Ron Santo,Philadelphia Phillies
+1965,GG,NL,SS,Jim Fregosi,FORBES PIRATES
+1965,GG,NL,LF,Mack Jones,1965 St. Louis Cardinals
+1965,GG,NL,CF,Willie Mays,Los Angeles Dodgers
+1965,GG,NL,RF,Lou Brock,1965 St. Louis Cardinals
+1965,GG,AL,P,Mel Stottlemyre Sr.,New York Yankees
+1965,GG,AL,C,Bill Freehan,1965 Detroit Tigers
+1965,GG,AL,1B,Joe Pepitone,MINNI TWIN OGRE
+1965,GG,AL,2B,Bobby Knoop,1965 Detroit Tigers
+1965,GG,AL,3B,Clete Boyer,Boston Red Sox
+1965,GG,AL,SS,Ron Hansen,Houston Astros
+1965,GG,AL,LF,Rocky Colavito,Cleveland Indians
+1965,GG,AL,CF,Jim Wynn,Houston Astros
+1965,GG,AL,RF,Curt Flood,Houston Astros
+1966,MVP,NL,OF,Frank Robinson,1966 Cincinnati Reds
+1966,MVP,AL,OF,Al Kaline,1966 Detroit Tigers
+1966,CY,NL,P,Juan Marichal,Los Angeles Dodgers
+1966,CY,AL,P,Gary Peters,Boston Red Sox
+1966,ROY,NL,1B,Julio Becquer,Forbes Pirates
+1966,ROY,AL,P,Jim Scott,Cleveland Indians
+1966,FM,NL,P,Jack Aker,Forbes Pirates
+1966,FM,AL,P,Ron Kline,Boston Red Sox
+1966,SS,NL,P,Juan Marichal,Los Angeles Dodgers
+1966,SS,NL,C,Joe Torre,1966 St. Louis Cardinals
+1966,SS,NL,1B,Willie McCovey,San Francisco Giants
+1966,SS,NL,2B,Pete Rose,Philadelphia Phillies
+1966,SS,NL,3B,Ron Santo,Philadelphia Phillies
+1966,SS,NL,SS,Leo Cardenas,1966 Cincinnati Reds
+1966,SS,NL,LF,Frank Robinson,1966 Cincinnati Reds
+1966,SS,NL,CF,Willie Mays,Los Angeles Dodgers
+1966,SS,NL,RF,Willie Stargell,Forbes Pirates
+1966,SS,AL,P,Earl Wilson,Boston Red Sox
+1966,SS,AL,C,Tim McCarver,Boston Red Sox
+1966,SS,AL,1B,Norm Cash,1966 Detroit Tigers
+1966,SS,AL,2B,Don Buford,Boston Red Sox
+1966,SS,AL,3B,Clete Boyer,Boston Red Sox
+1966,SS,AL,SS,Dick McAuliffe,1966 Detroit Tigers
+1966,SS,AL,LF,Carl Yastrzemski,Boston Red Sox
+1966,SS,AL,CF,Hank Aaron,Cleveland Indians
+1966,SS,AL,RF,Al Kaline,1966 Detroit Tigers
+1966,GG,NL,P,Dennis Ribant,Forbes Pirates
+1966,GG,NL,C,Joe Torre,1966 St. Louis Cardinals
+1966,GG,NL,1B,George Scott,Philadelphia Phillies
+1966,GG,NL,2B,Pete Rose,Philadelphia Phillies
+1966,GG,NL,3B,Ron Santo,Philadelphia Phillies
+1966,GG,NL,SS,Jim Fregosi,Forbes Pirates
+1966,GG,NL,LF,Billy Williams,Philadelphia Phillies
+1966,GG,NL,CF,Jose Cardenal,Philadelphia Phillies
+1966,GG,NL,RF,Johnny Callison,Philadelphia Phillies
+1966,GG,AL,P,Earl Wilson,Boston Red Sox
+1966,GG,AL,C,Johnny Roseboro,Mini Twin Ogre
+1966,GG,AL,1B,Danny Cater,Boston Red Sox
+1966,GG,AL,2B,Bobby Knoop,1966 Detroit Tigers
+1966,GG,AL,3B,Clete Boyer,Boston Red Sox
+1966,GG,AL,SS,Luis Aparicio,Boston Red Sox
+1966,GG,AL,LF,Rusty Staub,Houston Astros
+1966,GG,AL,CF,Tommie Agee,New York Yankees
+1966,GG,AL,RF,Al Kaline,1966 Detroit Tigers
+1967,MVP,NL,3B,Ron Santo,Philadelphia Phillies
+1967,MVP,AL,OF,Carl Yastrzemski,Seattle Pilots
+1967,CY,NL,P,Fergie Jenkins,Philadelphia Phillies
+1967,CY,AL,P,Joe Horlen,Boston Red Sox
+1967,ROY,NL,C,Dee Moore,PIttsburgh Pirates
+1967,ROY,AL,1B,Tommy McCraw,New York Yankees
+1967,FM,NL,P,Ted Abernathy,1967 Cincinnati Reds
+1967,FM,AL,P,Orlando Pena,Boston Red Sox
+1967,SS,NL,P,Luis Tiant,NY Mets
+1967,SS,NL,C,Joe Torre,1967 St. Louis Cardinals
+1967,SS,NL,1B,Orlando Cepeda,1967 St. Louis Cardinals
+1967,SS,NL,2B,Pete Rose,Philadelphia Phillies
+1967,SS,NL,3B,Tony Perez,1967 Cincinnati Reds
+1967,SS,NL,SS,Maury Wills,Los Angeles Dodgers
+1967,SS,NL,LF,Frank Robinson,1967 Cincinnati Reds
+1967,SS,NL,CF,Hank Aaron,NY Mets
+1967,SS,NL,RF,Roberto Clemente,PIttsburgh Pirates
+1967,SS,AL,P,Gary Peters,Boston Red Sox
+1967,SS,AL,C,Bill Freehan,1967 Detroit Tigers
+1967,SS,AL,1B,Mickey Mantle,New York Yankees
+1967,SS,AL,2B,Rod Carew,MINNI TWIN OGRE
+1967,SS,AL,3B,Harmon Killebrew,Seattle Pilots
+1967,SS,AL,SS,Dick McAuliffe,1967 Detroit Tigers
+1967,SS,AL,LF,Carl Yastrzemski,Seattle Pilots
+1967,SS,AL,CF,Jim Northrup,1967 Detroit Tigers
+1967,SS,AL,RF,Jim Ray Hart,Seattle Pilots
+1967,GG,NL,P,Don Drysdale,Los Angeles Dodgers
+1967,GG,NL,C,Clay Dalrymple,Philadelphia Phillies
+1967,GG,NL,1B,Ernie Banks,1967 Cincinnati Reds
+1967,GG,NL,2B,Horace Clarke,Los Angeles Dodgers
+1967,GG,NL,3B,Ron Santo,Philadelphia Phillies
+1967,GG,NL,SS,Jim Fregosi,PIttsburgh Pirates
+1967,GG,NL,LF,Tony Conigliaro,NY Mets
+1967,GG,NL,CF,Reggie Smith,1967 St. Louis Cardinals
+1967,GG,NL,RF,Tommy Harper,1967 Cincinnati Reds
+1967,GG,AL,P,Mel Stottlemyre Sr.,New York Yankees
+1967,GG,AL,C,Paul Casanova,Houston Astros
+1967,GG,AL,1B,Willie McCovey,Seattle Pilots
+1967,GG,AL,2B,Davey Johnson,Seattle Pilots
+1967,GG,AL,3B,Brooks Robinson,Houston Astros
+1967,GG,AL,SS,Don Kessinger,MINNI TWIN OGRE
+1967,GG,AL,LF,Paul Blair,New York Yankees
+1967,GG,AL,CF,Tommie Agee,New York Yankees
+1967,GG,AL,RF,Curt Flood,Houston Astros
+1968,MVP,NL,OF,Rick Monday,1968 Cincinnati Reds
+1968,MVP,AL,OF,Carl Yastrzemski,Seattle Pilots
+1968,CY,NL,P,Bob Gibson,1968 St. Louis Cardinals
+1968,CY,AL,P,Gaylord Perry,Seattle Pilots
+1968,ROY,NL,OF,Brian Asselstine,Pittsburgh Pirates
+1968,ROY,AL,P,Tommy Greene,Mini Twin Ogre
+1968,FM,NL,P,Vicente Romo,Los Angeles Dodgers
+1968,FM,AL,P,Jim Ray,Houston Astros
+1968,SS,NL,P,Jim Maloney,1968 Cincinnati Reds
+1968,SS,NL,C,Tom Haller,Los Angeles Dodgers
+1968,SS,NL,1B,Pete Rose,Philadelphia Phillies
+1968,SS,NL,2B,Ron Hunt,1968 St. Louis Cardinals
+1968,SS,NL,3B,Mike Shannon,1968 St. Louis Cardinals
+1968,SS,NL,SS,Bert Campaneris,1968 St. Louis Cardinals
+1968,SS,NL,LF,Rick Monday,1968 Cincinnati Reds
+1968,SS,NL,CF,Willie Mays,Los Angeles Dodgers
+1968,SS,NL,RF,Roberto Clemente,Pittsburgh Pirates
+1968,SS,AL,P,Earl Wilson,Boston Red Sox
+1968,SS,AL,C,Bill Freehan,1968 Detroit Tigers
+1968,SS,AL,1B,Willie McCovey,Seattle Pilots
+1968,SS,AL,2B,Davey Johnson,Seattle Pilots
+1968,SS,AL,3B,Brooks Robinson,Houston Astros
+1968,SS,AL,SS,Mickey Stanley,1968 Detroit Tigers
+1968,SS,AL,LF,Carl Yastrzemski,Seattle Pilots
+1968,SS,AL,CF,Roy White,New York Yankees
+1968,SS,AL,RF,Jim Wynn,Houston Astros
+1968,GG,NL,P,Ron Reed,Philadelphia Phillies
+1968,GG,NL,C,Johnny Bench,1968 Cincinnati Reds
+1968,GG,NL,1B,Ernie Banks,"N,Y. Mets"
+1968,GG,NL,2B,Horace Clarke,Los Angeles Dodgers
+1968,GG,NL,3B,Ron Santo,Philadelphia Phillies
+1968,GG,NL,SS,Mark Belanger,Los Angeles Dodgers
+1968,GG,NL,LF,Rick Monday,1968 Cincinnati Reds
+1968,GG,NL,CF,Reggie Smith,1968 St. Louis Cardinals
+1968,GG,NL,RF,Hank Aaron,"N,Y. Mets"
+1968,GG,AL,P,Gaylord Perry,Seattle Pilots
+1968,GG,AL,C,Bill Freehan,1968 Detroit Tigers
+1968,GG,AL,1B,Boog Powell,Houston Astros
+1968,GG,AL,2B,Felix Millan,1968 Detroit Tigers
+1968,GG,AL,3B,Brooks Robinson,Houston Astros
+1968,GG,AL,SS,Luis Aparicio,Seattle Pilots
+1968,GG,AL,LF,Carl Yastrzemski,Seattle Pilots
+1968,GG,AL,CF,Curt Flood,Houston Astros
+1968,GG,AL,RF,Felipe Alou,Seattle Pilots
+1969,MVP,NL,OF,Pete Rose,Philadelphia Phillies
+1969,MVP,AL,1B,Willie McCovey,Seattle Pilots
+1969,CY,NL,P,Bob Gibson,1969 St. Louis Cardinals
+1969,CY,AL,P,Gaylord Perry,Seattle Pilots
+1969,ROY,NL,3B,Jordan Walker,1969 St. Louis Cardinals
+1969,ROY,AL,1B,Brandon Belt,New York Yankees
+1969,FM,NL,P,Moe Drabowsky,1969 Cincinnati Reds
+1969,FM,AL,P,Don McMahon,Seattle Pilots
+1969,SS,NL,P,Bob Gibson,1969 St. Louis Cardinals
+1969,SS,NL,C,Johnny Bench,1969 Cincinnati Reds
+1969,SS,NL,1B,Lee May,1969 Cincinnati Reds
+1969,SS,NL,2B,Joe Morgan,1969 Cincinnati Reds
+1969,SS,NL,3B,Tony Perez,1969 Cincinnati Reds
+1969,SS,NL,SS,Denis Menke,1969 Cincinnati Reds
+1969,SS,NL,LF,Hank Aaron,N.Y. Mets
+1969,SS,NL,CF,Willie Davis,N.Y. Mets
+1969,SS,NL,RF,Pete Rose,Philadelphia Phillies
+1969,SS,AL,P,Steve Carlton,Seattle Pilots
+1969,SS,AL,C,Bill Freehan,1969 Detroit Tigers
+1969,SS,AL,1B,Willie McCovey,Seattle Pilots
+1969,SS,AL,2B,Mike Andrews,Boston Red Sox
+1969,SS,AL,3B,Harmon Killebrew,Seattle Pilots
+1969,SS,AL,SS,Rico Petrocelli,Boston Red Sox
+1969,SS,AL,LF,Reggie Jackson,New York Yankees
+1969,SS,AL,CF,Cleon Jones,Seattle Pilots
+1969,SS,AL,RF,Jim Wynn,Houston Astros
+1969,GG,NL,P,Tommy John,1969 St. Louis Cardinals
+1969,GG,NL,C,Johnny Bench,1969 Cincinnati Reds
+1969,GG,NL,1B,Ernie Banks,N.Y. Mets
+1969,GG,NL,2B,Horace Clarke,Los Angeles Dodgers
+1969,GG,NL,3B,Ken McMullen,Los Angeles Dodgers
+1969,GG,NL,SS,Bert Campaneris,1969 St. Louis Cardinals
+1969,GG,NL,LF,Rick Monday,1969 Cincinnati Reds
+1969,GG,NL,CF,Bobby Tolan,1969 Cincinnati Reds
+1969,GG,NL,RF,Pete Rose,Philadelphia Phillies
+1969,GG,AL,P,Mel Stottlemyre Sr.,New York Yankees
+1969,GG,AL,C,Tim McCarver,Boston Red Sox
+1969,GG,AL,1B,Joe Pepitone,Mini Twin Ogier
+1969,GG,AL,2B,Davey Johnson,Seattle Pilots
+1969,GG,AL,3B,Brooks Robinson,Houston Astros
+1969,GG,AL,SS,Don Kessinger,Mini Twin Ogier
+1969,GG,AL,LF,Willie Horton,1969 Detroit Tigers
+1969,GG,AL,CF,Paul Blair,New York Yankees
+1969,GG,AL,RF,Tony Oliva,Mini Twin Ogier
+1970,MVP,NL,3B,Tony Perez,1970 Cincinnati Reds
+1970,MVP,AL,1B,Carl Yastrzemski,Seattle Pilots
+1970,CY,NL,P,Fergie Jenkins,Philadelphia Phillies
+1970,CY,AL,P,Pat Jarvis,Seattle Pilots
+1970,ROY,NL,1B,Bill Buckner,FORBES PIRATES
+1970,ROY,AL,C,Damon Berryhill,1970 Kansas City Royals
+1970,FM,NL,P,Ted Abernathy,1970 Cincinnati Reds
+1970,FM,AL,P,Joe Hoerner,MINNI TWIN OGRE
+1970,SS,NL,DH,Tony Perez,1970 Cincinnati Reds
+1970,SS,NL,C,Johnny Bench,1970 Cincinnati Reds
+1970,SS,NL,1B,Boog Powell,Houston Astros
+1970,SS,NL,2B,Cesar Tovar,Philadelphia Phillies
+1970,SS,NL,3B,Joe Torre,1970 St. Louis Cardinals
+1970,SS,NL,SS,Bert Campaneris,1970 St. Louis Cardinals
+1970,SS,NL,LF,Billy Williams,Philadelphia Phillies
+1970,SS,NL,CF,Bobby Tolan,1970 Cincinnati Reds
+1970,SS,NL,RF,Pete Rose,Philadelphia Phillies
+1970,SS,AL,DH,Willie McCovey,Seattle Pilots
+1970,SS,AL,C,Dick Dietz,MINNI TWIN OGRE
+1970,SS,AL,1B,Mike Epstein,Boston Red Sox
+1970,SS,AL,2B,Davey Johnson,Seattle Pilots
+1970,SS,AL,3B,Harmon Killebrew,Seattle Pilots
+1970,SS,AL,SS,Rico Petrocelli,Boston Red Sox
+1970,SS,AL,LF,Carl Yastrzemski,Seattle Pilots
+1970,SS,AL,CF,Don Buford,Boston Red Sox
+1970,SS,AL,RF,Tony Conigliaro,California Angels
+1970,GG,NL,P,Tommy John,1970 St. Louis Cardinals
+1970,GG,NL,C,John Bateman,NY Mets
+1970,GG,NL,1B,Bob Oliver,1970 San Francisco Giants
+1970,GG,NL,2B,Cesar Tovar,Philadelphia Phillies
+1970,GG,NL,3B,Ken McMullen,Los Angeles Dodgers
+1970,GG,NL,SS,Jim Fregosi,FORBES PIRATES
+1970,GG,NL,LF,Cito Gaston,1970 San Francisco Giants
+1970,GG,NL,CF,Reggie Smith,1970 St. Louis Cardinals
+1970,GG,NL,RF,Bobby Bonds,1970 St. Louis Cardinals
+1970,GG,AL,P,George Stone,1970 Kansas City Royals
+1970,GG,AL,C,Bill Freehan,1970 Detroit Tigers
+1970,GG,AL,1B,Wes Parker,Seattle Pilots
+1970,GG,AL,2B,Davey Johnson,Seattle Pilots
+1970,GG,AL,3B,Aurelio Rodriguez,1970 Kansas City Royals
+1970,GG,AL,SS,Ed Brinkman,California Angels
+1970,GG,AL,LF,Tony Gonzalez,1970 Kansas City Royals
+1970,GG,AL,CF,Paul Blair,Cleveland Indians
+1970,GG,AL,RF,Tony Oliva,MINNI TWIN OGRE
+1971,MVP,NL,OF,Willie Stargell,FORBES PIRATES
+1971,MVP,NL,1B,Hank Aaron,N.Y. Mets
+1971,MVP,NL,OF,Pete Rose,Philadelphia Phillies
+1971,MVP,NL,3B,Dick Allen,Los Angeles Dodgers
+1971,MVP,NL,OF,Billy Williams,Philadelphia Phillies
+1971,MVP,AL,OF,Bobby Murcer,Seattle Pilots
+1971,MVP,AL,OF,Roy White,New York Yankees
+1971,MVP,AL,2B,Sandy Alomar,New York Yankees
+1971,MVP,AL,1B,Norm Cash,1971 Detroit Tigers
+1971,MVP,AL,1B,Deron Johnson,New York Yankees
+1971,CY,NL,P,Fergie Jenkins,Philadelphia Phillies
+1971,CY,NL,P,Don Wilson,Houston Astros
+1971,CY,NL,P,Don Sutton,Los Angeles Dodgers
+1971,CY,NL,P,Dock Ellis,FORBES PIRATES
+1971,CY,NL,P,Mike Cuellar,Cincinnati Reds '71
+1971,CY,AL,P,Vida Blue,New York Yankees
+1971,CY,AL,P,Mickey Lolich,1971 Detroit Tigers
+1971,CY,AL,P,Catfish Hunter,New York Yankees
+1971,CY,AL,P,Joe Coleman,1971 Detroit Tigers
+1971,CY,AL,P,Gaylord Perry,Seattle Pilots
+1971,ROY,NL,P,Ken Forsch,Houston Astros
+1971,ROY,NL,OF,Willie Montanez,FORBES PIRATES
+1971,ROY,NL,P,Ernie McAnally,N.Y. Mets
+1971,ROY,NL,OF,George Foster,Cincinnati Reds '71
+1971,ROY,NL,SS,Roger Metzger,Houston Astros
+1971,ROY,AL,P,Paul Splittorff,1971 Kansas City Royals
+1971,ROY,AL,P,Steve Arlin,1971 Detroit Tigers
+1971,ROY,AL,C,Earl Williams,MINI Mini Twin Ogre
+1971,ROY,AL,P,Steve Mingori,1971 Kansas City Royals
+1971,ROY,AL,3B,Darrell Evans,1971 Detroit Tigers
+1971,FM,NL,P,Jim Brewer,Philadelphia Phillies
+1971,FM,NL,P,Bill Wilson,Los Angeles Dodgers
+1971,FM,NL,P,Ted Abernathy,Cincinnati Reds '71
+1971,FM,NL,P,Ken Sanders,FORBES PIRATES
+1971,FM,NL,P,Jim Ray,Houston Astros
+1971,FM,AL,P,Rollie Fingers,Seattle Pilots
+1971,FM,AL,P,Danny Frisella,MINI Mini Twin Ogre
+1971,FM,AL,P,Fred Gladding,New York Yankees
+1971,FM,AL,P,Steve Mingori,1971 Kansas City Royals
+1971,FM,AL,P,Eddie Watt,1971 Kansas City Royals
+1971,SS,NL,DH,Billy Williams,Philadelphia Phillies
+1971,SS,NL,C,Manny Sanguillen,FORBES PIRATES
+1971,SS,NL,1B,Hank Aaron,N.Y. Mets
+1971,SS,NL,2B,Glenn Beckert,FORBES PIRATES
+1971,SS,NL,3B,Joe Torre,1971 St. Louis Cardinals
+1971,SS,NL,SS,Maury Wills,FORBES PIRATES
+1971,SS,NL,LF,Frank Robinson,Cincinnati Reds '71
+1971,SS,NL,CF,Willie Mays,Los Angeles Dodgers
+1971,SS,NL,RF,Pete Rose,Philadelphia Phillies
+1971,SS,AL,DH,Norm Cash,1971 Detroit Tigers
+1971,SS,AL,C,Bill Freehan,1971 Detroit Tigers
+1971,SS,AL,1B,Deron Johnson,New York Yankees
+1971,SS,AL,2B,Sandy Alomar,New York Yankees
+1971,SS,AL,3B,Rico Petrocelli,Boston Red Sox
+1971,SS,AL,SS,Freddie Patek,1971 Kansas City Royals
+1971,SS,AL,LF,Roy White,New York Yankees
+1971,SS,AL,CF,Bobby Murcer,Seattle Pilots
+1971,SS,AL,RF,Cleon Jones,Seattle Pilots
+1971,GG,NL,P,Carl Morton,1971 San Francisco Giants
+1971,GG,NL,C,Johnny Bench,Cincinnati Reds '71
+1971,GG,NL,1B,Lee May,Cincinnati Reds '71
+1971,GG,NL,2B,Horace Clarke,Los Angeles Dodgers
+1971,GG,NL,3B,Bill Melton,Los Angeles Dodgers
+1971,GG,NL,SS,Larry Bowa,Philadelphia Phillies
+1971,GG,NL,LF,Cesar Cedeno,1971 St. Louis Cardinals
+1971,GG,NL,CF,Willie Davis,N.Y. Mets
+1971,GG,NL,RF,Reggie Smith,1971 St. Louis Cardinals
+1971,GG,AL,P,Mel Stottlemyre Sr.,New York Yankees
+1971,GG,AL,C,Thurman Munson,New York Yankees
+1971,GG,AL,1B,Deron Johnson,New York Yankees
+1971,GG,AL,2B,Sandy Alomar,New York Yankees
+1971,GG,AL,3B,Graig Nettles,New York Yankees
+1971,GG,AL,SS,Freddie Patek,1971 Kansas City Royals
+1971,GG,AL,LF,Paul Blair,71 Cleveland Indians
+1971,GG,AL,CF,Amos Otis,MINI Mini Twin Ogre
+1971,GG,AL,RF,Dave May,71 Cleveland Indians

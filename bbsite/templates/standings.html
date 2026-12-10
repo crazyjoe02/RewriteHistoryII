@@ -10,7 +10,7 @@
 {% if has_allstar_game %} &middot; <a href="{{ root }}allstar-game/{{ season }}.html">All-Star Game Box Score</a>{% endif %}
 </div>
 
-<div class="league-columns">
+<div class="league-columns{% if leagues|length == 4 %} divisional{% endif %}">
 {% for lg_name, lg_code, teams in leagues %}
 <div>
     <h2 class="section-title">{{ lg_name }}</h2>
@@ -92,8 +92,16 @@
 </div>
 
 <h2 class="section-title">Postseason</h2>
-{% if postseason %}
-<div class="subtitle">World's Championship Series - {{ postseason.result }} &middot; <a href="{{ root }}postseason/{{ season }}.html">Full results &amp; box scores</a></div>
+{% if series_results %}
+<ul class="postseason-list">
+{% for x in series_results %}
+<li><strong>{{ x.series }}</strong> ({{ x.w }}-{{ x.l }})
+    <a href="{{ root }}teams/{{ x.winner.team }}/{{ season }}.html">{{ x.winner.team_name }}</a> over
+    <a href="{{ root }}teams/{{ x.loser.team }}/{{ season }}.html">{{ x.loser.team_name }}</a></li>
+{% endfor %}
+</ul>
+{% elif postseason %}
+<div class="subtitle">World Series - {{ postseason.result }} &middot; <a href="{{ root }}postseason/{{ season }}.html">Full results &amp; box scores</a></div>
 {% else %}
 <div class="standings-note">Postseason results will be added once the postseason concludes.</div>
 {% endif %}

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Home{% endblock %}
 {% block content %}
-{% if postseason %}
+{% if postseason or latest_ws %}
 <div class="champion-banner">
     <svg class="champion-cup-icon" width="42" height="49" viewBox="0 0 60 70" xmlns="http://www.w3.org/2000/svg">
         <defs>
@@ -20,9 +20,15 @@
         <rect x="14" y="58" width="32" height="6" rx="1.5" fill="url(#cupGrad)" stroke="#6b6d78" stroke-width="1.2"/>
     </svg>
     <div class="champion-banner-text">
+        {% if latest_ws and not postseason %}
+        Congratulations to {{ latest_ws.winner.owner }} and the {{ latest_ws.winner.team_name }} for winning the
+        <a href="{{ root }}years/{{ latest_ws.season }}.html">{{ latest_ws.season }} World Series</a>,
+        {{ latest_ws.w }} games to {{ latest_ws.l }}, over {{ latest_ws.loser.owner }}'s {{ latest_ws.loser.team_name }}.
+        {% else %}
         Congratulations to {{ postseason.winner.owner }} and the {{ postseason.winner.team_name }} for winning the {{ postseason.season }}
-        <a href="{{ root }}postseason/{{ postseason.season }}.html">World's Championship Series</a>
+        <a href="{{ root }}postseason/{{ postseason.season }}.html">World Series</a>
         in {{ postseason.games|length }} games over {{ postseason.loser.owner }}'s {{ postseason.loser.team_name }}.
+        {% endif %}
     </div>
 </div>
 {% endif %}
@@ -36,7 +42,7 @@
 <div class="subtitle">Reimagined major league baseball history, {{ first_season }}&ndash;present. Currently rewriting the {{ rewriting_season }} season.</div>
 
 <h2 class="section-title">{{ home_season }} {% if is_preseason %}Standings{% elif is_live %}Standings{% else %}Final Standings{% endif %}</h2>
-<div class="league-columns">
+<div class="league-columns{% if leagues|length == 4 %} divisional{% endif %}">
 {% for lg_name, lg_code, teams in leagues %}
 <div>
     {% if is_live %}

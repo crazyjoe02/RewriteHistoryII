@@ -314,7 +314,7 @@ class LeagueContext:
 
         def awards_str(s):
             a = [f"AS" for x in self.allstars.get(name, []) if int(x["Season"]) == s]
-            code = {"MVP": "MVP-{r}", "Champion Hurler": "CH-{r}", "Fireman": "FM-{r}", "Rookie of the Year": "ROY-{r}",
+            code = {"MVP": "MVP-{r}", "Cy Young": "CYA-{r}", "Fireman": "FM-{r}", "Rookie of the Year": "ROY-{r}",
                     "Gold Glove": "GG", "Silver Slugger": "SS"}
             a += [code.get(x["Award"], x["Award"] + "-{r}").format(r=x["Rank"])
                   for x in self.awards.get(name, []) if int(x["Season"]) == s]
@@ -518,7 +518,7 @@ class LeagueContext:
                   "Shutouts": "pit-SHO", "Saves": "pit-SV"}
         leaderboards = [{"label": k, "anchor": anchor[k], "entries": lb[k]} for k in order if k in lb]
         AW = {"MVP": ("Most Valuable Player", "most-valuable-player"),
-              "Champion Hurler": ("Champion Hurler Award", "champion-hurler-award"),
+              "Cy Young": ("Cy Young Award", "cy-young-award"),
               "Fireman": ("Fireman Award", "fireman-award"),
               "Rookie of the Year": ("Rookie of the Year", "rookie-of-the-year"),
               "Silver Slugger": ("Silver Slugger Award", "silver-slugger-award"),
@@ -527,7 +527,7 @@ class LeagueContext:
         for a in sorted(self.awards.get(name, []), key=lambda x: (int(x["Season"]), int(num(x.get("Rank"))))):
             full, anc = AW.get(a["Award"], (a["Award"], a["Award"].lower().replace(" ", "-")))
             awards.append(dict(a, Full=full, Anchor=anc, Won=int(num(a.get("Rank"))) == 1,
-                               Voting=a["Award"] in ("MVP", "Champion Hurler", "Fireman", "Rookie of the Year")))
+                               Voting=a["Award"] in ("MVP", "Cy Young", "Fireman", "Rookie of the Year")))
         honors = {"allstar": sorted(self.allstars.get(name, []), key=lambda x: int(x["Season"])), "awards": awards}
 
         died_visible = False

@@ -5,7 +5,7 @@
 {% endblock %}
 {% block content %}
 <h1 class="page-title">Seasons</h1>
-<div class="subtitle">Year-by-year league champions and major award winners</div>
+<div class="subtitle">Year-by-year pennant winners and major award winners</div>
 
 <div class="league-columns">
     <div>
@@ -14,8 +14,8 @@
         <table class="stats">
             <thead>
             <tr>
-                <th>Year</th><th class="left">Champion</th><th class="left">MVP</th>
-                <th class="left">Champion Hurler</th><th class="left">Fireman</th><th class="left">Rookie of the Year</th>
+                <th>Year</th><th class="left">Pennant</th><th class="left">MVP</th>
+                <th class="left">Cy Young</th><th class="left">Fireman</th><th class="left">Rookie of the Year</th>
             </tr>
             </thead>
             <tbody>
@@ -24,7 +24,7 @@
             <tr>
                 <td><a href="{{ root }}years/{{ row.season }}.html">{{ row.season }}</a></td>
                 <td class="left">{% if e.champion %}<a href="{{ root }}teams/{{ e.champion.TeamAbbr }}/{{ row.season }}.html">{{ e.champion.TeamName }}</a>{% else %}&mdash;{% endif %}</td>
-                {% for key in ["MVP", "Champion Hurler", "Fireman", "Rookie of the Year"] %}
+                {% for key in ["MVP", "Cy Young", "Fireman", "Rookie of the Year"] %}
                 <td class="left">{% if e[key] %}{% if e[key].PlayerID %}<a href="{{ root }}players/{{ e[key].PlayerID }}.html">{{ e[key].Player }}</a>{% else %}{{ e[key].Player }}{% endif %}{% else %}&mdash;{% endif %}</td>
                 {% endfor %}
             </tr>
@@ -39,8 +39,8 @@
         <table class="stats">
             <thead>
             <tr>
-                <th>Year</th><th class="left">Champion</th><th class="left">MVP</th>
-                <th class="left">Champion Hurler</th><th class="left">Fireman</th><th class="left">Rookie of the Year</th>
+                <th>Year</th><th class="left">Pennant</th><th class="left">MVP</th>
+                <th class="left">Cy Young</th><th class="left">Fireman</th><th class="left">Rookie of the Year</th>
             </tr>
             </thead>
             <tbody>
@@ -49,7 +49,7 @@
             <tr>
                 <td><a href="{{ root }}years/{{ row.season }}.html">{{ row.season }}</a></td>
                 <td class="left">{% if e.champion %}<a href="{{ root }}teams/{{ e.champion.TeamAbbr }}/{{ row.season }}.html">{{ e.champion.TeamName }}</a>{% else %}&mdash;{% endif %}</td>
-                {% for key in ["MVP", "Champion Hurler", "Fireman", "Rookie of the Year"] %}
+                {% for key in ["MVP", "Cy Young", "Fireman", "Rookie of the Year"] %}
                 <td class="left">{% if e[key] %}{% if e[key].PlayerID %}<a href="{{ root }}players/{{ e[key].PlayerID }}.html">{{ e[key].Player }}</a>{% else %}{{ e[key].Player }}{% endif %}{% else %}&mdash;{% endif %}</td>
                 {% endfor %}
             </tr>

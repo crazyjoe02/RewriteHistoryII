@@ -13,7 +13,7 @@
     <p><strong>Record:</strong> {{ summary.W }}-{{ summary.L }}, {{ '%.3f'|format(summary.PCT)|replace('0.', '.', 1) }} W-L%</p>
     <p><strong>Playoff Appearances:</strong> {{ summary.playoffs }}
        &middot; <strong>Pennants:</strong> {{ summary.pennants }}
-       &middot; <strong>World's Championships:</strong> {{ summary.titles }}</p>
+       &middot; <strong>World Series Titles:</strong> {{ summary.titles }}</p>
     {% if summary.owner %}<p><strong>Manager/Owner:</strong> <a href="{{ root }}managers/{{ summary.owner_slug }}.html">{{ summary.owner }}</a></p>{% endif %}
 </div>
 

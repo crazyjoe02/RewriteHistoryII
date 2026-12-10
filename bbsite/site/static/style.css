@@ -300,8 +300,16 @@ table.stats th.rhe-col, table.stats td.rhe-col {
 .league-columns > div {
     min-width: 0;
 }
+/* With divisions: AL East over AL West on the left, NL East over NL West on the right */
+.league-columns.divisional {
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+}
+.postseason-list { list-style: none; padding-left: 0; }
+.postseason-list li { margin: 4px 0; }
 @media (max-width: 820px) {
     .league-columns { grid-template-columns: 1fr; }
+    .league-columns.divisional { grid-template-rows: none; grid-auto-flow: row; }
 }
 
 /* Team grid on home page */

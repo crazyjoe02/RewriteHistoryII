@@ -159,6 +159,33 @@ def main():
     latest_season = seasons[-1]
     first_season = seasons[0]
 
+    # --- Player IDs: one per distinct name. Baseball-Reference style last5+first2+NN,
+    # numbered in order of first appearance so different players who share the same
+    # first letters (Jim Bagby Sr. / Jim Bagby Jr., Bing / Bill Miller) never merge,
+    # and an existing player's ID never changes when later seasons are added. ---
+    _pid_by_name = {}
+    _taken = set()
+    def _norm_name(nm):
+        return re.sub(r"\s+,", ",", re.sub(r"\s+", " ", str(nm).strip()))
+    for _s in seasons:
+        for _f in ("batting.csv", "pitching.csv", "fielding.csv", "postseason_batting.csv",
+                   "postseason_pitching.csv", "postseason_fielding.csv"):
+            _p = os.path.join(DATA_DIR, str(_s), _f)
+            if not os.path.exists(_p):
+                continue
+            for _nm in sorted({_norm_name(r["Player"]) for r in load_csv(_p)}):
+                if _nm in _pid_by_name:
+                    continue
+                _base = slugify_player_id(_nm)[:-2]
+                _k = 1
+                while f"{_base}{_k:02d}" in _taken:
+                    _k += 1
+                _pid_by_name[_nm] = f"{_base}{_k:02d}"
+                _taken.add(_pid_by_name[_nm])
+
+    def pid_of(nm):
+        return _pid_by_name.get(_norm_name(nm)) or slugify_player_id(nm)
+
     # --- Load all season data ---
     all_standings = {}   # season -> list of rows
     all_batting = {}     # season -> list of rows
@@ -205,23 +232,23 @@ def main():
 
         # assign PlayerID to batting/pitching rows
         for row in batting_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
         for row in pitching_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
         for row in ps_batting_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
         for row in ps_pitching_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
         for row in fielding_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
             row["Season"] = season
@@ -234,7 +261,7 @@ def main():
         all_ps_pitching[season] = ps_pitching_rows
         all_fielding[season] = fielding_rows
         for row in ps_fielding_rows:
-            row["PlayerID"] = slugify_player_id(row["Player"])
+            row["PlayerID"] = pid_of(row["Player"])
             row["LastName"] = last_name_of(row["Player"])
             row["Player"] = display_name(row["Player"])
             row["Season"] = season
@@ -716,6 +743,28 @@ def main():
             with open(ps_path, encoding="utf-8") as fh:
                 ws_by_season[season] = json.load(fh)
 
+    # Series results without box scores (data/postseason_results.csv): one row per
+    # series -- World Series, plus LCS rounds once leagues split into divisions.
+    series_results = defaultdict(list)   # season -> [series dicts]
+    sr_path = os.path.join(DATA_DIR, "postseason_results.csv")
+    if os.path.exists(sr_path):
+        owner_by_team_season = {(s_, r["TeamAbbr"]): r.get("Owner", "") for s_ in seasons for r in all_standings[s_]}
+        for r in load_csv(sr_path):
+            season = int(r["Season"])
+            def _team(abbr):
+                era = era_for(abbr, season) or {}
+                return {"team": abbr, "team_name": era.get("FranchiseName", abbr), "league": era.get("League", ""),
+                        "owner": owner_by_team_season.get((season, abbr), "")}
+            sr = {"season": season, "series": r["Series"], "winner": _team(r["WinnerAbbr"]),
+                  "loser": _team(r["LoserAbbr"]), "w": int(r["WinnerWins"]), "l": int(r["LoserWins"])}
+            series_results[season].append(sr)
+            if r["Series"] == "World Series" and season not in ws_by_season:
+                ws_by_season[season] = {"season": season, "winner": sr["winner"], "loser": sr["loser"],
+                                        "teams": [sr["winner"], sr["loser"]], "from_results": True, "sr": sr}
+        order = {"World Series": 0, "ALCS": 1, "NLCS": 2}
+        for season in series_results:
+            series_results[season].sort(key=lambda x: order.get(x["series"], 9))
+
     def _f(v):
         try:
             return float(str(v).replace(",", "")) if v not in (None, "") else 0.0
@@ -939,16 +988,28 @@ def main():
             ws = ws_by_season.get(season)
             fs["Playoffs"] = ""
             ws_teams = [t["team"] for t in (ws.get("teams") or [ws.get("winner"), ws.get("loser")]) if t] if ws else []
-            if ws and abbr in ws_teams:
+            team_series = [x for x in series_results.get(season, []) if abbr in (x["winner"]["team"], x["loser"]["team"])]
+            if team_series:
+                playoffs += 1
+                last = team_series[0]   # World Series sorts first, so this is the team's last series
+                won = last["winner"]["team"] == abbr
+                if last["series"] == "World Series":
+                    pennants += 1
+                    if won:
+                        titles += 1
+                opp = last["loser"] if won else last["winner"]
+                score = f'{last["w"]}-{last["l"]}' if won else f'{last["l"]}-{last["w"]}'
+                fs["Playoffs"] = f'{"Won" if won else "Lost"} {last["series"]} ({score}) {"over" if won else "to"} {opp["team"]}'
+            elif ws and abbr in ws_teams:
                 playoffs += 1
                 if not ws.get("winner"):
-                    fs["Playoffs"] = "World's Championship (in progress)"
+                    fs["Playoffs"] = "World Series (in progress)"
                 elif ws["winner"]["team"] == abbr:
                     titles += 1
-                    fs["Playoffs"] = "Won World's Championship"
+                    fs["Playoffs"] = "Won World Series"
                 else:
-                    fs["Playoffs"] = "Lost World's Championship"
-            if not fs.get("InProgress") and str(fs.get("Finish") or "").startswith("1 of"):
+                    fs["Playoffs"] = "Lost World Series"
+            if not series_results.get(season) and not fs.get("InProgress") and str(fs.get("Finish") or "").startswith("1 of"):
                 pennants += 1
             best = None
             for r in all_batting.get(season, []) + all_pitching.get(season, []):
@@ -1166,17 +1227,17 @@ def main():
             })
 
     # --- Awards ---
-    AWARD_ORDER = ["MVP", "Champion Hurler", "Rookie of the Year", "Fireman", "Silver Slugger", "Gold Glove"]
+    AWARD_ORDER = ["MVP", "Cy Young", "Rookie of the Year", "Fireman", "Silver Slugger", "Gold Glove"]
     AWARD_DISPLAY = {
         "MVP": "Most Valuable Player",
-        "Champion Hurler": "Champion Hurler Award",
+        "Cy Young": "Cy Young Award",
         "Rookie of the Year": "Rookie of the Year",
         "Fireman": "Fireman Award",
         "Silver Slugger": "Silver Slugger Award",
         "Gold Glove": "Gold Glove Award",
     }
     AWARD_TYPE = {
-        "MVP": "voting", "Champion Hurler": "voting", "Rookie of the Year": "voting", "Fireman": "voting",
+        "MVP": "voting", "Cy Young": "voting", "Rookie of the Year": "voting", "Fireman": "voting",
         "Silver Slugger": "position", "Gold Glove": "position",
     }
     POSITION_ORDER = ["P", "C", "1B", "2B", "3B", "SS", "LF", "CF", "RF", "OF"]
@@ -1195,6 +1256,8 @@ def main():
                 row["PlayerID"] = name_to_pid.get(row["Player"].strip())
                 if not row["PlayerID"]:
                     print(f"WARNING: Award entry '{row['Player']}' ({season}, {row['Award']}) not found among loaded players -- check spelling.")
+                if row["Award"] in ("Champion Hurler", "Cy Young Award"):  # WIS / old-league name
+                    row["Award"] = "Cy Young"
                 by_award[row["Award"]].append(row)
 
             for award_key in AWARD_ORDER:
@@ -1237,7 +1300,7 @@ def main():
         if mvp:
             mvp_pid = name_to_pid.get(mvp["player"])
             if mvp_pid:
-                label = f"{season} World's Championship Series MVP"
+                label = f"{season} World Series MVP"
                 players[mvp_pid]["awards_won"].append({"Season": season, "Label": label})
                 mvp["pid"] = mvp_pid
             else:
@@ -1481,7 +1544,7 @@ def main():
                 totals[k] = int(totals[k])
             if len(rows) == 1:
                 totals["FPct"] = float(rows[0]["FPct"])
-                totals["CERA"] = float(rows[0]["CERA"])
+                totals["CERA"] = float(rows[0].get("CERA") or 0)
                 totals["RF"] = float(rows[0]["RF"])
             else:
                 chances = sums["PO"] + sums["A"] + sums["E"]
@@ -1570,7 +1633,9 @@ def main():
         _pos_main = [p for p in position_summary.split("-") if p][:3]
         _pw = [POS_NAME.get(p, p) for p in _pos_main]
         extras["position_words"] = (", ".join(_pw[:-1]) + " and " + _pw[-1]) if len(_pw) > 1 else "".join(_pw)
-        write(f"players/{pid}.html", "player.html", x=extras,
+        is_generated = any(str(r.get("Prospect") or "").upper() == "Y"
+                           for r in pdata["batting"] + pdata["pitching"])
+        write(f"players/{pid}.html", "player.html", x=extras, is_generated=is_generated,
               player_name=pdata["name"], bats=pdata["bats"], throws=pdata["throws"],
               position_summary=position_summary,
               photo_url=pdata.get("photo_url"), photo_credit=pdata.get("photo_credit"),
@@ -1834,11 +1899,13 @@ def main():
                    "RA": sum(int(r.get("RA") or 0) for r in seasons_sorted)}
         titles = []
         for r in seasons_sorted:
-            if not r.get("InProgress") and str(r.get("Finish", "")).startswith("1 of"):
-                titles.append(f"{r['Season']} {LEAGUE_NAMES.get(r['League'], r['League'])} Pennant")
             ws = ws_by_season.get(int(r["Season"]))
+            in_ws = ws and r["TeamAbbr"] in [t["team"] for t in (ws.get("teams") or []) if t]
+            if (in_ws if series_results.get(int(r["Season"])) else
+                    (not r.get("InProgress") and str(r.get("Finish", "")).startswith("1 of"))):
+                titles.append(f"{r['Season']} {LEAGUE_NAMES.get(r['League'], r['League'])} Pennant")
             if ws and ws.get("winner") and ws["winner"]["team"] == r["TeamAbbr"]:
-                titles.append(f"{r['Season']} World's Championship")
+                titles.append(f"{r['Season']} World Series Champion")
         write(f"managers/{slug}.html", "manager.html",
               manager_name=mdata["name"], seasons=seasons_sorted, totals=mtotals, titles=titles)
 
@@ -1917,6 +1984,7 @@ def main():
               categories=awards_by_season[season],
               has_allstar_game=season in allstar_game_seasons,
               postseason=postseason_by_season.get(season),
+              series_results=series_results.get(season, []),
               has_draft=season in draft_by_season,
               trades=trades_by_season.get(season, []),
               pick_trades=pick_trades_by_season.get(season, []),
@@ -1926,7 +1994,7 @@ def main():
         write(f"draft/{season}.html", "draft_results.html", season=season, draft_picks=picks)
 
     # --- Seasons index page (modeled on baseball-reference.com/leagues/) ---
-    SUMMARY_AWARDS = ["MVP", "Champion Hurler", "Fireman", "Rookie of the Year"]
+    SUMMARY_AWARDS = ["MVP", "Cy Young", "Fireman", "Rookie of the Year"]
     seasons_summary = []
     for season in sorted(seasons, reverse=True):
         awards_dict = {cat["key"]: cat for cat in awards_by_season.get(season, [])}
@@ -1934,6 +2002,10 @@ def main():
         for lg_code in ["AL", "NL"]:
             lg_rows = [r for r in all_standings[season] if r["League"] == lg_code]
             champion = max(lg_rows, key=lambda r: float(r["PCT"]), default=None)
+            ws_ = next((x for x in series_results.get(season, []) if x["series"] == "World Series"), None)
+            if ws_:   # pennant winner = the league's World Series team
+                pen = next((t for t in (ws_["winner"], ws_["loser"]) if t["league"] == lg_code), None)
+                champion = next((r for r in lg_rows if pen and r["TeamAbbr"] == pen["team"]), champion)
             entry = {"champion": champion}
             for award_key in SUMMARY_AWARDS:
                 cat = awards_dict.get(award_key)
@@ -1947,6 +2019,8 @@ def main():
     write("seasons/index.html", "seasons_index.html", seasons_summary=seasons_summary)
 
     most_recent_postseason = None
+    ws_rows = [x for s_ in series_results for x in series_results[s_] if x["series"] == "World Series"]
+    latest_ws = max(ws_rows, key=lambda x: x["season"]) if ws_rows else None
     completed_ps = {s: v for s, v in postseason_by_season.items() if v.get("winner")}
     if completed_ps:
         most_recent_postseason = completed_ps[max(completed_ps.keys())]
@@ -1961,7 +2035,7 @@ def main():
           leagues=year_leagues_ctx[home_season], season=home_season, home_season=home_season,
           rewriting_season=rewriting_season,
           all_teams=sorted(current_era_by_franchise.values(), key=lambda t: t["FranchiseName"]),
-          postseason=most_recent_postseason,
+          postseason=most_recent_postseason, latest_ws=latest_ws,
           live_series=next((v for v in postseason_by_season.values() if v.get("in_progress")), None),
           upcoming_draft=latest_season if (year_is_preseason[latest_season] and latest_season in draft_by_season) else None,
           upcoming_draft_picks=len(draft_by_season.get(latest_season, [])),
@@ -2015,7 +2089,7 @@ def main():
         search_entries.append({
             "type": "Awards",
             "name": f"{season} Awards",
-            "sub": "MVP, Champion Hurler, and more",
+            "sub": "MVP, Cy Young, and more",
             "url": f"awards/{season}.html",
         })
     for season in allstar_game_seasons:
