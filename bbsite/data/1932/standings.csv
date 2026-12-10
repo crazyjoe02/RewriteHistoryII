@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1932,NL,,BRO,Brooklyn Dodgers,96,66,0.593,-,,27-18,4-5,954,753,0.614,48-33,48-33,coled
+1932,NL,,BSN,Boston Braves,95,67,0.586,1,,19-24,6-6,890,679,0.626,41-40,54-27,flippen
+1932,NL,,PHI,Philadelphia Phillies,87,75,0.537,9,,20-19,10-7,986,967,0.510,46-35,41-40,whoscraig
+1932,NL,,PIT,Pittsburgh Pirates,78,84,0.481,18,,28-23,9-3,864,912,0.473,42-39,36-45,gbakker
+1932,NL,,CIN,Cincinnati Reds,66,96,0.407,30,,12-19,5-9,837,993,0.416,32-49,34-47,crazyjoe02
+1932,NL,,STL,St. Louis Cardinals,64,98,0.395,32,,16-19,1-5,800,1027,0.378,33-48,31-50,dn3524
+1932,AL,,DET,Detroit Tigers,103,59,0.636,-,,18-16,8-3,1145,887,0.628,53-28,50-31,gbakker
+1932,AL,,BOS,Boston Red Sox,95,67,0.586,8,,19-15,8-4,1089,924,0.583,54-27,41-40,coled
+1932,AL,,NYY,New York Yankees,83,79,0.512,20,,15-19,2-6,1053,1013,0.520,40-41,43-38,ortails
+1932,AL,,CLV,Cleveland Indians,83,79,0.512,20,,25-20,6-7,958,934,0.513,45-36,38-43,JAMESA
+1932,AL,,SLB,St. Louis Browns,69,93,0.426,34,,15-19,3-6,922,1052,0.433,31-50,38-43,tedcogswell
+1932,AL,,CHW,Chicago White Sox,53,109,0.327,50,,19-22,5-6,757,1114,0.315,23-58,30-51,dino27

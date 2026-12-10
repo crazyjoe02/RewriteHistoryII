@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1933,NL,,STL,St. Louis Cardinals,94,68,0.580,-,,29-21,8-7,892,778,0.566,48-33,46-35,dn3524
+1933,NL,,BRO,Brooklyn Dodgers,93,69,0.574,1,,28-25,8-4,778,667,0.571,43-38,50-31,DodgerDon
+1933,NL,,PIT,Pittsburgh Pirates,85,77,0.525,9,,21-18,5-8,820,799,0.512,41-40,44-37,fabulous
+1933,NL,,PHI,Philadelphia Phillies,84,78,0.519,10,,14-24,4-4,1005,886,0.563,49-32,35-46,whoscraig
+1933,NL,,BSN,Boston Braves,68,94,0.420,26,,24-22,5-5,686,854,0.397,36-45,32-49,flippen
+1933,NL,,CIN,Cincinnati Reds,62,100,0.383,32,,18-24,5-7,663,860,0.379,36-45,26-55,crazyjoe02
+1933,AL,,NYY,New York Yankees,98,64,0.605,-,,20-21,6-8,1024,763,0.642,48-33,50-31,ortails
+1933,AL,,BOS,Boston Red Sox,95,67,0.586,3,,26-26,10-11,896,780,0.567,51-30,44-37,JAMESA
+1933,AL,,DET,Detroit Tigers,82,80,0.506,16,,22-17,7-5,780,808,0.483,45-36,37-44,gbakker
+1933,AL,,WSH,Washington Senators,81,81,0.500,17,,23-21,8-3,821,875,0.469,39-42,42-39,dh0220
+1933,AL,,CHW,Chicago White Sox,68,94,0.420,30,,13-18,4-7,737,843,0.436,33-48,35-46,dino27
+1933,AL,,CLV,Cleveland Indians,62,100,0.383,36,,21-22,4-5,646,835,0.382,29-52,33-48,gigrant

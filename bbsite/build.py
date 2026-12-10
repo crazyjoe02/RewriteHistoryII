@@ -27,7 +27,7 @@ DATA_DIR = os.path.join(ROOT, "data")
 SITE_DIR = os.path.join(ROOT, "site")
 TEMPLATES_DIR = os.path.join(ROOT, "templates")
 
-LEAGUE_NAMES = {"NL": "National League", "AA": "American Association"}
+LEAGUE_NAMES = {"NL": "National League", "AL": "American League"}
 
 
 def load_csv(path):
@@ -118,6 +118,21 @@ def main():
     teams = team_eras  # backward-compat alias used elsewhere for "all team rows"
     teams_by_abbr = {t["Abbr"]: t for t in team_eras}
 
+    # One code can cover several names within a franchise (BRO = Brooklyn Robins
+    # 1929-31 and Brooklyn Dodgers 1932-57, as on Baseball-Reference), so names
+    # are looked up by code *and* season.
+    eras_by_abbr = defaultdict(list)
+    for e in team_eras:
+        eras_by_abbr[e["Abbr"]].append(e)
+
+    def era_for(abbr, season=None):
+        if season is not None:
+            season = int(season)
+            for e in eras_by_abbr.get(abbr, []):
+                if int(e["StartSeason"]) <= season and (not e["EndSeason"] or int(e["EndSeason"]) >= season):
+                    return e
+        return teams_by_abbr.get(abbr)
+
     franchises_by_id = defaultdict(list)
     for era in team_eras:
         franchises_by_id[era["FranchiseID"]].append(era)
@@ -173,16 +188,16 @@ def main():
 
         # normalize display name to master registry (fixes source typos/casing)
         for row in standings_rows:
-            master = teams_by_abbr.get(row["TeamAbbr"])
+            master = era_for(row["TeamAbbr"], season)
             if master:
                 row["TeamName"] = master["FranchiseName"]
             row["Season"] = season
             row["OwnerSlug"] = slugify_manager(row.get("Owner", ""))
 
-        # compute Finish (rank within league) for standings rows
+        # compute Finish (rank within league, or within division once leagues split)
         by_league = defaultdict(list)
         for row in standings_rows:
-            by_league[row["League"]].append(row)
+            by_league[(row["League"], row.get("Division", ""))].append(row)
         for lg, rows in by_league.items():
             rows.sort(key=lambda r: -float(r["PCT"]))
             for i, row in enumerate(rows, start=1):
@@ -382,10 +397,15 @@ def main():
             year_is_preseason[season] = False
             year_is_live[season] = False
             leagues_ctx = []
-            for lg_code in ["AA", "NL"]:
+            for lg_code in ["AL", "NL"]:
                 lg_rows = [r for r in rows if r["League"] == lg_code]
-                lg_rows.sort(key=lambda r: -float(r["PCT"]))
-                leagues_ctx.append((LEAGUE_NAMES[lg_code], lg_code, lg_rows))
+                divisions = sorted({r.get("Division", "") for r in lg_rows},
+                                   key=lambda d: ["East", "Central", "West", ""].index(d) if d in ("East", "Central", "West", "") else 9)
+                for div in divisions:  # one table per division (from 1970), else one per league
+                    div_rows = [r for r in lg_rows if r.get("Division", "") == div]
+                    div_rows.sort(key=lambda r: -float(r["PCT"]))
+                    name = f"{LEAGUE_NAMES[lg_code]} {div}" if div else LEAGUE_NAMES[lg_code]
+                    leagues_ctx.append((name, lg_code, div_rows))
             year_leagues_ctx[season] = leagues_ctx
         elif has_played_games:
             # In-progress season: no final standings.csv yet, but games have been played --
@@ -393,7 +413,7 @@ def main():
             year_is_preseason[season] = False
             year_is_live[season] = True
             leagues_ctx = []
-            for lg_code in ["AA", "NL"]:
+            for lg_code in ["AL", "NL"]:
                 lg_rows = compute_live_league_table(season, lg_code, active)
                 leagues_ctx.append((LEAGUE_NAMES[lg_code], lg_code, lg_rows))
                 for r in lg_rows:
@@ -404,7 +424,7 @@ def main():
             year_is_preseason[season] = True
             year_is_live[season] = False
             leagues_ctx = []
-            for lg_code in ["AA", "NL"]:
+            for lg_code in ["AL", "NL"]:
                 lg_teams = sorted([e for e in active if e["League"] == lg_code], key=lambda e: e["FranchiseName"])
                 leagues_ctx.append((LEAGUE_NAMES[lg_code], lg_code, lg_teams))
             year_leagues_ctx[season] = leagues_ctx
@@ -551,7 +571,7 @@ def main():
             pool = [r for r in all_batting[season] if r.get(field) not in (None, "")
                     and (not cfg["qualify"] or float(r.get(cfg["qualify"]) or 0) >= min_value)]
             pick = max if cfg["reverse"] else min
-            vals = {lg: pick([float(r[field]) for r in pool if r["Lg"] == lg], default=None) for lg in ("AA", "NL")}
+            vals = {lg: pick([float(r[field]) for r in pool if r["Lg"] == lg], default=None) for lg in ("AL", "NL")}
             vals["ALL"] = pick([float(r[field]) for r in pool], default=None) if pool else None
             entry[field] = {**vals, "qualify": cfg["qualify"], "min": min_value}
         for field, cfg in LEADER_FIELDS_PIT.items():
@@ -559,7 +579,7 @@ def main():
             pool = [r for r in all_pitching[season] if r.get(field) not in (None, "")
                     and (not cfg["qualify"] or float(r.get(cfg["qualify"]) or 0) >= min_value)]
             pick = max if cfg["reverse"] else min
-            vals = {lg: pick([float(r[field]) for r in pool if r["League"] == lg], default=None) for lg in ("AA", "NL")}
+            vals = {lg: pick([float(r[field]) for r in pool if r["League"] == lg], default=None) for lg in ("AL", "NL")}
             vals["ALL"] = pick([float(r[field]) for r in pool], default=None) if pool else None
             entry[field] = {**vals, "qualify": cfg["qualify"], "min": min_value}
         season_leaders[season] = entry
@@ -606,6 +626,7 @@ def main():
             schedule = schedule_by_team_season.get((abbr, season), [])
             if not standing and not schedule:
                 continue
+            team = era_for(abbr, season) or team
             batters = [r for r in all_batting[season] if r["Team"] == abbr]
             batters.sort(key=lambda r: -float(r["AVG"]) if r["AB"] and int(r["AB"]) > 0 else 0)
             pitchers = [r for r in all_pitching[season] if r["Team"] == abbr]
@@ -1181,7 +1202,7 @@ def main():
                 if not rows:
                     continue  # skip awards with no entries this season
                 nl_rows = [r for r in rows if r["League"] == "NL"]
-                aa_rows = [r for r in rows if r["League"] == "AA"]
+                aa_rows = [r for r in rows if r["League"] == "AL"]
                 if AWARD_TYPE[award_key] == "voting":
                     nl_rows.sort(key=lambda r: int(r["Rank"]))
                     aa_rows.sort(key=lambda r: int(r["Rank"]))
@@ -1238,7 +1259,7 @@ def main():
             row["Pick"] = int(row["Pick"])
             pid = resolve_player_name(row["Player"])
             row["PlayerID"] = pid
-            team = teams_by_abbr.get(row["TeamAbbr"])
+            team = era_for(row["TeamAbbr"], row["Season"])
             row["TeamName"] = team["FranchiseName"] if team else row["TeamAbbr"]
             draft_by_season[row["Season"]].append(row)
             if pid:
@@ -1251,8 +1272,8 @@ def main():
             row["Season"] = int(row["Season"])
             pid = resolve_player_name(row["Player"])
             row["PlayerID"] = pid
-            from_team = teams_by_abbr.get(row["FromTeamAbbr"])
-            to_team = teams_by_abbr.get(row["ToTeamAbbr"])
+            from_team = era_for(row["FromTeamAbbr"], row["Season"])
+            to_team = era_for(row["ToTeamAbbr"], row["Season"])
             row["FromTeamName"] = from_team["FranchiseName"] if from_team else row["FromTeamAbbr"]
             row["ToTeamName"] = to_team["FranchiseName"] if to_team else row["ToTeamAbbr"]
             trades_by_season[row["Season"]].append(row)
@@ -1794,7 +1815,7 @@ def main():
         for (abbr, s_), rec in live_standings_by_season_team.items():
             if s_ != season or not rec.get("OwnerSlug"):
                 continue
-            era = teams_by_abbr.get(abbr, {})
+            era = era_for(abbr, season) or {}
             row = {"Season": season, "TeamAbbr": abbr, "TeamName": rec["TeamName"],
                    "League": era.get("League", ""), "W": rec["W"], "L": rec["L"],
                    "PCT": rec["PCT"], "GB": rec["GB"], "Finish": rec.get("Finish", ""),
@@ -1910,7 +1931,7 @@ def main():
     for season in sorted(seasons, reverse=True):
         awards_dict = {cat["key"]: cat for cat in awards_by_season.get(season, [])}
         row = {"season": season}
-        for lg_code in ["AA", "NL"]:
+        for lg_code in ["AL", "NL"]:
             lg_rows = [r for r in all_standings[season] if r["League"] == lg_code]
             champion = max(lg_rows, key=lambda r: float(r["PCT"]), default=None)
             entry = {"champion": champion}
@@ -1918,7 +1939,7 @@ def main():
                 cat = awards_dict.get(award_key)
                 winner = None
                 if cat:
-                    rows_for_lg = cat["aa_rows"] if lg_code == "AA" else cat["nl_rows"]
+                    rows_for_lg = cat["aa_rows"] if lg_code == "AL" else cat["nl_rows"]
                     winner = next((r for r in rows_for_lg if r["Rank"] == "1"), None)
                 entry[award_key] = winner
             row[lg_code] = entry
@@ -1930,14 +1951,21 @@ def main():
     if completed_ps:
         most_recent_postseason = completed_ps[max(completed_ps.keys())]
 
+    # Home page: keep the last completed season's final standings up until the next
+    # season has games played, and always say which season is being rewritten.
+    home_season = latest_season
+    if year_is_preseason[latest_season]:
+        home_season = max((s_ for s_ in seasons if all_standings[s_]), default=latest_season)
+    rewriting_season = latest_season if (year_is_preseason[latest_season] or year_is_live[latest_season]) else latest_season + 1
     write("index.html", "index.html",
-          leagues=year_leagues_ctx[latest_season], season=latest_season,
+          leagues=year_leagues_ctx[home_season], season=home_season, home_season=home_season,
+          rewriting_season=rewriting_season,
           all_teams=sorted(current_era_by_franchise.values(), key=lambda t: t["FranchiseName"]),
           postseason=most_recent_postseason,
           live_series=next((v for v in postseason_by_season.values() if v.get("in_progress")), None),
           upcoming_draft=latest_season if (year_is_preseason[latest_season] and latest_season in draft_by_season) else None,
           upcoming_draft_picks=len(draft_by_season.get(latest_season, [])),
-          is_preseason=year_is_preseason[latest_season], is_live=year_is_live[latest_season])
+          is_preseason=year_is_preseason[home_season], is_live=year_is_live[home_season])
 
     # --- Search index (client-side JSON, used by the header search box) ---
     search_entries = []

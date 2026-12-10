@@ -1,0 +1,19 @@
+1919
+National League Standings
+[View Advanced Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=110931&lst=1)
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Boston Braves	97-65	0.599	-	x	44-37	53-28	brian1648
+Cincinnati Reds '19	88-74	0.543	9	-	44-37	44-37	crazyjoe02
+New York Giants	83-79	0.512	14	-	40-41	43-38	coled
+Philadelphia Phillies '19	79-83	0.488	18	-	39-42	40-41	whoscraig
+1919 St. Louis Cardinals	72-90	0.444	25	-	36-45	36-45	dn3524
+Pittsburgh Pirates '19	67-95	0.414	30	-	35-46	32-49	cammer2002
+American League Standings
+[View Advanced Standings](x)
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Boston Red Sox	106-56	0.654	-	x	51-30	55-26	danidon
+Chicago White Sox	99-63	0.611	7	-	50-31	49-32	topkat
+Cleveland Indians 1919	84-78	0.519	22	-	37-44	47-34	leganovci
+New York Yankees	78-84	0.481	28	-	40-41	38-43	ortails
+Philadelphia Athletics	71-91	0.438	35	-	30-51	41-40	fabulous
+Detroit Tigers	48-114	0.296	58	-	23-58	25-56	dh0220

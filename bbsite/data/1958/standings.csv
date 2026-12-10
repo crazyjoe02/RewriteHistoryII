@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1958,NL,,SFO,San Francisco Giants,101,61,0.623,-,,19-14,7-7,968,744,0.626,50-31,51-30,eman7400
+1958,NL,,PIT,Pittsburgh Pirates,86,76,0.531,15,,21-26,8-5,869,747,0.572,45-36,41-40,BullMoose
+1958,NL,,CIN,Cincinnati Redlegs,83,79,0.512,18,,18-19,8-9,894,837,0.532,41-40,42-39,crazyjoe02
+1958,NL,,PHI,Philadelphia Phillies,83,79,0.512,18,,30-18,10-6,800,828,0.483,40-41,43-38,gbakker
+1958,NL,,STL,St. Louis Cardinals,74,88,0.457,27,,15-18,9-10,873,977,0.444,36-45,38-43,dn3524
+1958,NL,,LAD,Los Angeles Dodgers,59,103,0.364,42,,17-25,5-10,656,927,0.340,30-51,29-52,dbrom
+1958,AL,,BOS,Boston Red Sox,96,66,0.593,-,,18-19,4-4,1002,768,0.628,50-31,46-35,JAMESA
+1958,AL,,NYY,New York Yankees,92,70,0.568,4,,19-21,2-5,904,780,0.571,49-32,43-38,ortails
+1958,AL,,WAS,Washington Senators,86,76,0.531,10,,23-16,3-10,820,789,0.519,48-33,38-43,BullMoose
+1958,AL,,DET,Detroit Tigers,82,80,0.506,14,,20-23,6-4,856,777,0.547,40-41,42-39,gbakker
+1958,AL,,CLV,Cleveland Indians,70,92,0.432,26,,15-22,5-4,752,982,0.372,34-47,36-45,szczubelek
+1958,AL,,BAL,Baltimore Orioles,60,102,0.370,36,,20-14,10-3,664,902,0.358,29-52,31-50,Husker75

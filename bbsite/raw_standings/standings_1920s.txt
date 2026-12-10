@@ -1,0 +1,169 @@
+1920 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Boston Braves	103-59	0.636	-	x	50-31	53-28	brian1648
+1920 St. Louis Cardinals	83-79	0.512	20	-	41-40	42-39	dn3524
+Philadelphia Phillies '20	80-82	0.494	23	-	45-36	35-46	whoscraig
+New York Giants	75-87	0.463	28	-	41-40	34-47	coled
+Cincinnati Reds '20	74-88	0.457	29	-	38-43	36-45	crazyjoe02
+Pittsburgh Pirates '20	71-91	0.438	32	-	34-47	37-44	cammer2002
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Chicago White Sox	114-48	0.704	-	x	54-27	60-21	topkat
+Boston Red Sox	91-71	0.562	23	-	47-34	44-37	danidon
+Philadelphia Athletics	88-74	0.543	26	-	42-39	46-35	fabulous
+1920 Cleveland Indians	67-95	0.414	47	-	30-51	37-44	leganovci
+Detroit Tigers	64-98	0.395	50	-	29-52	35-46	dh0220
+New York Yankees	62-100	0.383	52	-	29-52	33-48	ortails
+
+1921 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Philadelphia Phillies '21	94-68	0.580	-	x	46-35	48-33	whoscraig
+1921 St. Louis Cardinals	90-72	0.556	4	-	43-38	47-34	dn3524
+Boston Braves	87-75	0.537	7	-	50-31	37-44	brian1648
+Cincinnati Reds	81-81	0.500	13	-	39-42	42-39	crazyjoe02
+Pittsburgh Pirates '21	75-87	0.463	19	-	36-45	39-42	cammer2002
+New York Giants	59-103	0.364	35	-	28-53	31-50	coled
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	96-66	0.593	-	x	49-32	47-34	ortails
+Cleveland Indians	86-76	0.531	10	-	37-44	49-32	JAMESA
+Detroit Tigers	85-77	0.525	11	-	46-35	39-42	dh0220
+Philadelphia A's	84-78	0.519	12	-	42-39	42-39	fabulous
+Chicago White Sox	74-88	0.457	22	-	39-42	35-46	topkat
+Boston Red Sox	61-101	0.377	35	-	27-54	34-47	danidon
+
+1922 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cincinnati Reds '22	106-56	0.654	-	x	52-29	54-27	crazyjoe02
+Philadelphia Phillies '22	100-62	0.617	6	-	43-38	57-24	whoscraig
+Boston Braves	99-63	0.611	7	-	45-36	54-27	brian1648
+1922 St. Louis Cardinals	75-87	0.463	31	-	36-45	39-42	dn3524
+Pittsburgh Pirates 1923	59-103	0.364	47	-	32-49	27-54	cammer2002
+New York Giants	47-115	0.290	59	-	20-61	27-54	coled
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Chicago Black Sox	102-60	0.630	-	x	50-31	52-29	jmarino2
+Detroit Tigers	89-73	0.549	13	-	40-41	49-32	dh0220
+New York Yankees	89-73	0.549	13	-	46-35	43-38	ortails
+Philadelphia A's	88-74	0.543	14	-	40-41	48-33	fabulous
+Cleveland Indians	60-102	0.370	42	-	30-51	30-51	JAMESA
+Boston Red Sox	58-104	0.358	44	-	30-51	28-53	danidon
+
+1923 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cincinnati Reds '23	115-47	0.710	-	x	56-25	59-22	crazyjoe02
+New York Giants	95-67	0.586	20	-	38-43	57-24	coled
+Pittsburgh Pirates '23	80-82	0.494	35	-	39-42	41-40	gbakker
+Philadelphia Phillies '23	70-92	0.432	45	-	33-48	37-44	whoscraig
+1923 St. Louis Cardinals	68-94	0.420	47	-	36-45	32-49	dn3524
+Boston Braves	58-104	0.358	57	-	30-51	28-53	brian1648
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	100-62	0.617	-	x	49-32	51-30	ortails
+Detroit Tigers	94-68	0.580	6	-	45-36	49-32	gbakker
+Chicago Black Sox	91-71	0.562	9	-	44-37	47-34	jmarino2
+Cleveland Indians	82-80	0.506	18	-	39-42	43-38	JAMESA
+Philadelphia Athletics	66-96	0.407	34	-	32-49	34-47	fabulous
+Boston Red Sox	53-109	0.327	47	-	28-53	25-56	danidon
+
+National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Philadelphia Phillies '24	95-67	0.586	-	x	51-30	44-37	whoscraig
+Pittsburgh Pirates 24	92-70	0.568	3	-	51-30	41-40	gbakker
+Cincinnati Reds '24	90-72	0.556	5	-	50-31	40-41	crazyjoe02
+New York Giants	90-72	0.556	5	-	53-28	37-44	coled
+Boston Braves	64-98	0.395	31	-	30-51	34-47	brian1648
+1924 St. Louis Cardinals	55-107	0.340	40	-	28-53	27-54	dn3524
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Detroit Tigers 24	103-59	0.636	-	x	58-23	45-36	gbakker
+Philadelphia Athletics	99-63	0.611	4	-	51-30	48-33	fabulous
+Cleveland Indians	94-68	0.580	9	-	48-33	46-35	JAMESA
+New York Yankees	80-82	0.494	23	-	43-38	37-44	ortails
+Chicago Black Sox	70-92	0.432	33	-	38-43	32-49	jmarino2
+Boston Red Sox	40-122	0.247	63	-	20-61	20-61	danidon
+
+National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Pittsburgh Pirates '25	97-65	0.599	-	x	48-33	49-32	gbakker
+Cincinnati Reds '25	96-66	0.593	1	-	50-31	46-35	crazyjoe02
+1925 St. Louis Cardinals	90-72	0.556	7	-	53-28	37-44	dn3524
+New York Giants	84-78	0.519	13	-	40-41	44-37	coled
+Philadelphia Phillies '25	62-100	0.383	35	-	32-49	30-51	whoscraig
+Boston Braves	57-105	0.352	40	-	29-52	28-53	brian1648
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Boston Red Sox	99-63	0.611	-	x	50-31	49-32	coled
+Cleveland Indians	94-68	0.580	5	-	50-31	44-37	JAMESA
+Detroit Tigers '25	82-80	0.506	17	-	36-45	46-35	gbakker
+New York Yankees	82-80	0.506	17	-	38-43	44-37	ortails
+Chicago White Sox	66-96	0.407	33	-	37-44	29-52	blues322
+Philadelphia Athletics	63-99	0.389	36	-	31-50	32-49	fabulous
+
+1926 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cincinnati Reds '26	106-56	0.654	-	x	56-25	50-31	crazyjoe02
+1926 St. Louis Cardinals	92-70	0.568	14	-	51-30	41-40	dn3524
+Philadelphia Phillies '26	76-86	0.469	30	-	37-44	39-42	whoscraig
+New York Giants	75-87	0.463	31	-	34-47	41-40	coled
+Pittsburgh Pirates '26	69-93	0.426	37	-	39-42	30-51	gbakker
+Boston Braves	68-94	0.420	38	-	35-46	33-48	brian1648
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Detroit Tigers '26	98-64	0.605	-	x	54-27	44-37	gbakker
+Cleveland Indians	97-65	0.599	1	-	47-34	50-31	JAMESA
+Chicago White Sox(26)	83-79	0.512	15	-	42-39	41-40	flippen
+Boston Red Sox	71-91	0.438	27	-	35-46	36-45	coled
+Philadelphia Athletics	71-91	0.438	27	-	39-42	32-49	fabulous
+New York Yankees	66-96	0.407	32	-	36-45	30-51	ortails
+
+1927 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cincinnati Reds '27	114-48	0.704	-	x	54-27	60-21	crazyjoe02
+New York Giants	101-61	0.623	13	-	46-35	55-26	coled
+Pittsburgh Pirates '27	87-75	0.537	27	-	45-36	42-39	gbakker
+Boston Braves	77-85	0.475	37	-	40-41	37-44	brian1648
+1927 St. Louis Cardinals	54-108	0.333	60	-	26-55	28-53	dn3524
+Philadelphia Phillies '27	53-109	0.327	61	-	24-57	29-52	whoscraig
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	122-40	0.753	-	x	62-19	60-21	ortails
+Detroit Tigers '27	80-82	0.494	42	-	40-41	40-41	gbakker
+Boston Red Sox	79-83	0.488	43	-	38-43	41-40	coled
+Philadelphia Athletics	78-84	0.481	44	-	39-42	39-42	tedcogswell
+Chicago White Sox(27)	69-93	0.426	53	-	36-45	33-48	flippen
+Cleveland Indians	58-104	0.358	64	-	22-59	36-45	JAMESA
+
+1928 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Giants	118-44	0.728	-	x	62-19	56-25	coled
+Pittsburgh Pirates '28	92-70	0.568	26	-	44-37	48-33	gbakker
+Cincinnati Reds '28	88-74	0.543	30	-	46-35	42-39	crazyjoe02
+1928 St. Louis Cardinals	66-96	0.407	52	-	29-52	37-44	dn3524
+Philadelphia Phillies '28	62-100	0.383	56	-	37-44	25-56	whoscraig
+Boston Braves(28)	60-102	0.370	58	-	34-47	26-55	flippen
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	108-54	0.667	-	x	55-26	53-28	ortails
+Boston Red Sox	100-62	0.617	8	-	51-30	49-32	coled
+Cleveland Indians	77-85	0.475	31	-	34-47	43-38	JAMESA
+Philadelphia Athletics	74-88	0.457	34	-	39-42	35-46	tedcogswell
+Detroit Tigers 28	68-94	0.420	40	-	31-50	37-44	gbakker
+Chicago White Sox (28)	59-103	0.364	49	-	33-48	26-55	flippen
+
+1929 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Brooklyn Dodgers	104-58	0.642	-	x	51-30	53-28	coled
+Pittsburgh Pirates '29	95-67	0.586	9	-	52-29	43-38	gbakker
+Cincinnati Reds '29	76-86	0.469	28	-	40-41	36-45	crazyjoe02
+Philadelphia Phillies '29	74-88	0.457	30	-	43-38	31-50	whoscraig
+Boston Braves(29)	72-90	0.444	32	-	33-48	39-42	flippen
+1929 St. Louis Cardinals	65-97	0.401	39	-	38-43	27-54	dn3524
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	94-68	0.580	-	x	46-35	48-33	ortails
+Detroit Tigers '29	92-70	0.568	2	-	45-36	47-34	gbakker
+Philadelphia Athletics	78-84	0.481	16	-	41-40	37-44	tedcogswell
+Boston Red Sox	77-85	0.475	17	-	45-36	32-49	coled
+Cleveland Indians	77-85	0.475	17	-	41-40	36-45	JAMESA
+Chicago White Sox(29)	68-94	0.420	26	-	39-42	29-52	flippen

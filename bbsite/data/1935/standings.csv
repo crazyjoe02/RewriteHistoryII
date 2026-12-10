@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1935,NL,,PHI,Philadelphia Phillies,94,68,0.580,-,,22-20,9-7,957,858,0.554,45-36,49-32,whoscraig
+1935,NL,,CIN,Cincinnati Reds,93,69,0.574,1,,15-14,7-9,965,822,0.579,45-36,48-33,crazyjoe02
+1935,NL,,BRO,Brooklyn Dodgers,86,76,0.531,8,,11-32,11-5,890,780,0.564,43-38,43-38,DodgerDon
+1935,NL,,STL,St. Louis Cardinals,81,81,0.500,13,,25-20,7-4,943,943,0.500,42-39,39-42,dn3524
+1935,NL,,BSN,Boston Braves,67,95,0.414,27,,22-12,4-10,646,829,0.385,33-48,34-47,flippen
+1935,NL,,PIT,Pittsburgh Pirates,65,97,0.401,29,,17-14,7-10,794,963,0.406,34-47,31-50,fabulous
+1935,AL,,CLV,Cleveland Indians,93,69,0.574,-,,25-26,8-8,973,839,0.573,50-31,43-38,gigrant
+1935,AL,,DET,Detroit Tigers,89,73,0.549,4,,20-26,2-3,959,862,0.553,42-39,47-34,gbakker
+1935,AL,,NYY,New York Yankees,87,75,0.537,6,,20-19,4-5,891,811,0.546,41-40,46-35,ortails
+1935,AL,,BOS,Boston Red Sox,75,87,0.463,18,,32-18,7-5,950,1012,0.468,36-45,39-42,JAMESA
+1935,AL,,CHW,Chicago White Sox,74,88,0.457,19,,20-28,6-6,759,803,0.473,38-43,36-45,dino27
+1935,AL,,WSH,Washington Senators,68,94,0.420,25,,21-21,4-4,915,1120,0.398,33-48,35-46,dh0220

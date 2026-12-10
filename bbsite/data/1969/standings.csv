@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1969,NL,,CIN,Cincinnati Reds,95,67,0.586,-,,19-14,7-7,887,755,0.577,46-35,49-32,crazyjoe02
+1969,NL,,LAD,Los Angeles Dodgers,84,78,0.519,11,,19-20,3-10,771,663,0.570,39-42,45-36,20ks
+1969,NL,,STL,St. Louis Cardinals,83,79,0.512,12,,16-21,7-7,786,800,0.492,40-41,43-38,dn3524
+1969,NL,,NYM,New York Mets,81,81,0.500,14,,27-18,10-3,733,799,0.459,38-43,43-38,Disco Dogs
+1969,NL,,PHI,Philadelphia Phillies,73,89,0.451,22,,28-23,5-6,731,829,0.440,36-45,37-44,bingo_long
+1969,NL,,PIT,Pittsburgh Pirates,70,92,0.432,25,,15-28,9-8,839,901,0.465,34-47,36-45,BullMoose
+1969,AL,,SEP,Seattle Pilots,102,60,0.630,-,,21-22,6-7,1040,689,0.692,52-29,50-31,Copper13
+1969,AL,,BOS,Boston Red Sox,85,77,0.525,17,,18-18,8-3,808,926,0.433,43-38,42-39,JAMESA
+1969,AL,,NYY,New York Yankees,82,80,0.506,20,,25-20,6-8,686,700,0.491,46-35,36-45,ortails
+1969,AL,,MIN,Minnesota Twins,78,84,0.481,24,,24-19,8-5,681,766,0.445,41-40,37-44,BullMoose
+1969,AL,,HOU,Houston Astros,75,87,0.463,27,,27-31,11-9,706,754,0.469,40-41,35-46,fabulous
+1969,AL,,DET,Detroit Tigers,64,98,0.395,38,,23-28,5-12,733,819,0.447,34-47,30-51,gbakker

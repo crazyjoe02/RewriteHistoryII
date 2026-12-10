@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1945,NL,,PIT,Pittsburgh Pirates,105,57,0.648,-,,22-15,8-4,1016,711,0.668,52-29,53-28,BullMoose
+1945,NL,,CIN,Cincinnati Reds,101,61,0.623,4,,17-10,9-4,945,785,0.590,50-31,51-30,crazyjoe02
+1945,NL,,BRO,Brooklyn Dodgers,78,84,0.481,27,,19-24,4-8,869,814,0.532,37-44,41-40,fabulous
+1945,NL,,STL,St. Louis Cardinals,76,86,0.469,29,,19-22,6-9,731,798,0.459,40-41,36-45,dn3524
+1945,NL,,PHI,Philadelphia Blue Jays,66,96,0.407,39,,15-22,4-6,750,964,0.379,32-49,34-47,whoscraig
+1945,NL,,NY1,New York Giants,60,102,0.370,45,,20-19,6-6,775,1014,0.370,28-53,32-49,eman7400
+1945,AL,,DET,Detroit Tigers,91,71,0.562,-,,25-18,10-7,831,756,0.545,37-44,54-27,gbakker
+1945,AL,,PHA,Philadelphia Athletics,89,73,0.549,2,,29-24,3-5,697,645,0.535,44-37,45-36,big_dowg
+1945,AL,,BOS,Boston Red Sox,82,80,0.506,9,,23-28,8-5,767,706,0.539,34-47,48-33,JAMESA
+1945,AL,,CHW,Chicago White Sox,82,80,0.506,9,,23-29,9-8,870,785,0.550,37-44,45-36,dino27
+1945,AL,,CLV,Cleveland Indians,81,81,0.500,10,,23-26,9-6,757,772,0.491,36-45,45-36,szczubelek
+1945,AL,,NYY,New York Yankees,61,101,0.377,30,,25-23,2-10,527,785,0.327,26-55,35-46,ortails

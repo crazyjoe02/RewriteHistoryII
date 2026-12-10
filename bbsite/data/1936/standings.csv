@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1936,NL,,STL,St. Louis Cardinals,94,68,0.580,-,,22-19,7-2,1027,899,0.567,41-40,53-28,dn3524
+1936,NL,,BBE,Boston Bees,85,77,0.525,9,,23-20,7-4,813,757,0.534,43-38,42-39,flippen
+1936,NL,,BRO,Brooklyn Dodgers,83,79,0.512,11,,20-24,7-8,882,816,0.538,39-42,44-37,DodgerDon
+1936,NL,,PHI,Philadelphia Phillies,78,84,0.481,16,,16-23,2-10,914,932,0.490,42-39,36-45,whoscraig
+1936,NL,,PIT,Pittsburgh Pirates,78,84,0.481,16,,31-23,4-6,817,888,0.459,35-46,43-38,fabulous
+1936,NL,,CIN,Cincinnati Reds,68,94,0.420,26,,20-23,8-5,835,996,0.413,33-48,35-46,crazyjoe02
+1936,AL,,NYY,New York Yankees,97,65,0.599,-,,24-13,6-4,1109,982,0.563,50-31,47-34,ortails
+1936,AL,,CHW,Chicago White Sox,91,71,0.562,6,,17-14,3-3,1058,869,0.598,42-39,49-32,dino27
+1936,AL,,BOS,Boston Red Sox,84,78,0.519,13,,17-22,3-4,1017,977,0.521,45-36,39-42,JAMESA
+1936,AL,,DET,Detroit Tigers,83,79,0.512,14,,21-22,10-4,1088,1000,0.544,43-38,40-41,gbakker
+1936,AL,,WSH,Washington Senators,82,80,0.506,15,,25-23,7-7,1023,1017,0.503,42-39,40-41,dh0220
+1936,AL,,CLV,Cleveland Indians,49,113,0.302,48,,14-24,2-9,951,1401,0.304,24-57,25-56,gigrant

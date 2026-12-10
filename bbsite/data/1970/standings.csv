@@ -1,0 +1,17 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1970,NL,East,CIN,Cincinnati Reds,101,61,0.623,-,39-31,18-22,7-3,1087,819,0.639,45-36,56-25,crazyjoe02
+1970,NL,East,PHI,Philadelphia Phillies,96,66,0.593,5,42-28,25-16,4-5,1042,913,0.567,48-33,48-33,bingo_long
+1970,NL,East,PIT,Pittsburgh Pirates,83,79,0.512,18,31-39,18-23,3-4,947,860,0.548,40-41,43-38,BullMoose
+1970,NL,East,NYM,New York Mets,78,84,0.481,23,28-42,25-15,6-3,823,930,0.440,37-44,41-40,Disco Dogs
+1970,NL,West,STL,St. Louis Cardinals,97,65,0.599,-,50-20,17-22,6-8,1108,862,0.625,45-36,52-29,dn3524
+1970,NL,West,LAD,Los Angeles Dodgers,72,90,0.444,25,30-40,22-21,5-7,843,949,0.442,35-46,37-44,20ks
+1970,NL,West,HOU,Houston Astros,63,99,0.389,34,31-39,18-22,7-7,787,943,0.412,25-56,38-43,fabulous
+1970,NL,West,SFG,San Francisco Giants,58,104,0.358,39,29-41,21-23,7-8,765,1126,0.315,26-55,32-49,Ribbentrop
+1970,AL,East,NYY,New York Yankees,85,77,0.525,-,39-31,28-23,9-4,804,798,0.504,39-42,46-35,ortails
+1970,AL,East,BOS,Boston Red Sox,83,79,0.512,2,43-27,20-20,7-11,1000,958,0.522,39-42,44-37,JAMESA
+1970,AL,East,DET,Detroit Tigers,79,83,0.488,6,37-33,26-19,8-5,950,1044,0.452,44-37,35-46,gbakker
+1970,AL,East,CLE,Cleveland Indians,48,114,0.296,37,21-49,16-29,1-10,815,1248,0.293,24-57,24-57,cpmitchno1
+1970,AL,West,SEP,Seattle Pilots,127,35,0.784,-,54-16,22-9,5-3,1349,700,0.794,58-23,69-12,Copper13
+1970,AL,West,MIN,Minnesota Twins,93,69,0.574,34,41-29,24-15,7-4,933,884,0.527,47-34,46-35,BullMoose
+1970,AL,West,CAL,California Angels,67,95,0.414,60,22-48,17-24,9-4,807,925,0.433,31-50,36-45,danidon
+1970,AL,West,KCR,Kansas City Royals,66,96,0.407,61,23-47,18-32,5-10,796,897,0.442,30-51,36-45,jgaleo062066

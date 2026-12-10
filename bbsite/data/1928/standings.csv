@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1928,NL,,NYG,New York Giants,118,44,0.728,-,,26-11,9-4,1149,761,0.697,62-19,56-25,coled
+1928,NL,,PIT,Pittsburgh Pirates,92,70,0.568,26,,23-24,3-4,992,851,0.576,44-37,48-33,gbakker
+1928,NL,,CIN,Cincinnati Reds,88,74,0.543,30,,17-21,2-9,969,857,0.561,46-35,42-39,crazyjoe02
+1928,NL,,STL,St. Louis Cardinals,66,96,0.407,52,,12-13,3-3,891,1113,0.388,29-52,37-44,dn3524
+1928,NL,,PHI,Philadelphia Phillies,62,100,0.383,56,,21-19,4-4,887,1162,0.364,37-44,25-56,whoscraig
+1928,NL,,BSN,Boston Braves,60,102,0.370,58,,18-29,7-4,851,995,0.422,34-47,26-55,flippen
+1928,AL,,NYY,New York Yankees,108,54,0.667,-,,15-15,8-6,1102,753,0.682,55-26,53-28,ortails
+1928,AL,,BOS,Boston Red Sox,100,62,0.617,8,,17-17,5-4,1098,909,0.596,51-30,49-32,coled
+1928,AL,,CLV,Cleveland Indians,77,85,0.475,31,,19-16,5-9,1011,1135,0.440,34-47,43-38,JAMESA
+1928,AL,,PHA,Philadelphia Athletics,74,88,0.457,34,,19-21,7-6,959,981,0.488,39-42,35-46,tedcogswell
+1928,AL,,DET,Detroit Tigers,68,94,0.420,40,,14-18,5-5,981,1064,0.458,31-50,37-44,gbakker
+1928,AL,,CHW,Chicago White Sox,59,103,0.364,49,,24-21,6-6,777,1086,0.338,33-48,26-55,flippen

@@ -1,0 +1,16 @@
+1961 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1961 St. Louis Cardinals	93-69	0.574	-	x	43-38	50-31	dn3524
+Philadelphia Phillies	86-76	0.531	7	-	39-42	47-34	ZeeBall
+San Francisco Giants	84-78	0.519	9	-	40-41	44-37	Copper13
+1961 Cincinnati Reds	80-82	0.494	13	-	37-44	43-38	crazyjoe02
+Forbes Pirates	75-87	0.463	18	-	35-46	40-41	BullMoose
+Los Angeles Dodgers	68-94	0.420	25	-	30-51	38-43	20ks
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cleveland Indians	109-53	0.673	-	x	53-28	56-25	bingo_long
+New York Yankees	104-58	0.642	5	-	49-32	55-26	ortails
+1961 Detroit Tigers	90-72	0.556	19	-	44-37	46-35	gbakker
+Minni Twin Ogre	69-93	0.426	40	-	36-45	33-48	BullMoose
+Baltimore Orioles	67-95	0.414	42	-	31-50	36-45	Husker75
+Boston Red Sox	47-115	0.290	62	-	31-50	16-65	JAMESA

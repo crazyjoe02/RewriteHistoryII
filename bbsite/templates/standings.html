@@ -61,7 +61,8 @@
         <tr>
             <th class="left">Team</th>
             <th>W</th><th>L</th><th>PCT</th><th>GB</th>
-            <th>RS</th><th>RA</th><th>Home</th><th>Away</th><th>1-Run</th>
+            {% if teams and teams[0].Division %}<th>Div</th>{% endif %}
+            <th>RS</th><th>RA</th><th>Home</th><th>Away</th><th>1-Run</th><th>Extra Inn</th><th>Exp%</th>
         </tr>
         </thead>
         <tbody>
@@ -72,11 +73,14 @@
             <td>{{ t.L }}</td>
             <td>{{ '%.3f'|format(t.PCT|float) }}</td>
             <td>{{ t.GB }}</td>
+            {% if teams and teams[0].Division %}<td>{{ t.DivRecord }}</td>{% endif %}
             <td>{{ t.RF }}</td>
             <td>{{ t.RA }}</td>
             <td>{{ t.Home }}</td>
             <td>{{ t.Away }}</td>
             <td>{{ t.OneRunRecord }}</td>
+            <td>{{ t.ExtraInnRecord }}</td>
+            <td>{{ t.ExpPct }}</td>
         </tr>
         {% endfor %}
         </tbody>
@@ -101,7 +105,7 @@
 {% if cat.type == "voting" %}
 <div class="league-columns">
     <div>
-        <strong>AA:</strong>
+        <strong>AL:</strong>
         {% for row in cat.aa_rows if row.Rank == "1" %}
         {% if row.PlayerID %}<a href="{{ root }}players/{{ row.PlayerID }}.html">{{ row.Player }}</a>{% else %}{{ row.Player }}{% endif %}
         (<a href="{{ root }}teams/{{ row.Team }}/{{ season }}.html">{{ row.Team }}</a>)

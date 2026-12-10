@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1949,NL,,BRO,Brooklyn Dodgers,91,71,0.562,-,,21-25,6-6,1011,866,0.577,46-35,45-36,fabulous
+1949,NL,,PIT,Pittsburgh Pirates,90,72,0.556,1,,32-21,7-3,932,916,0.509,41-40,49-32,BullMoose
+1949,NL,,NY1,New York Giants,86,76,0.531,5,,24-21,8-9,923,840,0.546,40-41,46-35,eman7400
+1949,NL,,PHI,Philadelphia Phillies,83,79,0.512,8,,26-25,7-6,860,813,0.527,43-38,40-41,whoscraig
+1949,NL,,STL,St. Louis Cardinals,82,80,0.506,9,,17-23,8-6,962,945,0.509,47-34,35-46,dn3524
+1949,NL,,CIN,Cincinnati Reds,54,108,0.333,37,,18-23,1-7,716,1024,0.331,29-52,25-56,crazyjoe02
+1949,AL,,BOS,Boston Red Sox,101,61,0.623,-,,20-17,5-8,1146,860,0.643,61-20,40-41,JAMESA
+1949,AL,,CHW,Chicago White Sox,94,68,0.580,7,,20-18,4-3,960,812,0.582,45-36,49-32,tribe_fan_09
+1949,AL,,NYY,New York Yankees,93,69,0.574,8,,21-21,4-3,909,769,0.581,46-35,47-34,ortails
+1949,AL,,DET,Detroit Tigers,75,87,0.463,26,,20-21,7-5,839,917,0.456,33-48,42-39,gbakker
+1949,AL,,CLV,Cleveland Indians,68,94,0.420,33,,21-22,5-6,792,899,0.438,36-45,32-49,szczubelek
+1949,AL,,SLB,St. Louis Browns,55,107,0.340,46,,14-17,3-3,747,1136,0.301,28-53,27-54,Husker75

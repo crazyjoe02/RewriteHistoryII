@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1925,NL,,PIT,Pittsburgh Pirates,97,65,0.599,-,,16-15,8-5,1242,1028,0.599,48-33,49-32,gbakker
+1925,NL,,CIN,Cincinnati Reds,96,66,0.593,1,,16-19,8-5,1248,1018,0.606,50-31,46-35,crazyjoe02
+1925,NL,,STL,St. Louis Cardinals,90,72,0.556,7,,16-18,7-8,1327,1169,0.569,53-28,37-44,dn3524
+1925,NL,,NYG,New York Giants,84,78,0.519,13,,19-11,5-7,1043,1103,0.471,40-41,44-37,coled
+1925,NL,,PHI,Philadelphia Phillies,62,100,0.383,35,,13-12,2-7,1057,1332,0.378,32-49,30-51,whoscraig
+1925,NL,,BSN,Boston Braves,57,105,0.352,40,,11-16,9-7,842,1109,0.364,29-52,28-53,brian1648
+1925,AL,,BOS,Boston Red Sox,99,63,0.611,-,,26-15,10-3,1209,1007,0.595,50-31,49-32,coled
+1925,AL,,CLV,Cleveland Indians,94,68,0.580,5,,18-18,5-3,1244,1087,0.572,50-31,44-37,JAMESA
+1925,AL,,DET,Detroit Tigers,82,80,0.506,17,,14-20,5-6,1135,1051,0.540,36-45,46-35,gbakker
+1925,AL,,NYY,New York Yankees,82,80,0.506,17,,21-15,3-6,1026,1069,0.479,38-43,44-37,ortails
+1925,AL,,CHW,Chicago White Sox,66,96,0.407,33,,20-20,5-7,908,1135,0.387,37-44,29-52,blues322
+1925,AL,,PHA,Philadelphia Athletics,63,99,0.389,36,,12-23,1-4,1002,1175,0.417,31-50,32-49,fabulous

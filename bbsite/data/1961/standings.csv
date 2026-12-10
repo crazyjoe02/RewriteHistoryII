@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1961,NL,,STL,St. Louis Cardinals,93,69,0.574,-,,21-20,4-2,1081,915,0.584,43-38,50-31,dn3524
+1961,NL,,PHI,Philadelphia Phillies,86,76,0.531,7,,19-23,4-8,925,835,0.550,39-42,47-34,ZeeBall
+1961,NL,,SFO,San Francisco Giants,84,78,0.519,9,,26-15,5-2,882,913,0.483,40-41,44-37,Copper13
+1961,NL,,CIN,Cincinnati Reds,80,82,0.494,13,,15-21,4-5,855,893,0.479,37-44,43-38,crazyjoe02
+1961,NL,,PIT,Pittsburgh Pirates,75,87,0.463,18,,19-23,5-6,855,918,0.465,35-46,40-41,BullMoose
+1961,NL,,LAD,Los Angeles Dodgers,68,94,0.420,25,,19-17,5-4,872,996,0.434,30-51,38-43,20ks
+1961,AL,,CLV,Cleveland Indians,109,53,0.673,-,,27-11,6-6,1013,741,0.649,53-28,56-25,bingo_long
+1961,AL,,NYY,New York Yankees,104,58,0.642,5,,19-16,2-4,940,696,0.641,49-32,55-26,ortails
+1961,AL,,DET,Detroit Tigers,90,72,0.556,19,,15-17,7-6,1025,882,0.575,44-37,46-35,gbakker
+1961,AL,,MIN,Minnesota Twins,69,93,0.426,40,,17-17,6-2,833,1004,0.408,36-45,33-48,BullMoose
+1961,AL,,BAL,Baltimore Orioles,67,95,0.414,42,,10-25,3-5,825,900,0.457,31-50,36-45,Husker75
+1961,AL,,BOS,Boston Red Sox,47,115,0.290,62,,13-15,5-6,801,1214,0.299,31-50,16-65,JAMESA

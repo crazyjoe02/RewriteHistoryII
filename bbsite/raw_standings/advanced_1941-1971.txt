@@ -1,0 +1,601 @@
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=125193&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cincinnati Reds '41	106-56	0.654	-	106-56	26-10	12-4	972	698	0.656	crazyjoe02
+Pittsburgh Pirates	89-73	0.549	17	89-73	26-19	6-3	826	790	0.521	BullMoose
+1941 St. Louis Cardinals	87-75	0.537	19	87-75	23-29	1-8	807	701	0.566	dn3524
+Philadelphia Phillies '41	76-86	0.469	30	76-86	17-28	5-6	774	782	0.495	whoscraig
+Boston Braves (41)	67-95	0.414	39	67-95	25-27	7-8	656	824	0.395	poppapomp
+Brooklyn Dodgers	61-101	0.377	45	61-101	23-27	5-7	622	862	0.351	DodgerDon
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=125193&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	99-63	0.611	-	99-63	19-18	4-5	1037	823	0.614	ortails
+Cleveland Indians	98-64	0.605	1	98-64	21-16	7-8	1114	898	0.609	gigrant
+Boston Red Sox	78-84	0.481	21	78-84	14-26	4-5	923	966	0.477	JAMESA
+CHICAGO WHITE SOX	77-85	0.475	22	77-85	27-19	4-4	746	833	0.447	dino27
+Philadelphia Athletics	72-90	0.444	27	72-90	20-15	4-3	829	941	0.438	big_dowg
+1941 Detroit Tigers	62-100	0.383	37	62-100	19-26	7-5	814	1002	0.398	gbakker
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=126140&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1942 St. Louis Cardinals	103-60	0.632	-	103-60	29-23	8-6	802	595	0.634	dn3524
+Cincinnati Reds '42	102-61	0.626	1	102-61	26-21	10-8	858	602	0.660	crazyjoe02
+Pittsburgh Pirates	86-76	0.531	16.5	86-76	21-23	3-9	852	778	0.544	BullMoose
+Philadelphia Phillies '42	76-86	0.469	26.5	76-86	19-27	12-7	727	818	0.444	whoscraig
+Boston Braves	69-93	0.426	33.5	69-93	25-26	7-11	575	678	0.427	poppapomp
+Brooklyn Dodgers '42	51-111	0.315	51.5	51-111	22-22	8-7	557	900	0.290	crazyjoe02
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=126140&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Boston Red Sox	106-56	0.654	-	106-56	21-18	8-1	1076	742	0.677	JAMESA
+Cleveland Indians	90-72	0.556	16	90-72	26-20	3-3	899	935	0.480	szczubelek
+1942 Detroit Tigers	88-74	0.543	18	88-74	20-27	4-4	880	746	0.579	gbakker
+Philadelphia Athletics	70-92	0.432	36	70-92	20-13	5-6	770	905	0.422	big_dowg
+New York Yankees	69-93	0.426	37	69-93	18-26	5-5	791	854	0.463	ortails
+CHICAGO WHITE SOX	63-99	0.389	43	63-99	16-17	1-7	719	953	0.366	dino27
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=126904&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Philadelphia Phillies '43	105-57	0.648	-	105-57	30-21	6-4	817	583	0.651	whoscraig
+Pittsburgh Pirates	98-64	0.605	7	98-64	27-17	7-5	844	696	0.591	BullMoose
+Cincinnati Reds '43	95-67	0.586	10	95-67	28-22	6-9	760	575	0.625	crazyjoe02
+1943 St. Louis Cardinals	79-83	0.488	26	79-83	25-25	7-8	681	761	0.448	dn3524
+Boston Braves	57-105	0.352	48	57-105	18-31	4-7	536	675	0.399	poppapomp
+Brooklyn Dodgers	52-110	0.321	53	52-110	12-24	7-4	610	958	0.297	fabulous
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=126904&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+CHICAGO WHITE SOX	96-66	0.593	-	96-66	23-23	4-6	869	620	0.654	dino27
+Cleveland Indians	92-70	0.568	4	92-70	33-23	11-8	810	752	0.535	szczubelek
+1943 Detroit Tigers	89-73	0.549	7	89-73	24-30	4-9	807	712	0.559	gbakker
+New York Yankees	78-84	0.481	18	78-84	23-26	6-4	695	718	0.485	ortails
+Philadelphia Athletics	67-95	0.414	29	67-95	22-21	3-4	633	760	0.416	big_dowg
+Boston Red Sox	64-98	0.395	32	64-98	22-24	8-5	644	896	0.348	JAMESA
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=127906&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1944 St. Louis Cardinals	107-55	0.660	-	107-55	19-19	6-4	896	602	0.679	dn3524
+Forbes Pirates	95-67	0.586	12	95-67	21-24	8-5	846	706	0.585	BullMoose
+Philadelphia Blue Jays	88-74	0.543	19	88-74	26-21	2-12	758	719	0.525	whoscraig
+Cincinnati Reds '44	80-82	0.494	27	80-82	17-12	7-4	799	818	0.489	crazyjoe02
+Brooklyn Dodgers	69-93	0.426	38	69-93	23-17	10-3	674	869	0.382	fabulous
+Boston Braves	47-115	0.290	60	47-115	14-27	7-12	537	796	0.328	poppapomp
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=127906&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cleveland Indians	106-56	0.654	-	106-56	24-19	3-5	953	686	0.654	szczubelek
+Boston Red Sox	99-63	0.611	7	99-63	17-18	6-7	851	691	0.598	JAMESA
+1944 Detroit Tigers	89-73	0.549	17	89-73	31-22	8-7	769	740	0.518	gbakker
+Philadelphia Athletics	71-91	0.438	35	71-91	19-21	6-5	638	786	0.404	big_dowg
+New York Yankees	68-94	0.420	38	68-94	20-28	7-4	716	740	0.485	ortails
+CHICAGO WHITE SOX	53-109	0.327	53	53-109	16-19	5-7	718	1002	0.342	dino27
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=129043&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Forbes Pirates	105-57	0.648	-	105-57	22-15	8-4	1016	711	0.668	BullMoose
+Cincinnati Reds '45	101-61	0.623	4	101-61	17-10	9-4	945	785	0.590	crazyjoe02
+Brooklyn Dodgers	78-84	0.481	27	78-84	19-24	4-8	869	814	0.532	fabulous
+1945 St. Louis Cardinals	76-86	0.469	29	76-86	19-22	6-9	731	798	0.459	dn3524
+Philadelphia Blue Jays '45	66-96	0.407	39	66-96	15-22	4-6	750	964	0.379	whoscraig
+NY Giants	60-102	0.370	45	60-102	20-19	6-6	775	1014	0.370	eman7400
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=129043&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1945 Detroit Tigers	91-71	0.562	-	91-71	25-18	10-7	831	756	0.545	gbakker
+Philadelphia Athletics	89-73	0.549	2	89-73	29-24	3-5	697	645	0.535	big_dowg
+Boston Red Sox	82-80	0.506	9	82-80	23-28	8-5	767	706	0.539	JAMESA
+CHICAGO WHITE SOX	82-80	0.506	9	82-80	23-29	9-8	870	785	0.550	dino27
+Cleveland Indians	81-81	0.500	10	81-81	23-26	9-6	757	772	0.491	szczubelek
+New York Yankees	61-101	0.377	30	61-101	25-23	2-10	527	785	0.327	ortails
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=129780&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Forbes Pirates	106-56	0.654	-	106-56	17-27	5-10	976	638	0.694	BullMoose
+Philadelphia Phillies '46	90-72	0.556	16	90-72	21-19	6-6	783	706	0.549	whoscraig
+1946 St. Louis Cardinals	85-77	0.525	21	85-77	33-20	7-7	872	815	0.533	dn3524
+Brooklyn Dodgers	81-81	0.500	25	81-81	16-18	6-1	801	854	0.469	fabulous
+Cincinnati Reds '46	69-93	0.426	37	69-93	24-22	6-5	699	826	0.422	crazyjoe02
+Ny Giants	55-107	0.340	51	55-107	18-23	7-8	648	940	0.329	eman7400
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=129780&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Boston Red Sox	107-55	0.660	-	107-55	19-21	2-2	980	706	0.655	JAMESA
+New York Yankees	98-64	0.605	9	98-64	30-18	10-5	762	605	0.604	ortails
+Cleveland Indians	92-70	0.568	15	92-70	19-15	6-3	790	646	0.593	szczubelek
+1946 Detroit Tigers	67-95	0.414	40	67-95	14-19	6-3	676	801	0.421	gbakker
+Philadelphia Athletics	61-101	0.377	46	61-101	20-16	2-9	612	867	0.342	big_dowg
+CHICAGO WHITE SOX	61-101	0.377	46	61-101	13-26	3-7	713	908	0.386	dino27
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=130489&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Forbes Pirates	102-60	0.630	-	102-60	31-12	9-5	992	796	0.607	BullMoose
+Cincinnati Reds '47	90-72	0.556	12	90-72	23-26	5-9	905	859	0.526	crazyjoe02
+Brooklyn Dodgers	84-78	0.519	18	84-78	27-19	5-6	812	823	0.493	fabulous
+Philadelphia Phillies '47	83-79	0.512	19	83-79	20-17	5-4	887	849	0.522	whoscraig
+1947 St. Louis Cardinals	70-92	0.432	32	70-92	9-25	6-2	899	910	0.494	dn3524
+Ny Giants	57-105	0.352	45	57-105	16-27	3-7	818	1076	0.365	eman7400
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=130489&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	99-63	0.611	-	99-63	24-14	3-6	840	744	0.558	ortails
+Cleveland Indians	85-77	0.525	14	85-77	17-22	7-5	906	797	0.562	szczubelek
+Boston Red Sox	84-78	0.519	15	84-78	13-22	7-6	963	859	0.557	JAMESA
+CHICAGO WHITE SOX	83-79	0.512	16	83-79	25-12	9-1	861	900	0.478	dino27
+1947 Detroit Tigers	69-93	0.426	30	69-93	14-20	4-10	756	859	0.439	gbakker
+Philadelphia Athletics	66-96	0.407	33	66-96	20-23	4-6	686	853	0.398	big_dowg
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=131182&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Philadelphia Phillies '48	98-64	0.605	-	98-64	27-20	7-5	1017	825	0.603	whoscraig
+Forbes Pirates	97-65	0.599	1	97-65	26-23	3-7	1044	890	0.580	BullMoose
+1948 St. Louis Cardinals	93-69	0.574	5	93-69	18-20	6-3	1107	930	0.589	dn3524
+Brooklyn Dodgers	76-86	0.469	22	76-86	29-24	9-5	856	972	0.437	fabulous
+Cincinnati Reds '48	65-97	0.401	33	65-97	16-18	4-7	813	1005	0.396	crazyjoe02
+Ny Giants 48	57-105	0.352	41	57-105	16-27	3-5	765	980	0.380	eman7400
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=131182&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	97-65	0.599	-	97-65	17-15	3-3	974	747	0.627	ortails
+Cleveland Indians	93-69	0.574	4	93-69	17-17	3-2	904	804	0.557	szczubelek
+Boston Red Sox	85-77	0.525	12	85-77	21-18	6-4	935	926	0.505	JAMESA
+Saint Louis Browns	76-86	0.469	21	76-86	24-21	4-7	846	911	0.464	Husker75
+CHICAGO WHITE SOX	70-92	0.432	27	70-92	12-15	3-6	843	903	0.466	dino27
+1948 Detroit Tigers	65-97	0.401	32	65-97	21-26	9-6	682	893	0.374	gbakker
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=131973&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Brooklyn Dodgers	91-71	0.562	-	91-71	21-25	6-6	1011	866	0.577	fabulous
+Forbes Pirates	90-72	0.556	1	90-72	32-21	7-3	932	916	0.509	BullMoose
+NY Giants	86-76	0.531	5	86-76	24-21	8-9	923	840	0.546	eman7400
+Philadelphia Phillies '49	83-79	0.512	8	83-79	26-25	7-6	860	813	0.527	whoscraig
+1949 St. Louis Cardinals	82-80	0.506	9	82-80	17-23	8-6	962	945	0.509	dn3524
+Cincinnati Reds '49	54-108	0.333	37	54-108	18-23	1-7	716	1024	0.331	crazyjoe02
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=131973&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Boston Red Sox	101-61	0.623	-	101-61	20-17	5-8	1146	860	0.643	JAMESA
+Chicago White Sox	94-68	0.580	7	94-68	20-18	4-3	960	812	0.582	tribe_fan_09
+New York Yankees	93-69	0.574	8	93-69	21-21	4-3	909	769	0.581	ortails
+1949 Detroit Tigers	75-87	0.463	26	75-87	20-21	7-5	839	917	0.456	gbakker
+Cleveland Indians	68-94	0.420	33	68-94	21-22	5-6	792	899	0.438	szczubelek
+Saint Louis Browns	55-107	0.340	46	55-107	14-17	3-3	747	1136	0.301	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=132771&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	105-57	0.648	-	105-57	14-19	3-8	1065	698	0.697	eman7400
+Philadelphia Phillies '50	89-73	0.549	16	89-73	19-15	7-5	975	902	0.539	whoscraig
+Brooklyn Dodgers	87-75	0.537	18	87-75	22-16	9-7	997	1002	0.497	fabulous
+1950 St. Louis Cardinals	82-80	0.506	23	82-80	25-27	7-7	1031	925	0.555	dn3524
+Cincinnati Reds '50	68-94	0.420	37	68-94	20-21	9-4	799	992	0.394	crazyjoe02
+Forbes Pirates	55-107	0.340	50	55-107	18-20	5-9	882	1230	0.334	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=132771&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	114-48	0.704	-	114-48	24-15	7-2	1081	685	0.711	ortails
+Boston Red Sox	90-72	0.556	24	90-72	21-14	2-1	1042	957	0.543	JAMESA
+Chicago White Sox	83-79	0.512	31	83-79	26-22	9-3	972	896	0.541	tribe_fan_09
+1950 Detroit Tigers	78-84	0.481	36	78-84	24-17	5-7	918	993	0.460	gbakker
+Saint Louis Browns '50	69-93	0.426	45	69-93	20-18	2-4	785	979	0.393	Husker75
+Cleveland Indians	52-110	0.321	62	52-110	7-36	1-9	785	1073	0.348	szczubelek
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=133550&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	113-49	0.698	-	113-49	18-14	5-5	988	611	0.716	eman7400
+Brooklyn Dodgers	91-71	0.562	22	91-71	17-18	11-8	1041	893	0.577	fabulous
+1951 St. Louis Cardinals	77-85	0.475	36	77-85	22-19	8-10	835	907	0.459	dn3524
+Philadelphia Phillies '51	72-90	0.444	41	72-90	21-31	9-12	834	831	0.502	whoscraig
+Cincinnati Reds '51	71-91	0.438	42	71-91	22-17	11-7	753	938	0.394	crazyjoe02
+Forbes Pirates	62-100	0.383	51	62-100	18-19	7-9	791	1062	0.357	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=133550&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Chicago White Sox	102-60	0.630	-	102-60	20-14	3-5	898	653	0.647	tribe_fan_09
+New York Yankees	98-64	0.605	4	98-64	25-20	7-3	902	708	0.614	ortails
+Boston Red Sox	84-78	0.519	18	84-78	15-19	3-4	1024	916	0.556	JAMESA
+Cleveland Indians	84-78	0.519	18	84-78	22-15	5-4	828	835	0.496	szczubelek
+1951 Detroit Tigers	73-89	0.451	29	73-89	18-25	3-8	834	947	0.437	gbakker
+Saint Louis Browns	45-117	0.278	57	45-117	17-24	7-4	653	1080	0.271	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=134438&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	94-68	0.580	-	94-68	19-22	7-10	884	694	0.614	eman7400
+1952 St. Louis Cardinals	93-69	0.574	1	93-69	25-22	2-6	879	767	0.566	dn3524
+Brooklyn Dodgers	88-74	0.543	6	88-74	22-18	7-6	882	795	0.550	fabulous
+Philadelphia Phillies '52	75-87	0.463	19	75-87	24-24	6-8	719	740	0.487	whoscraig
+Forbes Pirates	71-91	0.438	23	71-91	25-22	11-3	757	977	0.377	BullMoose
+Cincinnati Reds '52	65-97	0.401	29	65-97	23-30	7-7	692	840	0.409	crazyjoe02
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=134438&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Chicago White Sox	97-65	0.599	-	97-65	26-21	10-6	815	688	0.579	slashtc
+New York Yankees	93-69	0.574	4	93-69	23-23	5-7	779	645	0.587	ortails
+Cleveland Indians	92-70	0.568	5	92-70	23-18	5-4	884	768	0.568	szczubelek
+Boston Red Sox	82-80	0.506	15	82-80	21-16	7-2	793	857	0.462	JAMESA
+Saint Louis Browns	67-95	0.414	30	67-95	24-30	5-14	780	902	0.430	Husker75
+1952 Detroit Tigers	55-107	0.340	42	55-107	17-26	5-4	669	860	0.383	gbakker
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=135010&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	121-41	0.747	-	121-41	16-15	4-3	1178	682	0.749	eman7400
+Philadelphia Phillies '53	88-74	0.543	33	88-74	26-13	9-7	922	867	0.530	whoscraig
+Brooklyn Dodgers	85-77	0.525	36	85-77	20-25	8-8	1012	905	0.556	fabulous
+Forbes Pirates	66-96	0.407	55	66-96	18-23	7-8	812	1015	0.391	BullMoose
+1953 St. Louis Cardinals	64-98	0.395	57	64-98	13-15	5-10	937	1111	0.413	dn3524
+Cincinnati Reds '53	62-100	0.383	59	62-100	16-18	6-3	862	1143	0.359	crazyjoe02
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=135010&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cleveland Indians	95-68	0.583	-	95-68	26-22	5-8	938	856	0.545	szczubelek
+CHICAGO WHITE SOX	94-69	0.577	1	94-69	22-20	4-5	888	704	0.609	Jetson21
+1953 Detroit Tigers	88-74	0.543	6.5	88-74	26-24	12-3	947	861	0.547	gbakker
+Boston Red Sox	79-83	0.488	15.5	79-83	27-22	7-4	906	1006	0.447	JAMESA
+New York Yankees	78-84	0.481	16.5	78-84	18-31	4-5	888	795	0.554	ortails
+Saint Louis Browns	53-109	0.327	41.5	53-109	23-23	2-9	733	1078	0.317	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=135717&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	124-38	0.765	-	124-38	27-14	4-5	1089	668	0.724	eman7400
+Brooklyn Dodgers	94-68	0.580	30	94-68	25-14	9-3	1022	905	0.561	fabulous
+1954 St. Louis Cardinals	78-84	0.481	46	78-84	19-22	4-3	1015	965	0.526	dn3524
+Philadelphia Phillies '54	75-87	0.463	49	75-87	19-18	4-2	815	874	0.466	whoscraig
+Cincinnati Redlegs	64-98	0.395	60	64-98	12-28	2-9	948	1056	0.445	crazyjoe02
+Forbes Pirates	51-111	0.315	73	51-111	10-16	3-4	733	1154	0.286	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=135717&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Chicago White Sox	107-55	0.660	-	107-55	20-16	8-3	938	633	0.679	tribe_fan_09
+Cleveland Indians	96-66	0.593	11	96-66	24-23	7-8	919	687	0.636	szczubelek
+Boston Red Sox	88-74	0.543	19	88-74	20-21	3-3	954	922	0.517	JAMESA
+1954 Detroit Tigers	76-86	0.469	31	76-86	16-22	5-7	795	886	0.447	gbakker
+New York Yankees	61-101	0.377	46	61-101	26-21	8-11	689	902	0.374	ortails
+Baltimore Orioles	58-104	0.358	49	58-104	20-23	9-8	627	892	0.339	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=136469&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Philadelphia Phillies '55	101-61	0.623	-	101-61	18-19	5-4	1017	742	0.651	whoscraig
+Cincinnati Redlegs	98-64	0.605	3	98-64	23-13	4-2	1021	886	0.571	crazyjoe02
+Ny Giants	95-67	0.586	6	95-67	25-17	7-5	940	821	0.566	eman7400
+Brooklyn Dodgers	77-85	0.475	24	77-85	17-23	7-4	941	956	0.492	fabulous
+Forbes Pirates	70-92	0.432	31	70-92	20-22	3-6	845	936	0.450	BullMoose
+1955 St. Louis Cardinals	45-117	0.278	56	45-117	12-21	2-7	752	1175	0.288	dn3524
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=136469&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Chicago White Sox	98-64	0.605	-	98-64	21-15	7-7	911	732	0.604	tribe_fan_09
+1955 Detroit Tigers	94-68	0.580	4	94-68	17-17	8-7	946	816	0.572	gbakker
+New York Yankees	89-73	0.549	9	89-73	21-17	15-4	929	895	0.519	ortails
+Cleveland Indians	70-92	0.432	28	70-92	14-21	4-9	778	873	0.444	szczubelek
+Baltimore Orioles	68-94	0.420	30	68-94	21-16	4-6	691	873	0.390	Husker75
+Boston Red Sox	67-95	0.414	31	67-95	13-21	3-8	936	1002	0.465	JAMESA
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=137341&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	109-53	0.673	-	109-53	20-8	7-4	1005	699	0.670	eman7400
+Brooklyn Dodgers	97-65	0.599	12	97-65	23-17	7-5	993	797	0.607	dbrom
+Philadelphia Phillies '56	86-76	0.531	23	86-76	21-21	3-6	870	798	0.542	whoscraig
+1956 St. Louis Cardinals	70-92	0.432	39	70-92	19-21	7-2	847	983	0.426	dn3524
+Cincinnati Redlegs	63-99	0.389	46	63-99	11-28	6-11	891	1048	0.418	crazyjoe02
+Forbes Pirates	61-101	0.377	48	61-101	18-17	4-6	743	1024	0.347	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=137341&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	109-53	0.673	-	109-53	20-13	6-3	1023	709	0.673	ortails
+1956 Detroit Tigers	90-72	0.556	19	90-72	19-15	7-2	1023	930	0.548	gbakker
+White Sox	86-76	0.531	23	86-76	17-16	4-10	924	833	0.551	BullMoose
+Boston Red Sox	85-77	0.525	24	85-77	13-15	3-4	976	914	0.533	JAMESA
+Cleveland Indians	70-92	0.432	39	70-92	13-20	4-7	772	868	0.444	szczubelek
+Baltimore Orioles	46-116	0.284	63	46-116	15-18	9-7	640	1104	0.255	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=138052&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+NY Giants	117-45	0.722	-	117-45	25-13	11-2	1007	632	0.711	eman7400
+Brooklyn Dodgers	90-72	0.556	27	90-72	23-20	13-7	844	808	0.521	dbrom
+Philadelphia Phillies '57	80-82	0.494	37	80-82	21-30	10-8	721	726	0.497	whoscraig
+Cincinnati Redlegs	78-84	0.481	39	78-84	17-22	4-7	937	1008	0.463	crazyjoe02
+1957 St. Louis Cardinals	70-92	0.432	47	70-92	18-20	5-10	914	948	0.482	dn3524
+Forbes Pirates	51-111	0.315	66	51-111	21-20	3-12	653	954	0.325	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=138052&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	112-50	0.691	-	112-50	16-19	9-2	1103	705	0.709	ortails
+Baltimore Orioles	86-76	0.531	26	86-76	23-22	4-4	814	829	0.491	Husker75
+Boston Red Sox	83-79	0.512	29	83-79	21-15	7-6	934	915	0.510	JAMESA
+1957 Detroit Tigers	80-82	0.494	32	80-82	16-20	7-5	903	870	0.518	gbakker
+Washington Ogre	72-90	0.444	40	72-90	20-24	1-8	841	912	0.460	BullMoose
+Cleveland Indians	53-109	0.327	59	53-109	19-15	5-8	708	1072	0.305	szczubelek
+
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=138693&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+San Fran Giants	101-61	0.623	-	101-61	19-14	7-7	968	744	0.626	eman7400
+Forbes Pirates	86-76	0.531	15	86-76	21-26	8-5	869	747	0.572	BullMoose
+Cincinnati Redlegs	83-79	0.512	18	83-79	18-19	8-9	894	837	0.532	crazyjoe02
+Philadelphia Phillies	83-79	0.512	18	83-79	30-18	10-6	800	828	0.483	gbakker
+1958 St. Louis Cardinals	74-88	0.457	27	74-88	15-18	9-10	873	977	0.444	dn3524
+Los Angelas Dodgers	59-103	0.364	42	59-103	17-25	5-10	656	927	0.340	dbrom
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=138693&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Boston Red Sox	96-66	0.593	-	96-66	18-19	4-4	1002	768	0.628	JAMESA
+New York Yankees	92-70	0.568	4	92-70	19-21	2-5	904	780	0.571	ortails
+Washington Ogre	86-76	0.531	10	86-76	23-16	3-10	820	789	0.519	BullMoose
+Detroit Tigers	82-80	0.506	14	82-80	20-23	6-4	856	777	0.547	gbakker
+Cleveland Indians	70-92	0.432	26	70-92	15-22	5-4	752	982	0.372	szczubelek
+Baltimore Orioles	60-102	0.370	36	60-102	20-14	10-3	664	902	0.358	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=139342&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cincinnati Reds '59	122-40	0.753	-	122-40	20-10	8-3	1241	781	0.721	crazyjoe02
+San Fran Giants	106-56	0.654	16	106-56	22-13	6-6	1079	808	0.642	eman7400
+Forbes Pirates	80-82	0.494	42	80-82	21-22	5-7	862	914	0.471	BullMoose
+1959 St. Louis Cardinals	70-92	0.432	52	70-92	14-24	3-5	934	940	0.497	dn3524
+Los Angeles Dodgers '59	61-101	0.377	61	61-101	14-20	6-9	876	1032	0.418	20ks
+Philadelphia Phillies	47-115	0.290	75	47-115	17-19	4-2	694	1211	0.245	ZeeBall
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=139342&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Washington Ogre	109-53	0.673	-	109-53	29-13	7-3	967	714	0.644	BullMoose
+1959 Detroit Tigers	98-64	0.605	11	98-64	16-19	6-6	955	690	0.652	gbakker
+New York Yankees	96-66	0.593	13	96-66	17-20	3-7	903	734	0.599	ortails
+Boston Red Sox	85-77	0.525	24	85-77	20-13	8-3	893	851	0.524	JAMESA
+Baltimore Orioles	55-107	0.340	54	55-107	12-20	4-6	660	893	0.360	Husker75
+Cleveland Indians	43-119	0.265	66	43-119	13-22	3-6	624	1120	0.240	szczubelek
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=139921&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+San Francisco Giants	101-61	0.623	-	101-61	33-15	6-5	884	745	0.582	Copper13
+Cincinnati Reds '60	99-63	0.611	2	99-63	20-14	3-8	985	791	0.607	crazyjoe02
+1960 St. Louis Cardinals	91-71	0.562	10	91-71	14-17	7-5	944	831	0.563	dn3524
+Los Angeles Dodgers '60	73-89	0.451	28	73-89	11-21	7-2	885	898	0.493	20ks
+Forbes Pirates	67-95	0.414	34	67-95	16-27	4-7	734	828	0.443	BullMoose
+Philadelphia Phillies	55-107	0.340	46	55-107	19-19	6-6	661	1000	0.309	ZeeBall
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=139921&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	96-66	0.593	-	96-66	24-20	6-4	857	696	0.598	ortails
+Washington Ogre	85-77	0.525	11	85-77	25-19	9-6	844	801	0.525	BullMoose
+Boston Red Sox	83-79	0.512	13	83-79	21-21	9-4	783	818	0.479	JAMESA
+Baltimore Orioles	80-82	0.494	16	80-82	21-26	5-10	767	701	0.542	Husker75
+Cleveland Indians	78-84	0.481	18	78-84	25-20	10-7	775	813	0.477	bingo_long
+1960 Detroit Tigers	64-98	0.395	32	64-98	12-22	3-11	794	991	0.392	gbakker
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=140540&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1961 St. Louis Cardinals	93-69	0.574	-	93-69	21-20	4-2	1081	915	0.584	dn3524
+Philadelphia Phillies	86-76	0.531	7	86-76	19-23	4-8	925	835	0.550	ZeeBall
+San Francisco Giants	84-78	0.519	9	84-78	26-15	5-2	882	913	0.483	Copper13
+1961 Cincinnati Reds	80-82	0.494	13	80-82	15-21	4-5	855	893	0.479	crazyjoe02
+Forbes Pirates	75-87	0.463	18	75-87	19-23	5-6	855	918	0.465	BullMoose
+Los Angeles Dodgers	68-94	0.420	25	68-94	19-17	5-4	872	996	0.434	20ks
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=140540&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cleveland Indians	109-53	0.673	-	109-53	27-11	6-6	1013	741	0.649	bingo_long
+New York Yankees	104-58	0.642	5	104-58	19-16	2-4	940	696	0.641	ortails
+1961 Detroit Tigers	90-72	0.556	19	90-72	15-17	7-6	1025	882	0.575	gbakker
+Minni Twin Ogre	69-93	0.426	40	69-93	17-17	6-2	833	1004	0.408	BullMoose
+Baltimore Orioles	67-95	0.414	42	67-95	10-25	3-5	825	900	0.457	Husker75
+Boston Red Sox	47-115	0.290	62	47-115	13-15	5-6	801	1214	0.299	JAMESA
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=140978&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1962 Cincinnati Reds	97-65	0.599	-	97-65	26-23	8-11	902	736	0.597	crazyjoe02
+Los Angeles Dodgers	88-74	0.543	9	88-74	20-28	5-4	937	799	0.578	20ks
+1962 St. Louis Cardinals	87-75	0.537	10	87-75	16-19	7-5	984	915	0.537	dn3524
+Philadelphia Phillies	81-81	0.500	16	81-81	27-25	9-8	815	853	0.478	ZeeBall
+San Francisco Giants	78-84	0.481	19	78-84	23-21	9-6	859	885	0.485	Copper13
+Forbes Pirates	55-107	0.340	42	55-107	24-20	4-8	698	1007	0.328	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=140978&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	100-62	0.617	-	100-62	23-19	7-6	872	686	0.612	ortails
+Boston Red Sox	82-80	0.506	18	82-80	13-21	3-7	870	795	0.544	JAMESA
+Cleveland Indians	81-81	0.500	19	81-81	16-28	5-8	888	820	0.539	bingo_long
+Minni Twin Ogre	78-84	0.481	22	78-84	28-15	5-5	781	958	0.401	BullMoose
+1962 Detroit Tigers	78-84	0.481	22	78-84	23-22	6-8	877	901	0.487	gbakker
+1962 Baltimore Orioles	67-95	0.414	33	67-95	25-23	11-3	730	858	0.423	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=141509&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Philadelphia Phillies	105-57	0.648	-	105-57	24-24	8-7	887	616	0.666	ZeeBall
+Los Angeles Dodgers	91-71	0.562	14	91-71	28-27	8-8	792	629	0.605	20ks
+1963 Cincinnati Reds	86-76	0.531	19	86-76	25-26	6-8	707	667	0.527	crazyjoe02
+1963 St. Louis Cardinals	80-82	0.494	25	80-82	18-27	4-7	826	781	0.527	dn3524
+Forbes Pirates	62-100	0.383	43	62-100	26-20	6-2	651	920	0.341	BullMoose
+San Francisco Giants	62-100	0.383	43	62-100	23-20	4-4	696	946	0.356	Copper13
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=141509&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	111-51	0.685	-	111-51	33-23	12-9	911	625	0.672	ortails
+1963 Detroit Tigers	88-74	0.543	23	88-74	28-17	15-3	830	776	0.532	gbakker
+Mini Twin Ogre	78-84	0.481	33	78-84	17-22	4-9	845	902	0.468	BullMoose
+Boston Red Sox	77-85	0.475	34	77-85	20-25	7-6	803	789	0.508	JAMESA
+Houston Colt 45's	72-90	0.444	39	72-90	14-29	4-11	770	798	0.483	Husker75
+Cleveland Indians	60-102	0.370	51	60-102	23-19	6-10	709	978	0.348	bingo_long
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=142079&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1964 St. Louis Cardinals	99-63	0.611	-	99-63	31-27	7-9	907	714	0.613	dn3524
+1964 Cincinnati Reds	90-72	0.556	9	90-72	25-25	9-5	778	712	0.542	crazyjoe02
+Phiadelphia Phillies	85-77	0.525	14	85-77	23-20	6-7	834	825	0.505	bingo_long
+Forbes Pirates	77-85	0.475	22	77-85	24-23	8-4	748	754	0.496	BullMoose
+Los Angeles Dodgers	72-90	0.444	27	72-90	21-22	7-11	627	709	0.444	20ks
+San Francisco Giants	63-99	0.389	36	63-99	21-28	10-11	687	867	0.391	Copper13
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=142079&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	95-67	0.586	-	95-67	22-23	8-8	791	618	0.612	ortails
+Boston Red Sox	91-71	0.562	4	91-71	24-23	8-10	742	599	0.597	JAMESA
+1964 Detroit Tigers	85-77	0.525	10	85-77	22-15	6-1	774	788	0.491	gbakker
+Minni Twin Ogre	85-77	0.525	10	85-77	21-16	6-8	792	778	0.509	BullMoose
+Houston Colt 45's	77-85	0.475	18	77-85	22-29	9-8	800	780	0.512	Husker75
+Cleveland Indians	53-109	0.327	42	53-109	11-16	4-6	683	1019	0.314	Disco Dogs
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=142586&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Los Angeles Dodgers	104-58	0.642	-	104-58	30-17	10-3	825	634	0.621	20ks
+1965 Cincinnati Reds	94-68	0.580	10	94-68	18-23	7-5	896	764	0.577	crazyjoe02
+1965 St. Louis Cardinals	79-83	0.488	25	79-83	23-20	3-9	827	865	0.478	dn3524
+Philadelphia Phillies	78-84	0.481	26	78-84	26-27	7-15	864	835	0.517	bingo_long
+FORBES PIRATES	75-87	0.463	29	75-87	20-24	9-2	792	812	0.488	BullMoose
+San Francisco Giants	56-106	0.346	48	56-106	17-23	4-6	646	940	0.328	Copper13
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=142586&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Cleveland Indians	100-62	0.617	-	100-62	18-18	3-5	930	766	0.594	Disco Dogs
+Houston Astros	84-78	0.519	16	84-78	20-20	2-7	747	718	0.519	Husker75
+Boston Red Sox	82-80	0.506	18	82-80	18-21	5-4	791	752	0.524	JAMESA
+MINNI TWIN OGRE	80-82	0.494	20	80-82	26-22	8-4	763	789	0.484	BullMoose
+1965 Detroit Tigers	72-90	0.444	28	72-90	20-28	8-5	784	833	0.471	gbakker
+New York Yankees	68-94	0.420	32	68-94	28-21	6-7	635	792	0.399	ortails
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=143184&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Los Angeles Dodgers	96-66	0.593	-	96-66	31-24	7-9	755	643	0.574	20ks
+Forbes Pirates	89-73	0.549	7	89-73	26-18	8-9	870	818	0.530	BullMoose
+1966 St. Louis Cardinals	84-78	0.519	12	84-78	21-24	5-10	844	750	0.556	dn3524
+1966 Cincinnati Reds	83-79	0.512	13	83-79	19-26	8-7	757	721	0.523	crazyjoe02
+San Francisco Giants	72-90	0.444	24	72-90	19-23	8-7	730	855	0.425	Copper13
+Philadelphia Phillies	62-100	0.383	34	62-100	21-22	10-4	745	914	0.402	bingo_long
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=143184&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Boston Red Sox	89-74	0.546	-	89-74	28-24	5-3	824	759	0.539	JAMESA
+Cleveland Indians	88-75	0.540	1	88-75	24-23	7-8	771	719	0.533	Disco Dogs
+1966 Detroit Tigers	85-77	0.525	3.5	85-77	25-24	8-3	866	796	0.541	gbakker
+New York Yankees	82-80	0.506	6.5	82-80	25-27	4-8	682	670	0.508	ortails
+Mini Twin Ogre	73-89	0.451	15.5	73-89	23-27	6-9	743	785	0.474	BullMoose
+Houston Astros	70-92	0.432	18.5	70-92	23-23	9-8	643	800	0.400	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=143738&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Philadelphia Phillies	93-69	0.574	-	93-69	29-24	5-6	718	667	0.534	bingo_long
+PIttsburgh Pirates	92-70	0.568	1	92-70	22-27	6-9	823	703	0.574	BullMoose
+1967 Cincinnati Reds	85-77	0.525	8	85-77	30-19	13-2	733	732	0.501	crazyjoe02
+Los Angeles Dodgers	77-85	0.475	16	77-85	22-24	6-7	725	735	0.494	20ks
+1967 St. Louis Cardinals	76-86	0.469	17	76-86	23-28	6-2	639	669	0.479	dn3524
+NY Mets	63-99	0.389	30	63-99	25-29	2-12	594	726	0.410	Disco Dogs
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=143738&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1967 Detroit Tigers	97-65	0.599	-	97-65	22-23	6-5	904	672	0.638	gbakker
+Boston Red Sox	96-66	0.593	1	96-66	24-22	6-3	894	676	0.630	JAMESA
+Seattle Pilots	94-68	0.580	3	94-68	24-21	9-11	993	816	0.596	Copper13
+MINNI TWIN OGRE	90-72	0.556	7	90-72	22-24	8-7	793	684	0.569	BullMoose
+New York Yankees	65-97	0.401	32	65-97	18-21	2-8	607	772	0.391	ortails
+Houston Astros	44-118	0.272	53	44-118	20-19	7-4	631	1202	0.216	Husker75
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=144401&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1968 St. Louis Cardinals	93-69	0.574	-	93-69	30-18	13-4	693	636	0.539	dn3524
+Los Angeles Dodgers	87-75	0.537	6	87-75	22-23	8-7	655	580	0.554	20ks
+1968 Cincinnati Reds	84-78	0.519	9	84-78	26-22	12-8	711	703	0.505	crazyjoe02
+N,Y. Mets	78-84	0.481	15	78-84	25-30	3-13	618	640	0.484	Disco Dogs
+Philadelphia Phillies	76-86	0.469	17	76-86	21-20	6-10	664	768	0.433	bingo_long
+Pittsburgh Pirates	68-94	0.420	25	68-94	14-25	5-5	712	726	0.491	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=144401&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Seattle Pilots	106-56	0.654	-	106-56	30-16	12-6	785	527	0.673	Copper13
+Houston Astros	84-78	0.519	22	84-78	32-22	7-12	615	644	0.479	fabulous
+Boston Red Sox	84-78	0.519	22	84-78	19-24	9-10	707	710	0.498	JAMESA
+1968 Detroit Tigers	79-83	0.488	27	79-83	17-32	11-8	721	689	0.521	gbakker
+Mini Twin Ogre	69-93	0.426	37	69-93	25-28	10-9	576	673	0.431	BullMoose
+New York Yankees	64-98	0.395	42	64-98	23-24	5-9	547	708	0.386	ortails
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=144877&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1969 Cincinnati Reds	95-67	0.586	-	95-67	19-14	7-7	887	755	0.577	crazyjoe02
+Los Angeles Dodgers	84-78	0.519	11	84-78	19-20	3-10	771	663	0.570	20ks
+1969 St. Louis Cardinals	83-79	0.512	12	83-79	16-21	7-7	786	800	0.492	dn3524
+N.Y. Mets	81-81	0.500	14	81-81	27-18	10-3	733	799	0.459	Disco Dogs
+Philadelphia Phillies	73-89	0.451	22	73-89	28-23	5-6	731	829	0.440	bingo_long
+Pittsburgh Pirates	70-92	0.432	25	70-92	15-28	9-8	839	901	0.465	BullMoose
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=144877&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Seattle Pilots	102-60	0.630	-	102-60	21-22	6-7	1040	689	0.692	Copper13
+Boston Red Sox	85-77	0.525	17	85-77	18-18	8-3	808	926	0.433	JAMESA
+New York Yankees	82-80	0.506	20	82-80	25-20	6-8	686	700	0.491	ortails
+Mini Twin Ogier	78-84	0.481	24	78-84	24-19	8-5	681	766	0.445	BullMoose
+Houston Astros	75-87	0.463	27	75-87	27-31	11-9	706	754	0.469	fabulous
+1969 Detroit Tigers	64-98	0.395	38	64-98	23-28	5-12	733	819	0.447	gbakker
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=145393&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1970 Cincinnati Reds	101-61	0.623	-	39-31	18-22	7-3	1087	819	0.639	crazyjoe02
+Philadelphia Phillies	96-66	0.593	5	42-28	25-16	4-5	1042	913	0.567	bingo_long
+FORBES PIRATES	83-79	0.512	18	31-39	18-23	3-4	947	860	0.548	BullMoose
+NY Mets	78-84	0.481	23	28-42	25-15	6-3	823	930	0.440	Disco Dogs
+West	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+1970 St. Louis Cardinals	97-65	0.599	-	50-20	17-22	6-8	1108	862	0.625	dn3524
+Los Angeles Dodgers	72-90	0.444	25	30-40	22-21	5-7	843	949	0.442	20ks
+Houston Astros	63-99	0.389	34	31-39	18-22	7-7	787	943	0.412	fabulous
+1970 San Francisco Giants	58-104	0.358	39	29-41	21-23	7-8	765	1126	0.315	Ribbentrop
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=145393&lst=0)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	85-77	0.525	-	39-31	28-23	9-4	804	798	0.504	ortails
+Boston Red Sox	83-79	0.512	2	43-27	20-20	7-11	1000	958	0.522	JAMESA
+1970 Detroit Tigers	79-83	0.488	6	37-33	26-19	8-5	950	1044	0.452	gbakker
+Cleveland Indians	48-114	0.296	37	21-49	16-29	1-10	815	1248	0.293	cpmitchno1
+West	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Seattle Pilots	127-35	0.784	-	54-16	22-9	5-3	1349	700	0.794	Copper13
+MINNI TWIN OGRE	93-69	0.574	34	41-29	24-15	7-4	933	884	0.527	BullMoose
+California Angels	67-95	0.414	60	22-48	17-24	9-4	807	925	0.433	danidon
+1970 Kansas City Royals	66-96	0.407	61	23-47	18-32	5-10	796	897	0.442	jgaleo062066
+
+National League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=145903&lst=0) • [View Your League Only](https://www.whatifsports.com/mlb-l/manage.asp?vsd=3)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+FORBES PIRATES	97-65	0.599	-	41-29	25-20	8-7	1005	800	0.611	BullMoose
+Philadelphia Phillies	89-73	0.549	8	35-35	25-15	10-3	784	731	0.533	bingo_long
+Cincinnati Reds '71	89-73	0.549	8	36-34	19-16	7-5	767	718	0.531	crazyjoe02
+N.Y. Mets	74-88	0.457	23	28-42	19-25	6-8	793	870	0.455	Disco Dogs
+West	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Los Angeles Dodgers	92-70	0.568	-	43-27	26-20	7-2	853	701	0.592	20ks
+Houston Astros	79-83	0.488	13	40-30	28-22	8-6	623	723	0.432	fabulous
+1971 St. Louis Cardinals	77-85	0.475	15	33-37	20-29	4-12	842	820	0.513	dn3524
+1971 San Francisco Giants	51-111	0.315	41	24-46	14-29	1-8	559	863	0.309	Ribbentrop
+American League Standings
+[View Basic Standings](https://www.whatifsports.com/mlb-l/manage.asp?cLID=145903&lst=0) • [View Your League Only](https://www.whatifsports.com/mlb-l/manage.asp?vsd=3)
+East	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+New York Yankees	105-57	0.648	-	47-23	24-15	4-2	893	582	0.691	ortails
+1971 Detroit Tigers	96-66	0.593	9	40-30	23-20	5-5	970	788	0.601	gbakker
+Boston Red Sox	82-80	0.506	23	35-35	20-36	0-3	911	765	0.584	JAMESA
+71 Cleveland Indians	53-109	0.327	52	18-52	13-20	4-5	814	1147	0.332	cpmitchno1
+West	W-L	PCT	GB	Division	1-Run G	Extra Inn	RS	RA	Exp.%	Owner
+Seattle Pilots	105-57	0.648	-	51-19	30-14	5-0	990	748	0.634	Copper13
+1971 Kansas City Royals	86-76	0.531	19	37-33	28-22	4-5	723	752	0.482	jgaleo062066
+MINI Mini Twin Ogre	76-86	0.469	29	35-35	22-25	7-10	847	920	0.459	BullMoose
+71 Cal Angeles	45-117	0.278	60	17-53	16-24	5-4	643	1089	0.262	danidon

@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1926,NL,,CIN,Cincinnati Reds,106,56,0.654,-,,29-13,5-1,1012,827,0.600,56-25,50-31,crazyjoe02
+1926,NL,,STL,St. Louis Cardinals,92,70,0.568,14,,23-16,5-5,944,835,0.560,51-30,41-40,dn3524
+1926,NL,,PHI,Philadelphia Phillies,76,86,0.469,30,,19-17,3-2,986,1048,0.469,37-44,39-42,whoscraig
+1926,NL,,NYG,New York Giants,75,87,0.463,31,,18-25,8-6,866,919,0.471,34-47,41-40,coled
+1926,NL,,PIT,Pittsburgh Pirates,69,93,0.426,37,,16-24,3-6,822,913,0.449,39-42,30-51,gbakker
+1926,NL,,BSN,Boston Braves,68,94,0.420,38,,14-24,6-10,805,893,0.450,35-46,33-48,brian1648
+1926,AL,,DET,Detroit Tigers,98,64,0.605,-,,20-25,7-7,1067,794,0.644,54-27,44-37,gbakker
+1926,AL,,CLV,Cleveland Indians,97,65,0.599,1,,25-19,5-5,1105,895,0.606,47-34,50-31,JAMESA
+1926,AL,,CHW,Chicago White Sox,83,79,0.512,15,,23-19,2-5,1023,1030,0.496,42-39,41-40,flippen
+1926,AL,,BOS,Boston Red Sox,71,91,0.438,27,,20-18,6-6,1002,1057,0.472,35-46,36-45,coled
+1926,AL,,PHA,Philadelphia Athletics,71,91,0.438,27,,20-30,6-6,933,1047,0.441,39-42,32-49,fabulous
+1926,AL,,NYY,New York Yankees,66,96,0.407,32,,27-24,5-2,920,1227,0.354,36-45,30-51,ortails

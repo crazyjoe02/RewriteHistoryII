@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1930,NL,,BRR,Brooklyn Robins,119,43,0.735,-,,18-12,3-1,1325,774,0.753,58-23,61-20,coled
+1930,NL,,PIT,Pittsburgh Pirates,93,69,0.574,26,,18-10,4-2,1201,1082,0.555,43-38,50-31,gbakker
+1930,NL,,PHI,Philadelphia Phillies,87,75,0.537,32,,19-16,4-4,1200,1152,0.522,39-42,48-33,whoscraig
+1930,NL,,CIN,Cincinnati Reds,64,98,0.395,55,,16-21,4-5,966,1116,0.426,31-50,33-48,crazyjoe02
+1930,NL,,BSN,Boston Braves,64,98,0.395,55,,16-19,3-5,765,1026,0.358,31-50,33-48,flippen
+1930,NL,,STL,St. Louis Cardinals,59,103,0.364,60,,11-20,3-4,1065,1372,0.366,33-48,26-55,dn3524
+1930,AL,,NYY,New York Yankees,106,56,0.654,-,,21-24,8-4,1235,894,0.662,54-27,52-29,ortails
+1930,AL,,BOS,Boston Red Sox,104,58,0.642,2,,19-10,6-4,1281,1023,0.618,51-30,53-28,coled
+1930,AL,,DET,Detroit Tigers,101,61,0.623,5,,25-16,5-3,1161,929,0.614,51-30,50-31,gbakker
+1930,AL,,CHW,Chicago White Sox,60,102,0.370,46,,18-23,4-5,884,1124,0.379,30-51,30-51,flippen
+1930,AL,,PHA,Philadelphia Athletics,58,104,0.358,48,,11-17,4-7,979,1202,0.394,29-52,29-52,tedcogswell
+1930,AL,,CLV,Cleveland Indians,57,105,0.352,49,,18-22,4-8,900,1268,0.328,34-47,23-58,JAMESA

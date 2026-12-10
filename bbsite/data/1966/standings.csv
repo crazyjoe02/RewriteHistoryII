@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1966,NL,,LAD,Los Angeles Dodgers,96,66,0.593,-,,31-24,7-9,755,643,0.574,50-31,46-35,20ks
+1966,NL,,PIT,Pittsburgh Pirates,89,73,0.549,7,,26-18,8-9,870,818,0.530,50-31,39-42,BullMoose
+1966,NL,,STL,St. Louis Cardinals,84,78,0.519,12,,21-24,5-10,844,750,0.556,48-33,36-45,dn3524
+1966,NL,,CIN,Cincinnati Reds,83,79,0.512,13,,19-26,8-7,757,721,0.523,49-32,34-47,crazyjoe02
+1966,NL,,SFO,San Francisco Giants,72,90,0.444,24,,19-23,8-7,730,855,0.425,33-48,39-42,Copper13
+1966,NL,,PHI,Philadelphia Phillies,62,100,0.383,34,,21-22,10-4,745,914,0.402,39-42,23-58,bingo_long
+1966,AL,,BOS,Boston Red Sox,89,74,0.546,-,,28-24,5-3,824,759,0.539,45-36,44-38,JAMESA
+1966,AL,,CLV,Cleveland Indians,88,75,0.540,1,,24-23,7-8,771,719,0.533,43-39,45-36,Disco Dogs
+1966,AL,,DET,Detroit Tigers,85,77,0.525,3.5,,25-24,8-3,866,796,0.541,38-43,47-34,gbakker
+1966,AL,,NYY,New York Yankees,82,80,0.506,6.5,,25-27,4-8,682,670,0.508,41-40,41-40,ortails
+1966,AL,,MIN,Minnesota Twins,73,89,0.451,15.5,,23-27,6-9,743,785,0.474,31-50,42-39,BullMoose
+1966,AL,,HOU,Houston Astros,70,92,0.432,18.5,,23-23,9-8,643,800,0.400,33-48,37-44,Husker75

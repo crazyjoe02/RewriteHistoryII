@@ -1,14 +1,40 @@
 FranchiseID,Abbr,FranchiseName,League,City,ColorPrimary,ColorSecondary,StartSeason,EndSeason
-BLN,BLN,Baltimore Orioles,AA,Baltimore,#FFC72C,#000000,1885,
-BRO,BRO,Brooklyn Grays,AA,Brooklyn,#1D428A,#A2AAAD,1885,
-CIN,CIN,Cincinnati Red Stockings,AA,Cincinnati,#C6011F,#FFFFFF,1885,
-LOU,LOU,Louisville Colonels,AA,Louisville,#BA0C2F,#FFD100,1885,
-PAT,PAT,Philadelphia Athletics,AA,Philadelphia,#002D72,#FFFFFF,1885,
-STL,STL,St. Louis Browns,AA,St. Louis,#6F4E37,#FFFDD0,1885,
-BSN,BSN,Boston Beaneaters,NL,Boston,#BD3039,#91A3B0,1885,
-CHC,CHC,Chicago White Stockings,NL,Chicago,#FFFFFF,#A2AAAD,1885,
-CLV,DTN,Detroit Wolverines,NL,Detroit,#CE1126,#FFFFFF,1885,1885
-CLV,CLV,Cleveland Blues,NL,Cleveland,#002147,#FFFFFF,1886,
-NYG,NYG,New York Giants,NL,New York,#FFFFFF,#6F263D,1885,
-PHI,PHI,Philadelphia Quakers,NL,Philadelphia,#8A8D8F,#AC9A5D,1885,
-PIT,PIT,Pittsburgh Alleghenys,NL,Pittsburgh,#00539B,#A2AAAD,1885,
+BOS,BOS,Boston Red Sox,AL,Boston,#0C2340,#C8102E,1919,
+CAL,CAL,California Angels,AL,Anaheim,#051C2C,#BF0D3E,1970,
+CLE,CLE,Cleveland Indians,AL,Cleveland,#0C2340,#C8102E,1970,
+DET,DET,Detroit Tigers,AL,Detroit,#0C2340,#FA4616,1919,
+KCR,KCR,Kansas City Royals,AL,Kansas City,#001489,#DE7C00,1970,
+MIN,CHW,Chicago White Sox,AL,Chicago,#0C2340,#C8102E,1919,1956
+MIN,WAS,Washington Senators,AL,Washington,#012169,#C8102E,1957,1960
+MIN,MIN,Minnesota Twins,AL,Minnesota,#00263A,#BA0C2F,1961,
+NYY,NYY,New York Yankees,AL,New York,#0C2340,#B8BFC4,1919,
+SEP,BSN,Boston Braves,NL,Boston,#0C2340,#C8102E,1919,1935
+SEP,BBE,Boston Bees,NL,Boston,#002D72,#FFC72C,1936,1940
+SEP,BSN,Boston Braves,NL,Boston,#0C2340,#C8102E,1941,1944
+SEP,NY1,New York Giants,NL,New York,#010101,#E35205,1945,1957
+SEP,SFO,San Francisco Giants,NL,San Francisco,#010101,#E35205,1958,1966
+SEP,SEP,Seattle Pilots,AL,Seattle,#012169,#FED141,1967,
+CIN,CIN,Cincinnati Reds,NL,Cincinnati,#D50032,#010101,1919,1953
+CIN,CIN,Cincinnati Redlegs,NL,Cincinnati,#C8102E,#0C2340,1954,1959
+CIN,CIN,Cincinnati Reds,NL,Cincinnati,#D50032,#010101,1960,
+HOU,PHA,Philadelphia Athletics,AL,Philadelphia,#0032A0,#C8102E,1919,1931
+HOU,SLB,St. Louis Browns,AL,St. Louis,#5D2A2C,#DC4405,1932,1932
+HOU,WSH,Washington Senators,AL,Washington,#0C2340,#BA0C2F,1933,1937
+HOU,PHA,Philadelphia Athletics,AL,Philadelphia,#0032A0,#C8102E,1938,1947
+HOU,SLB,St. Louis Browns,AL,St. Louis,#5D2A2C,#DC4405,1948,1953
+HOU,BAL,Baltimore Orioles,AL,Baltimore,#FF6720,#010101,1954,1962
+HOU,HCO,Houston Colt .45s,AL,Houston,#012169,#FA4616,1963,1964
+HOU,HOU,Houston Astros,AL,Houston,#FA4616,#012169,1965,1969
+HOU,HOU,Houston Astros,NL,Houston,#FA4616,#012169,1970,
+LAD,NYG,New York Giants,NL,New York,#0C2340,#BA0C2F,1919,1928
+LAD,BRR,Brooklyn Robins,NL,Brooklyn,#003087,#C8102E,1929,1931
+LAD,BRO,Brooklyn Dodgers,NL,Brooklyn,#003087,#C8102E,1932,1957
+LAD,LAD,Los Angeles Dodgers,NL,Los Angeles,#003087,#E4002B,1958,
+NYM,CLV,Cleveland Indians,AL,Cleveland,#0C2340,#C8102E,1919,1966
+NYM,NYM,New York Mets,NL,New York,#003087,#FF6720,1967,
+PHI,PHI,Philadelphia Phillies,NL,Philadelphia,#BA0C2F,#FFFFFF,1919,1943
+PHI,PHI,Philadelphia Blue Jays,NL,Philadelphia,#0C2340,#C8102E,1944,1945
+PHI,PHI,Philadelphia Phillies,NL,Philadelphia,#BA0C2F,#FFFFFF,1946,
+PIT,PIT,Pittsburgh Pirates,NL,Pittsburgh,#010101,#B58500,1919,
+SFG,SFG,San Francisco Giants,NL,San Francisco,#010101,#E35205,1970,
+STL,STL,St. Louis Cardinals,NL,St. Louis,#C8102E,#0C2340,1919,

@@ -9,7 +9,7 @@
 
 <div class="league-columns">
     <div>
-        <h2 class="section-title">American Association</h2>
+        <h2 class="section-title">American League</h2>
         <div class="table-wrap">
         <table class="stats">
             <thead>
@@ -20,7 +20,7 @@
             </thead>
             <tbody>
             {% for row in seasons_summary %}
-            {% set e = row.AA %}
+            {% set e = row.AL %}
             <tr>
                 <td><a href="{{ root }}years/{{ row.season }}.html">{{ row.season }}</a></td>
                 <td class="left">{% if e.champion %}<a href="{{ root }}teams/{{ e.champion.TeamAbbr }}/{{ row.season }}.html">{{ e.champion.TeamName }}</a>{% else %}&mdash;{% endif %}</td>

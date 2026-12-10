@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1948,NL,,PHI,Philadelphia Phillies,98,64,0.605,-,,27-20,7-5,1017,825,0.603,56-25,42-39,whoscraig
+1948,NL,,PIT,Pittsburgh Pirates,97,65,0.599,1,,26-23,3-7,1044,890,0.580,46-35,51-30,BullMoose
+1948,NL,,STL,St. Louis Cardinals,93,69,0.574,5,,18-20,6-3,1107,930,0.589,44-37,49-32,dn3524
+1948,NL,,BRO,Brooklyn Dodgers,76,86,0.469,22,,29-24,9-5,856,972,0.437,40-41,36-45,fabulous
+1948,NL,,CIN,Cincinnati Reds,65,97,0.401,33,,16-18,4-7,813,1005,0.396,34-47,31-50,crazyjoe02
+1948,NL,,NY1,New York Giants,57,105,0.352,41,,16-27,3-5,765,980,0.380,24-57,33-48,eman7400
+1948,AL,,NYY,New York Yankees,97,65,0.599,-,,17-15,3-3,974,747,0.627,49-32,48-33,ortails
+1948,AL,,CLV,Cleveland Indians,93,69,0.574,4,,17-17,3-2,904,804,0.557,45-36,48-33,szczubelek
+1948,AL,,BOS,Boston Red Sox,85,77,0.525,12,,21-18,6-4,935,926,0.505,44-37,41-40,JAMESA
+1948,AL,,SLB,St. Louis Browns,76,86,0.469,21,,24-21,4-7,846,911,0.464,42-39,34-47,Husker75
+1948,AL,,CHW,Chicago White Sox,70,92,0.432,27,,12-15,3-6,843,903,0.466,35-46,35-46,dino27
+1948,AL,,DET,Detroit Tigers,65,97,0.401,32,,21-26,9-6,682,893,0.374,37-44,28-53,gbakker

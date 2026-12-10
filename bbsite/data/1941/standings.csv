@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1941,NL,,CIN,Cincinnati Reds,106,56,0.654,-,,26-10,12-4,972,698,0.656,59-22,47-34,crazyjoe02
+1941,NL,,PIT,Pittsburgh Pirates,89,73,0.549,17,,26-19,6-3,826,790,0.521,44-37,45-36,BullMoose
+1941,NL,,STL,St. Louis Cardinals,87,75,0.537,19,,23-29,1-8,807,701,0.566,47-34,40-41,dn3524
+1941,NL,,PHI,Philadelphia Phillies,76,86,0.469,30,,17-28,5-6,774,782,0.495,35-46,41-40,whoscraig
+1941,NL,,BSN,Boston Braves,67,95,0.414,39,,25-27,7-8,656,824,0.395,35-46,32-49,poppapomp
+1941,NL,,BRO,Brooklyn Dodgers,61,101,0.377,45,,23-27,5-7,622,862,0.351,32-49,29-52,DodgerDon
+1941,AL,,NYY,New York Yankees,99,63,0.611,-,,19-18,4-5,1037,823,0.614,49-32,50-31,ortails
+1941,AL,,CLV,Cleveland Indians,98,64,0.605,1,,21-16,7-8,1114,898,0.609,47-34,51-30,gigrant
+1941,AL,,BOS,Boston Red Sox,78,84,0.481,21,,14-26,4-5,923,966,0.477,42-39,36-45,JAMESA
+1941,AL,,CHW,Chicago White Sox,77,85,0.475,22,,27-19,4-4,746,833,0.447,43-38,34-47,dino27
+1941,AL,,PHA,Philadelphia Athletics,72,90,0.444,27,,20-15,4-3,829,941,0.438,34-47,38-43,big_dowg
+1941,AL,,DET,Detroit Tigers,62,100,0.383,37,,19-26,7-5,814,1002,0.398,34-47,28-53,gbakker

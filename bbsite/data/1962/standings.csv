@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1962,NL,,CIN,Cincinnati Reds,97,65,0.599,-,,26-23,8-11,902,736,0.597,50-31,47-34,crazyjoe02
+1962,NL,,LAD,Los Angeles Dodgers,88,74,0.543,9,,20-28,5-4,937,799,0.578,48-33,40-41,20ks
+1962,NL,,STL,St. Louis Cardinals,87,75,0.537,10,,16-19,7-5,984,915,0.537,39-42,48-33,dn3524
+1962,NL,,PHI,Philadelphia Phillies,81,81,0.500,16,,27-25,9-8,815,853,0.478,41-40,40-41,ZeeBall
+1962,NL,,SFO,San Francisco Giants,78,84,0.481,19,,23-21,9-6,859,885,0.485,38-43,40-41,Copper13
+1962,NL,,PIT,Pittsburgh Pirates,55,107,0.340,42,,24-20,4-8,698,1007,0.328,25-56,30-51,BullMoose
+1962,AL,,NYY,New York Yankees,100,62,0.617,-,,23-19,7-6,872,686,0.612,46-35,54-27,ortails
+1962,AL,,BOS,Boston Red Sox,82,80,0.506,18,,13-21,3-7,870,795,0.544,43-38,39-42,JAMESA
+1962,AL,,CLV,Cleveland Indians,81,81,0.500,19,,16-28,5-8,888,820,0.539,42-39,39-42,bingo_long
+1962,AL,,MIN,Minnesota Twins,78,84,0.481,22,,28-15,5-5,781,958,0.401,42-39,36-45,BullMoose
+1962,AL,,DET,Detroit Tigers,78,84,0.481,22,,23-22,6-8,877,901,0.487,41-40,37-44,gbakker
+1962,AL,,BAL,Baltimore Orioles,67,95,0.414,33,,25-23,11-3,730,858,0.423,33-48,34-47,Husker75

@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1924,NL,,PHI,Philadelphia Phillies,95,67,0.586,-,,29-18,5-8,1212,1048,0.576,51-30,44-37,whoscraig
+1924,NL,,PIT,Pittsburgh Pirates,92,70,0.568,3,,21-17,7-7,1069,888,0.593,51-30,41-40,gbakker
+1924,NL,,CIN,Cincinnati Reds,90,72,0.556,5,,19-18,4-3,1141,981,0.578,50-31,40-41,crazyjoe02
+1924,NL,,NYG,New York Giants,90,72,0.556,5,,22-26,10-5,999,885,0.561,53-28,37-44,coled
+1924,NL,,BSN,Boston Braves,64,98,0.395,31,,16-21,7-6,836,1096,0.366,30-51,34-47,brian1648
+1924,NL,,STL,St. Louis Cardinals,55,107,0.340,40,,15-22,4-8,983,1342,0.340,28-53,27-54,dn3524
+1924,AL,,DET,Detroit Tigers,103,59,0.636,-,,25-18,4-5,1090,836,0.631,58-23,45-36,gbakker
+1924,AL,,PHA,Philadelphia Athletics,99,63,0.611,4,,22-24,7-1,1128,886,0.621,51-30,48-33,fabulous
+1924,AL,,CLV,Cleveland Indians,94,68,0.580,9,,16-20,6-4,1158,1052,0.550,48-33,46-35,JAMESA
+1924,AL,,NYY,New York Yankees,80,82,0.494,23,,19-22,3-7,933,820,0.563,43-38,37-44,ortails
+1924,AL,,CHW,Chicago White Sox,70,92,0.432,33,,21-18,5-5,980,1176,0.406,38-43,32-49,jmarino2
+1924,AL,,BOS,Boston Red Sox,40,122,0.247,63,,15-16,2-5,855,1374,0.269,20-61,20-61,danidon

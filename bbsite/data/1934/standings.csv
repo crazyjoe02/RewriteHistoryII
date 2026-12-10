@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1934,NL,,PHI,Philadelphia Phillies,89,73,0.549,-,,26-23,6-6,1014,942,0.537,48-33,41-40,whoscraig
+1934,NL,,STL,St. Louis Cardinals,86,76,0.531,3,,10-23,3-4,1027,856,0.591,49-32,37-44,dn3524
+1934,NL,,BRO,Brooklyn Dodgers,86,76,0.531,3,,20-17,5-6,989,906,0.544,44-37,42-39,DodgerDon
+1934,NL,,PIT,Pittsburgh Pirates,82,80,0.506,7,,18-20,4-11,958,941,0.509,44-37,38-43,fabulous
+1934,NL,,BSN,Boston Braves,79,83,0.488,10,,22-17,6-2,737,851,0.432,38-43,41-40,flippen
+1934,NL,,CIN,Cincinnati Reds,64,98,0.395,25,,23-19,8-3,794,1023,0.376,32-49,32-49,crazyjoe02
+1934,AL,,NYY,New York Yankees,104,58,0.642,-,,25-20,7-4,1056,765,0.655,50-31,54-27,ortails
+1934,AL,,DET,Detroit Tigers,97,65,0.599,7,,18-17,1-6,1116,922,0.597,48-33,49-32,gbakker
+1934,AL,,BOS,Boston Red Sox,79,83,0.488,25,,17-14,4-3,1025,1087,0.470,34-47,45-36,JAMESA
+1934,AL,,CHW,Chicago White Sox,70,92,0.432,34,,17-26,5-5,885,956,0.462,36-45,34-47,dino27
+1934,AL,,WSH,Washington Senators,69,93,0.426,35,,24-21,6-1,823,994,0.407,34-47,35-46,dh0220
+1934,AL,,CLV,Cleveland Indians,67,95,0.414,37,,17-20,3-7,935,1116,0.410,32-49,35-46,gigrant

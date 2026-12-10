@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1922,NL,,CIN,Cincinnati Reds,106,56,0.654,-,,27-18,6-4,1138,841,0.650,52-29,54-27,crazyjoe02
+1922,NL,,PHI,Philadelphia Phillies,100,62,0.617,6,,16-13,4-5,1298,1056,0.609,43-38,57-24,whoscraig
+1922,NL,,BSN,Boston Braves,99,63,0.611,7,,25-19,7-4,1208,955,0.621,45-36,54-27,brian1648
+1922,NL,,STL,St. Louis Cardinals,75,87,0.463,31,,17-27,4-10,1100,1134,0.484,36-45,39-42,dn3524
+1922,NL,,PIT,Pittsburgh Pirates,59,103,0.364,47,,18-21,5-5,844,1099,0.369,32-49,27-54,cammer2002
+1922,NL,,NYG,New York Giants,47,115,0.290,59,,15-20,8-6,810,1313,0.268,20-61,27-54,coled
+1922,AL,,CHW,Chicago White Sox,102,60,0.630,-,,25-17,8-5,1013,795,0.618,50-31,52-29,jmarino2
+1922,AL,,DET,Detroit Tigers,89,73,0.549,13,,21-29,3-6,948,857,0.550,40-41,49-32,dh0220
+1922,AL,,NYY,New York Yankees,89,73,0.549,13,,31-21,6-4,1038,1000,0.519,46-35,43-38,ortails
+1922,AL,,PHA,Philadelphia Athletics,88,74,0.543,14,,28-19,3-7,1060,972,0.544,40-41,48-33,fabulous
+1922,AL,,CLV,Cleveland Indians,60,102,0.370,42,,17-29,7-4,914,1096,0.408,30-51,30-51,JAMESA
+1922,AL,,BOS,Boston Red Sox,58,104,0.358,44,,18-25,6-7,860,1113,0.371,30-51,28-53,danidon

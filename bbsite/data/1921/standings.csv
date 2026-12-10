@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1921,NL,,PHI,Philadelphia Phillies,94,68,0.580,-,,29-26,10-8,1222,1122,0.546,46-35,48-33,whoscraig
+1921,NL,,STL,St. Louis Cardinals,90,72,0.556,4,,17-17,3-3,1232,1125,0.549,43-38,47-34,dn3524
+1921,NL,,BSN,Boston Braves,87,75,0.537,7,,24-16,5-4,1057,951,0.554,50-31,37-44,brian1648
+1921,NL,,CIN,Cincinnati Reds,81,81,0.500,13,,22-20,5-6,1070,1114,0.479,39-42,42-39,crazyjoe02
+1921,NL,,PIT,Pittsburgh Pirates,75,87,0.463,19,,21-29,5-7,934,943,0.495,36-45,39-42,cammer2002
+1921,NL,,NYG,New York Giants,59,103,0.364,35,,21-26,6-6,983,1243,0.379,28-53,31-50,coled
+1921,AL,,NYY,New York Yankees,96,66,0.593,-,,25-14,6-3,1216,1048,0.578,49-32,47-34,ortails
+1921,AL,,CLV,Cleveland Indians,86,76,0.531,10,,14-12,8-1,1103,1081,0.511,37-44,49-32,JAMESA
+1921,AL,,DET,Detroit Tigers,85,77,0.525,11,,17-21,3-7,1088,990,0.549,46-35,39-42,dh0220
+1921,AL,,PHA,Philadelphia Athletics,84,78,0.519,12,,19-16,4-3,1084,1108,0.488,42-39,42-39,fabulous
+1921,AL,,CHW,Chicago White Sox,74,88,0.457,22,,12-19,6-8,1009,1087,0.461,39-42,35-46,topkat
+1921,AL,,BOS,Boston Red Sox,61,101,0.377,35,,14-19,2-7,944,1130,0.408,27-54,34-47,danidon

@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1920,NL,,BSN,Boston Braves,103,59,0.636,-,,32-17,6-8,968,803,0.591,50-31,53-28,brian1648
+1920,NL,,STL,St. Louis Cardinals,83,79,0.512,20,,21-19,3-4,923,869,0.530,41-40,42-39,dn3524
+1920,NL,,PHI,Philadelphia Phillies,80,82,0.494,23,,20-25,7-4,981,925,0.530,45-36,35-46,whoscraig
+1920,NL,,NYG,New York Giants,75,87,0.463,28,,26-21,7-6,861,939,0.457,41-40,34-47,coled
+1920,NL,,CIN,Cincinnati Reds,74,88,0.457,29,,16-33,3-6,845,848,0.498,38-43,36-45,crazyjoe02
+1920,NL,,PIT,Pittsburgh Pirates,71,91,0.438,32,,25-25,5-3,812,1006,0.395,34-47,37-44,cammer2002
+1920,AL,,CHW,Chicago White Sox,114,48,0.704,-,,21-11,6-2,1177,804,0.685,54-27,60-21,topkat
+1920,AL,,BOS,Boston Red Sox,91,71,0.562,23,,25-10,1-3,1148,1086,0.529,47-34,44-37,danidon
+1920,AL,,PHA,Philadelphia Athletics,88,74,0.543,26,,16-22,3-2,1048,979,0.535,42-39,46-35,fabulous
+1920,AL,,CLV,Cleveland Indians,67,95,0.414,47,,16-29,4-3,978,1073,0.452,30-51,37-44,leganovci
+1920,AL,,DET,Detroit Tigers,64,98,0.395,50,,23-18,3-4,796,1063,0.359,29-52,35-46,dh0220
+1920,AL,,NYY,New York Yankees,62,100,0.383,52,,16-27,3-6,887,1029,0.425,29-52,33-48,ortails

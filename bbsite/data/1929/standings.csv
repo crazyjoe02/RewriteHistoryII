@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1929,NL,,BRR,Brooklyn Robins,104,58,0.642,-,,25-14,6-3,1141,908,0.616,51-30,53-28,coled
+1929,NL,,PIT,Pittsburgh Pirates,95,67,0.586,9,,26-16,8-4,1105,978,0.563,52-29,43-38,gbakker
+1929,NL,,CIN,Cincinnati Reds,76,86,0.469,28,,21-20,6-4,1066,1092,0.487,40-41,36-45,crazyjoe02
+1929,NL,,PHI,Philadelphia Phillies,74,88,0.457,30,,16-23,5-4,1149,1194,0.479,43-38,31-50,whoscraig
+1929,NL,,BSN,Boston Braves,72,90,0.444,32,,18-24,2-9,899,996,0.449,33-48,39-42,flippen
+1929,NL,,STL,St. Louis Cardinals,65,97,0.401,39,,18-27,4-7,1092,1284,0.414,38-43,27-54,dn3524
+1929,AL,,NYY,New York Yankees,94,68,0.580,-,,15-17,1-7,1175,998,0.585,46-35,48-33,ortails
+1929,AL,,DET,Detroit Tigers,92,70,0.568,2,,18-17,7-5,1161,983,0.586,45-36,47-34,gbakker
+1929,AL,,PHA,Philadelphia Athletics,78,84,0.481,16,,25-16,6-4,1010,1100,0.456,41-40,37-44,tedcogswell
+1929,AL,,BOS,Boston Red Sox,77,85,0.475,17,,18-20,7-3,1120,1202,0.462,45-36,32-49,coled
+1929,AL,,CLV,Cleveland Indians,77,85,0.475,17,,18-14,4-4,1022,1097,0.463,41-40,36-45,JAMESA
+1929,AL,,CHW,Chicago White Sox,68,94,0.420,26,,10-20,3-5,973,1081,0.446,39-42,29-52,flippen

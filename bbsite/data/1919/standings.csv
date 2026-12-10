@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1919,NL,,BSN,Boston Braves,97,65,0.599,-,,16-24,4-8,841,608,0.647,44-37,53-28,brian1648
+1919,NL,,CIN,Cincinnati Reds,88,74,0.543,9,,29-20,7-3,666,729,0.458,44-37,44-37,crazyjoe02
+1919,NL,,NYG,New York Giants,83,79,0.512,14,,24-21,9-8,677,595,0.558,40-41,43-38,coled
+1919,NL,,PHI,Philadelphia Phillies,79,83,0.488,18,,26-27,8-9,765,783,0.489,39-42,40-41,whoscraig
+1919,NL,,STL,St. Louis Cardinals,72,90,0.444,25,,27-33,8-8,565,604,0.471,36-45,36-45,dn3524
+1919,NL,,PIT,Pittsburgh Pirates,67,95,0.414,30,,26-23,7-7,620,815,0.375,35-46,32-49,cammer2002
+1919,AL,,BOS,Boston Red Sox,106,56,0.654,-,,26-16,8-2,1018,779,0.630,51-30,55-26,danidon
+1919,AL,,CHW,Chicago White Sox,99,63,0.611,7,,23-18,6-6,835,644,0.620,50-31,49-32,topkat
+1919,AL,,CLV,Cleveland Indians,84,78,0.519,22,,17-18,7-7,881,839,0.524,37-44,47-34,leganovci
+1919,AL,,NYY,New York Yankees,78,84,0.481,28,,16-23,5-9,728,736,0.495,40-41,38-43,ortails
+1919,AL,,PHA,Philadelphia Athletics,71,91,0.438,35,,20-18,4-6,799,941,0.420,30-51,41-40,fabulous
+1919,AL,,DET,Detroit Tigers,48,114,0.296,58,,20-29,8-8,591,913,0.306,23-58,25-56,dh0220

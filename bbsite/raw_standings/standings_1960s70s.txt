@@ -1,0 +1,181 @@
+1962 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1962 Cincinnati Reds	97-65	0.599	-	x	50-31	47-34	crazyjoe02
+Los Angeles Dodgers	88-74	0.543	9	-	48-33	40-41	20ks
+1962 St. Louis Cardinals	87-75	0.537	10	-	39-42	48-33	dn3524
+Philadelphia Phillies	81-81	0.500	16	-	41-40	40-41	ZeeBall
+San Francisco Giants	78-84	0.481	19	-	38-43	40-41	Copper13
+Forbes Pirates	55-107	0.340	42	-	25-56	30-51	BullMoose
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	100-62	0.617	-	x	46-35	54-27	ortails
+Boston Red Sox	82-80	0.506	18	-	43-38	39-42	JAMESA
+Cleveland Indians	81-81	0.500	19	-	42-39	39-42	bingo_long
+Minni Twin Ogre	78-84	0.481	22	-	42-39	36-45	BullMoose
+1962 Detroit Tigers	78-84	0.481	22	-	41-40	37-44	gbakker
+1962 Baltimore Orioles	67-95	0.414	33	-	33-48	34-47	Husker75
+
+1963 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Philadelphia Phillies	105-57	0.648	-	x	56-25	49-32	ZeeBall
+Los Angeles Dodgers	91-71	0.562	14	-	44-37	47-34	20ks
+1963 Cincinnati Reds	86-76	0.531	19	-	42-39	44-37	crazyjoe02
+1963 St. Louis Cardinals	80-82	0.494	25	-	34-47	46-35	dn3524
+Forbes Pirates	62-100	0.383	43	-	29-52	33-48	BullMoose
+San Francisco Giants	62-100	0.383	43	-	29-52	33-48	Copper13
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	111-51	0.685	-	x	58-23	53-28	ortails
+1963 Detroit Tigers	88-74	0.543	23	-	42-39	46-35	gbakker
+Mini Twin Ogre	78-84	0.481	33	-	38-43	40-41	BullMoose
+Boston Red Sox	77-85	0.475	34	-	39-42	38-43	JAMESA
+Houston Colt 45's	72-90	0.444	39	-	38-43	34-47	Husker75
+Cleveland Indians	60-102	0.370	51	-	24-57	36-45	bingo_long
+
+1964 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1964 St. Louis Cardinals	99-63	0.611	-	x	54-27	45-36	dn3524
+1964 Cincinnati Reds	90-72	0.556	9	-	43-38	47-34	crazyjoe02
+Phiadelphia Phillies	85-77	0.525	14	-	43-38	42-39	bingo_long
+Forbes Pirates	77-85	0.475	22	-	36-45	41-40	BullMoose
+Los Angeles Dodgers	72-90	0.444	27	-	36-45	36-45	20ks
+San Francisco Giants	63-99	0.389	36	-	30-51	33-48	Copper13
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	95-67	0.586	-	x	48-33	47-34	ortails
+Boston Red Sox	91-71	0.562	4	-	42-39	49-32	JAMESA
+1964 Detroit Tigers	85-77	0.525	10	-	34-47	51-30	gbakker
+Minni Twin Ogre	85-77	0.525	10	-	37-44	48-33	BullMoose
+Houston Colt 45's	77-85	0.475	18	-	37-44	40-41	Husker75
+Cleveland Indians	53-109	0.327	42	-	21-60	32-49	Disco Dogs
+
+1965 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Los Angeles Dodgers	104-58	0.642	-	x	52-29	52-29	20ks
+1965 Cincinnati Reds	94-68	0.580	10	-	45-36	49-32	crazyjoe02
+1965 St. Louis Cardinals	79-83	0.488	25	-	31-50	48-33	dn3524
+Philadelphia Phillies	78-84	0.481	26	-	39-42	39-42	bingo_long
+FORBES PIRATES	75-87	0.463	29	-	36-45	39-42	BullMoose
+San Francisco Giants	56-106	0.346	48	-	26-55	30-51	Copper13
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Cleveland Indians	100-62	0.617	-	x	53-28	47-34	Disco Dogs
+Houston Astros	84-78	0.519	16	-	45-36	39-42	Husker75
+Boston Red Sox	82-80	0.506	18	-	43-38	39-42	JAMESA
+MINNI TWIN OGRE	80-82	0.494	20	-	45-36	35-46	BullMoose
+1965 Detroit Tigers	72-90	0.444	28	-	39-42	33-48	gbakker
+New York Yankees	68-94	0.420	32	-	38-43	30-51	ortails
+
+1966 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Los Angeles Dodgers	96-66	0.593	-	x	50-31	46-35	20ks
+Forbes Pirates	89-73	0.549	7	-	50-31	39-42	BullMoose
+1966 St. Louis Cardinals	84-78	0.519	12	-	48-33	36-45	dn3524
+1966 Cincinnati Reds	83-79	0.512	13	-	49-32	34-47	crazyjoe02
+San Francisco Giants	72-90	0.444	24	-	33-48	39-42	Copper13
+Philadelphia Phillies	62-100	0.383	34	-	39-42	23-58	bingo_long
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Boston Red Sox	89-74	0.546	-	x	45-36	44-38	JAMESA
+Cleveland Indians	88-75	0.540	1	-	43-39	45-36	Disco Dogs
+1966 Detroit Tigers	85-77	0.525	3.5	-	38-43	47-34	gbakker
+New York Yankees	82-80	0.506	6.5	-	41-40	41-40	ortails
+Mini Twin Ogre	73-89	0.451	15.5	-	31-50	42-39	BullMoose
+Houston Astros	70-92	0.432	18.5	-	33-48	37-44	Husker75
+
+1967 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Philadelphia Phillies	93-69	0.574	-	x	50-31	43-38	bingo_long
+PIttsburgh Pirates	92-70	0.568	1	-	53-28	39-42	BullMoose
+1967 Cincinnati Reds	85-77	0.525	8	-	41-40	44-37	crazyjoe02
+Los Angeles Dodgers	77-85	0.475	16	-	42-39	35-46	20ks
+1967 St. Louis Cardinals	76-86	0.469	17	-	37-44	39-42	dn3524
+NY Mets	63-99	0.389	30	-	29-52	34-47	Disco Dogs
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1967 Detroit Tigers	97-65	0.599	-	x	52-29	45-36	gbakker
+Boston Red Sox	96-66	0.593	1	-	52-29	44-37	JAMESA
+Seattle Pilots	94-68	0.580	3	-	47-34	47-34	Copper13
+MINNI TWIN OGRE	90-72	0.556	7	-	46-35	44-37	BullMoose
+New York Yankees	65-97	0.401	32	-	35-46	30-51	ortails
+Houston Astros	44-118	0.272	53	-	24-57	20-61	Husker75
+
+1968 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1968 St. Louis Cardinals	93-69	0.574	-	x	47-34	46-35	dn3524
+Los Angeles Dodgers	87-75	0.537	6	-	43-38	44-37	20ks
+1968 Cincinnati Reds	84-78	0.519	9	-	44-37	40-41	crazyjoe02
+N,Y. Mets	78-84	0.481	15	-	38-43	40-41	Disco Dogs
+Philadelphia Phillies	76-86	0.469	17	-	40-41	36-45	bingo_long
+Pittsburgh Pirates	68-94	0.420	25	-	37-44	31-50	BullMoose
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Seattle Pilots	106-56	0.654	-	x	50-31	56-25	Copper13
+Houston Astros	84-78	0.519	22	-	37-44	47-34	fabulous
+Boston Red Sox	84-78	0.519	22	-	40-41	44-37	JAMESA
+1968 Detroit Tigers	79-83	0.488	27	-	35-46	44-37	gbakker
+Mini Twin Ogre	69-93	0.426	37	-	35-46	34-47	BullMoose
+New York Yankees	64-98	0.395	42	-	25-56	39-42	ortails
+
+1969 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1969 Cincinnati Reds	95-67	0.586	-	x	46-35	49-32	crazyjoe02
+Los Angeles Dodgers	84-78	0.519	11	-	39-42	45-36	20ks
+1969 St. Louis Cardinals	83-79	0.512	12	-	40-41	43-38	dn3524
+N.Y. Mets	81-81	0.500	14	-	38-43	43-38	Disco Dogs
+Philadelphia Phillies	73-89	0.451	22	-	36-45	37-44	bingo_long
+Pittsburgh Pirates	70-92	0.432	25	-	34-47	36-45	BullMoose
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Seattle Pilots	102-60	0.630	-	x	52-29	50-31	Copper13
+Boston Red Sox	85-77	0.525	17	-	43-38	42-39	JAMESA
+New York Yankees	82-80	0.506	20	-	46-35	36-45	ortails
+Mini Twin Ogier	78-84	0.481	24	-	41-40	37-44	BullMoose
+Houston Astros	75-87	0.463	27	-	40-41	35-46	fabulous
+1969 Detroit Tigers	64-98	0.395	38	-	34-47	30-51	gbakker
+
+1970 National League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1970 Cincinnati Reds	101-61	0.623	-	x	45-36	56-25	crazyjoe02
+Philadelphia Phillies	96-66	0.593	5	-	48-33	48-33	bingo_long
+FORBES PIRATES	83-79	0.512	18	-	40-41	43-38	BullMoose
+NY Mets	78-84	0.481	23	-	37-44	41-40	Disco Dogs
+West	 W-L 	PCT	GB	MagN	Home	Away	Owner
+1970 St. Louis Cardinals	97-65	0.599	-	x	45-36	52-29	dn3524
+Los Angeles Dodgers	72-90	0.444	25	-	35-46	37-44	20ks
+Houston Astros	63-99	0.389	34	-	25-56	38-43	fabulous
+1970 San Francisco Giants	58-104	0.358	39	-	26-55	32-49	Ribbentrop
+American League Standings
+East	 W-L 	PCT	GB	MagN	Home	Away	Owner
+New York Yankees	85-77	0.525	-	x	39-42	46-35	ortails
+Boston Red Sox	83-79	0.512	2	-	39-42	44-37	JAMESA
+1970 Detroit Tigers	79-83	0.488	6	-	44-37	35-46	gbakker
+Cleveland Indians	48-114	0.296	37	-	24-57	24-57	cpmitchno1
+West	 W-L 	PCT	GB	MagN	Home	Away	Owner
+Seattle Pilots	127-35	0.784	-	x	58-23	69-12	Copper13
+MINNI TWIN OGRE	93-69	0.574	34	-	47-34	46-35	BullMoose
+California Angels	67-95	0.414	60	-	31-50	36-45	danidon
+1970 Kansas City Royals	66-96	0.407	61	-	30-51	36-45	jgaleo062066
+
+1971 National League Standings
+East	 W-L 	PCT	GB	MagN	 L10 	STRK	Home	Away	Owner
+FORBES PIRATES	97-65	0.599	-	x	4-6	W3	44-37	53-28	BullMoose
+Philadelphia Phillies	89-73	0.549	8	-	7-3	L3	44-37	45-36	bingo_long
+Cincinnati Reds '71	89-73	0.549	8	-	6-4	L1	43-38	46-35	crazyjoe02
+N.Y. Mets	74-88	0.457	23	-	3-7	W1	32-49	42-39	Disco Dogs
+West	 W-L 	PCT	GB	MagN	 L10 	STRK	Home	Away	Owner
+Los Angeles Dodgers	92-70	0.568	-	x	6-4	W3	46-35	46-35	20ks
+Houston Astros	79-83	0.488	13	-	7-3	W2	37-44	42-39	fabulous
+1971 St. Louis Cardinals	77-85	0.475	15	-	5-5	L3	37-44	40-41	dn3524
+1971 San Francisco Giants	51-111	0.315	41	-	2-8	L2	29-52	22-59	Ribbentrop
+American League Standings
+East	 W-L 	PCT	GB	MagN	 L10 	STRK	Home	Away	Owner
+New York Yankees	105-57	0.648	-	x	6-4	L3	53-28	52-29	ortails
+1971 Detroit Tigers	96-66	0.593	9	-	7-3	W3	45-36	51-30	gbakker
+Boston Red Sox	82-80	0.506	23	-	6-4	W3	49-32	33-48	JAMESA
+71 Cleveland Indians	53-109	0.327	52	-	1-9	L3	28-53	25-56	cpmitchno1
+West	 W-L 	PCT	GB	MagN	 L10 	STRK	Home	Away	Owner
+Seattle Pilots	105-57	0.648	-	x	10-0	W11	59-22	46-35	Copper13
+1971 Kansas City Royals	86-76	0.531	19	-	5-5	W1	38-43	48-33	jgaleo062066
+MINI Mini Twin Ogre	76-86	0.469	29	-	3-7	L1	37-44	39-42	BullMoose
+71 Cal Angeles	45-117	0.278	60	-	2-8	L7	22-59	23-58	danidon

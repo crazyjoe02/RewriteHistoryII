@@ -1,0 +1,13 @@
+Season,League,Division,TeamAbbr,TeamName,W,L,PCT,GB,DivRecord,OneRunRecord,ExtraInnRecord,RF,RA,ExpPct,Home,Away,Owner
+1956,NL,,NY1,New York Giants,109,53,0.673,-,,20-8,7-4,1005,699,0.670,53-28,56-25,eman7400
+1956,NL,,BRO,Brooklyn Dodgers,97,65,0.599,12,,23-17,7-5,993,797,0.607,49-32,48-33,dbrom
+1956,NL,,PHI,Philadelphia Phillies,86,76,0.531,23,,21-21,3-6,870,798,0.542,43-38,43-38,whoscraig
+1956,NL,,STL,St. Louis Cardinals,70,92,0.432,39,,19-21,7-2,847,983,0.426,36-45,34-47,dn3524
+1956,NL,,CIN,Cincinnati Redlegs,63,99,0.389,46,,11-28,6-11,891,1048,0.418,30-51,33-48,crazyjoe02
+1956,NL,,PIT,Pittsburgh Pirates,61,101,0.377,48,,18-17,4-6,743,1024,0.347,28-53,33-48,BullMoose
+1956,AL,,NYY,New York Yankees,109,53,0.673,-,,20-13,6-3,1023,709,0.673,59-22,50-31,ortails
+1956,AL,,DET,Detroit Tigers,90,72,0.556,19,,19-15,7-2,1023,930,0.548,44-37,46-35,gbakker
+1956,AL,,CHW,Chicago White Sox,86,76,0.531,23,,17-16,4-10,924,833,0.551,43-38,43-38,BullMoose
+1956,AL,,BOS,Boston Red Sox,85,77,0.525,24,,13-15,3-4,976,914,0.533,43-38,42-39,JAMESA
+1956,AL,,CLV,Cleveland Indians,70,92,0.432,39,,13-20,4-7,772,868,0.444,37-44,33-48,szczubelek
+1956,AL,,BAL,Baltimore Orioles,46,116,0.284,63,,15-18,9-7,640,1104,0.255,23-58,23-58,Husker75
