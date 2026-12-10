@@ -113,7 +113,7 @@
 <table class="stats">
 <thead><tr>
   <th>Year</th><th>Age</th><th class="left">Tm</th><th>Lg</th><th>G</th><th>PA</th><th>AB</th><th>R</th><th>H</th><th>2B</th><th>3B</th><th>HR</th><th>RBI</th>
-  <th>SB</th><th>CS</th><th>BB</th><th>SO</th><th>BA</th><th>OBP</th><th>SLG</th><th>OPS</th><th>OPS+</th><th>TB</th><th>GIDP</th><th>HBP</th><th>SH</th><th>SF</th><th>IBB</th><th class="left">Pos</th><th class="left">Awards</th>
+  <th>SB</th><th>CS</th><th>BB</th><th>SO</th><th>BA</th><th>OBP</th><th>SLG</th><th>OPS</th><th>OPS+</th><th>TB</th><th>HBP</th><th class="left">Pos</th><th class="left">Awards</th>
 </tr></thead>
 <tbody>
 {% for r in B %}
@@ -126,7 +126,7 @@
   <td>{{ i(r.BB) }}</td><td>{{ i(r.SO) }}</td>
   <td>{{ r3(r.AVG) }}</td><td>{{ r3(r.OBP) }}</td><td>{{ r3(r.SLG) }}</td><td>{{ r3(r.OPS) }}</td>
   <td>{{ r.OPSp if r.OPSp is not none else '' }}</td><td>{{ i(r.TB) }}</td>
-  {% if r._nodetail %}<td></td><td>{{ i(r.HBP) }}</td><td></td><td></td><td></td>{% else %}<td>{{ i(r.GIDP) }}</td><td>{{ i(r.HBP) }}</td><td>{{ i(r.SH) }}</td><td>{{ i(r.SF) }}</td><td>{{ i(r.IBB) }}</td>{% endif %}
+  <td>{{ i(r.HBP) }}</td>
   <td class="left">{{ r.Pos }}</td><td class="left">{{ r.Awards }}</td>
 </tr>
 {% endfor %}
@@ -135,13 +135,13 @@
   <td>{{ i(BC.G) }}</td><td>{{ i(BC.PA) }}</td><td>{{ i(BC.AB) }}</td><td>{{ i(BC.R) }}</td><td>{{ i(BC.H) }}</td>
   <td>{{ i(BC['2B']) }}</td><td>{{ i(BC['3B']) }}</td><td>{{ i(BC.HR) }}</td><td>{{ i(BC.RBI) }}</td><td>{{ i(BC.SB) }}</td><td>{{ i(BC.CS) }}</td>
   <td>{{ i(BC.BB) }}</td><td>{{ i(BC.SO) }}</td><td>{{ r3(BC.AVG) }}</td><td>{{ r3(BC.OBP) }}</td><td>{{ r3(BC.SLG) }}</td><td>{{ r3(BC.OPS) }}</td>
-  <td>{{ BC.OPSp if BC.OPSp is not none else '' }}</td><td>{{ i(BC.TB) }}</td><td>{{ i(BC.GIDP) }}</td><td>{{ i(BC.HBP) }}</td>
-  <td>{{ i(BC.SH) }}</td><td>{{ i(BC.SF) }}</td><td>{{ i(BC.IBB) }}</td><td></td><td></td>
+  <td>{{ BC.OPSp if BC.OPSp is not none else '' }}</td><td>{{ i(BC.TB) }}</td><td>{{ i(BC.HBP) }}</td>
+  <td></td><td></td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="standings-note">Bold = led the league. OPS+ compares OBP and SLG with the league average (100 = average; no park adjustment). Blank GIDP/SH/SF/IBB cells: that season's source data didn't track them (PA there = AB+BB+HBP).</div>
+<div class="standings-note">Bold = led the league. OPS+ compares OBP and SLG with the league average (100 = average; no park adjustment). PA = AB + BB + HBP.</div>
 
 <h2 class="section-title" id="batting_value">Value Batting</h2>
 <div class="table-wrap">
@@ -168,7 +168,7 @@
 <div class="table-wrap">
 <table class="stats">
 <thead><tr>
-  <th>Year</th><th>Age</th><th class="left">Tm</th><th>Lg</th><th>PA</th><th>BAbip</th><th>ISO</th><th>HR%</th><th>SO%</th><th>BB%</th><th>XBH%</th><th>X/H%</th><th>GB/FB</th><th>GB%</th><th>SB%</th><th>P/PA</th><th>RC</th><th>eBA</th>
+  <th>Year</th><th>Age</th><th class="left">Tm</th><th>Lg</th><th>PA</th><th>BAbip</th><th>ISO</th><th>HR%</th><th>SO%</th><th>BB%</th><th>XBH%</th><th>X/H%</th><th>SB%</th>
 </tr></thead>
 <tbody>
 {% for r in B %}
@@ -176,19 +176,17 @@
   {{ yearcell(r) }}<td>{{ i(r.PA) }}</td>
   <td>{{ r3(r.BAbip) }}</td><td>{{ r3(r.ISO) }}</td><td>{{ f1(r.HRp) }}</td><td>{{ f1(r.SOp) }}</td><td>{{ f1(r.BBp) }}</td>
   <td>{{ f1(r.XBHp) }}</td><td>{{ f1(r.XHp) }}</td>
-  <td>{{ '%.2f'|format(r.GBFB) if r.GBFB is not none else '' }}</td><td>{{ f1(r.GBp) }}</td><td>{{ f1(r.SBp) }}</td>
-  <td>{{ '%.2f'|format(r.PPA) if r.PPA is not none else '' }}</td><td>{{ f1(r.RC) if r.RC else '' }}</td>
-  <td>{{ r3(r.eBA|float) if r.eBA not in ['', none] else '' }}</td>
+  <td>{{ f1(r.SBp) }}</td>
 </tr>
 {% endfor %}
 <tr class="career-row"><td colspan="4" class="left">{{ BC.Years }} Yr{{ 's' if BC.Years != 1 }}</td><td>{{ i(BC.PA) }}</td>
   <td>{{ r3(BC.BAbip) }}</td><td>{{ r3(BC.ISO) }}</td><td>{{ f1(BC.HRp) }}</td><td>{{ f1(BC.SOp) }}</td><td>{{ f1(BC.BBp) }}</td>
-  <td>{{ f1(BC.XBHp) }}</td><td>{{ f1(BC.XHp) }}</td><td>{{ '%.2f'|format(BC.GBFB) if BC.GBFB is not none else '' }}</td><td>{{ f1(BC.GBp) }}</td>
-  <td>{{ f1(BC.SBp) }}</td><td>{{ '%.2f'|format(BC.PPA) if BC.PPA is not none else '' }}</td><td>{{ f1(BC.RC) if BC.RC else '' }}</td><td></td></tr>
+  <td>{{ f1(BC.XBHp) }}</td><td>{{ f1(BC.XHp) }}</td>
+  <td>{{ f1(BC.SBp) }}</td></tr>
 </tbody>
 </table>
 </div>
-<div class="standings-note">BAbip = batting average on balls in play; ISO = SLG &minus; BA; HR%, SO%, BB%, XBH% are per plate appearance; X/H% = extra-base hits per hit; GB/FB and P/PA come from the sim's batted-ball and pitch counts; RC = runs created. eBA (expected batting average) is a WhatIfSports metric (1886 onward).</div>
+<div class="standings-note">BAbip = batting average on balls in play; ISO = SLG &minus; BA; HR%, SO%, BB%, XBH% are per plate appearance; X/H% = extra-base hits per hit; SB% = stolen-base success rate.</div>
 
 {% if x.splits %}
 <h2 class="section-title" id="batting_splits">Batting Splits</h2>

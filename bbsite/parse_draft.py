@@ -41,6 +41,8 @@ NAME_FIXES = {
     "Bevo LeBourveau": "Bevo Lebourveau",
     "Nig Clark": "Nig Clarke",
     "Howie Caton": "Howdy Caton",
+    "Timmy Hendryx": "Tim Hendryx",
+    "Bill Haefnner": "Bill Haeffner",
 }
 # Old/real-life codes people write in "via" notes -> this league's code for that season
 VIA_FIXES = {"CLE": "CLV", "NY1": "NYG"}
@@ -110,7 +112,8 @@ def main(season, draft_path, excl_path=None):
         if pending_team and len(parts) == 1 and split_pick(parts[0]):
             team_txt, pick_txt = pending_team, parts[0]          # team on the line before
         pending_team = None
-        tm = re.match(r"^(.*?)(?:\s+via\s+([A-Z0-9]{2,3}))?\s*$", team_txt.strip())
+        tm = re.match(r"^(.*?)(?:\s+via\s+([A-Z0-9]{2,3}(?:\s*,\s*[A-Z0-9]{2,3})*))?\s*$",
+                      re.sub(r"\s*\([^)]*\)", "", team_txt).strip())       # drop "(owner)"
         if not tm or not team_abbr(tm.group(1), season, eras):
             problems.append(f"round {rnd}: skipped '{line}'")
             continue
@@ -123,7 +126,8 @@ def main(season, draft_path, excl_path=None):
         pick_no += 1
         team = team_abbr(tm.group(1), season, eras)
         picks.append({"Season": season, "Round": rnd, "Pick": pick_no, "TeamAbbr": team["Abbr"],
-                      "Via": via_abbr(tm.group(2), season, eras) if tm.group(2) else "",
+                      "Via": ", ".join(via_abbr(v, season, eras) for v in tm.group(2).split(","))
+                             if tm.group(2) else "",
                       "Player": sp[0], "Pos": sp[1]})
 
     excl = []

@@ -1391,21 +1391,10 @@ def main():
                 players[row["PlayerID"]].setdefault("exclusive", row)
 
     # --- Narrative draft-day trades (multi-asset trades involving picks + players) ---
-    TEAM_LINK_ALIASES = {
-        "Baltimore Orioles": "BLN", "Orioles": "BLN",
-        "Brooklyn Grays": "BRO", "Grays": "BRO",
-        "Cincinnati Red Stockings": "CIN", "Red Stockings": "CIN",
-        "Louisville Colonels": "LOU", "Colonels": "LOU",
-        "Philadelphia Athletics": "PAT", "Athletics": "PAT",
-        "St. Louis Browns": "STL", "Browns": "STL",
-        "Boston Beaneaters": "BSN", "Beaneaters": "BSN",
-        "Chicago White Stockings": "CHC", "White Stockings": "CHC",
-        "Cleveland Blues": "CLV", "Blues": "CLV",
-        "Detroit Wolverines": "DTN", "Wolverines": "DTN",
-        "New York Giants": "NYG", "Giants": "NYG",
-        "Philadelphia Quakers": "PHI", "Quakers": "PHI",
-        "Pittsburgh Alleghenys": "PIT", "Alleghenys": "PIT",
-    }
+    # Full team names (every era in franchises.csv) -> code, for linking team names in trade write-ups
+    TEAM_LINK_ALIASES = {}
+    for _e in team_eras:
+        TEAM_LINK_ALIASES.setdefault(_e["FranchiseName"], _e["Abbr"])
     TRADE_NAME_ALIASES = {"Charlie Radbourne": "Charley Radbourn"}
 
     _team_pattern = re.compile("|".join(re.escape(k) for k in sorted(TEAM_LINK_ALIASES, key=len, reverse=True)))
