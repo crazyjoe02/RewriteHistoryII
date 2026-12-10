@@ -900,8 +900,7 @@ def main():
         ("PO", "Putouts", "{:.0f}", True, None), ("A", "Assists", "{:.0f}", True, None),
         ("DP", "Double Plays Turned", "{:.0f}", True, None), ("FPCT", "Fielding %", "{:.3f}", True, "INN"),
         ("RF9", "Range Factor / 9 Inn", "{:.2f}", True, "INN"), ("GoodPlays", "Good Plays", "{:.0f}", True, None),
-        ("E", "Errors", "{:.0f}", True, None), ("CCS", "Runners Caught Stealing (C)", "{:.0f}", True, None),
-        ("CSP", "Caught Stealing % (C)", "{:.1%}", True, "CATCH"),
+        ("E", "Errors", "{:.0f}", True, None),   # no catcher SB/CS data from WIS, so no CS leaderboards
     ]
 
     def _value(line, key):
@@ -1179,6 +1178,9 @@ def main():
     NAME_ALIASES = {
         "Charlie Bassett": "Charley Bassett",
         "Thomas Esterbrook": "Dude Esterbrook",
+        # WIS lists both 1910s-20s George Burnses as "George Burns", so both share one page
+        "George J. Burns": "George Burns",
+        "George H. Burns": "George Burns",
     }
 
     def resolve_player_name(name):
@@ -1364,6 +1366,18 @@ def main():
 
     for season_key in draft_by_season:
         draft_by_season[season_key].sort(key=lambda r: (r["Round"], r["Pick"]))
+
+    # Players a team kept without drafting them (data/<season>/exclusives.csv)
+    exclusives_by_season = defaultdict(list)
+    for excl_path in sorted(glob.glob(os.path.join(DATA_DIR, "*", "exclusives.csv"))):
+        for row in load_csv(excl_path):
+            row["Season"] = int(row["Season"])
+            row["PlayerID"] = resolve_player_name(row["Player"])
+            team = era_for(row["TeamAbbr"], row["Season"])
+            row["TeamName"] = team["FranchiseName"] if team else row["TeamAbbr"]
+            exclusives_by_season[row["Season"]].append(row)
+            if row["PlayerID"]:
+                players[row["PlayerID"]].setdefault("exclusive", row)
 
     # --- Narrative draft-day trades (multi-asset trades involving picks + players) ---
     TEAM_LINK_ALIASES = {
@@ -2017,7 +2031,18 @@ def main():
               is_preseason=year_is_preseason[season], is_live=year_is_live[season])
 
     for season, picks in draft_by_season.items():
-        write(f"draft/{season}.html", "draft_results.html", season=season, draft_picks=picks)
+        _ex = exclusives_by_season.get(season, [])
+        _ex_groups = []
+        for _lg in ("NL", "AL"):
+            _teams = []
+            for _abbr in sorted({r["TeamAbbr"] for r in _ex if r["League"] == _lg},
+                                key=lambda a: next(r["TeamName"] for r in _ex if r["TeamAbbr"] == a)):
+                _rows = [r for r in _ex if r["TeamAbbr"] == _abbr]
+                _teams.append({"abbr": _abbr, "name": _rows[0]["TeamName"], "players": _rows})
+            if _teams:
+                _ex_groups.append({"league": LEAGUE_NAMES[_lg], "teams": _teams})
+        write(f"draft/{season}.html", "draft_results.html", season=season, draft_picks=picks,
+              exclusive_groups=_ex_groups)
 
     # --- Seasons index page (modeled on baseball-reference.com/leagues/) ---
     SUMMARY_AWARDS = ["MVP", "Cy Young", "Fireman", "Rookie of the Year"]

@@ -397,7 +397,7 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
 <h2 class="section-title" id="postseason_fielding">Postseason Fielding</h2>
 <div class="table-wrap">
 <table class="stats">
-<thead><tr><th>Year</th><th class="left">Team</th><th>Pos</th><th>G</th><th>GS</th><th>Inn</th><th>Ch</th><th>PO</th><th>A</th><th>E</th><th>DP</th><th>Fld%</th><th>RF/9</th><th>PB</th><th>SB</th><th>CS</th><th>C.ERA</th></tr></thead>
+<thead><tr><th>Year</th><th class="left">Team</th><th>Pos</th><th>G</th><th>GS</th><th>Inn</th><th>Ch</th><th>PO</th><th>A</th><th>E</th><th>DP</th><th>Fld%</th><th>RF/9</th></tr></thead>
 <tbody>
 {% for r in ps_fielding_rows %}
 <tr>
@@ -406,9 +406,6 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
   <td>{{ r.Pos }}</td><td>{{ r.GP }}</td><td>{{ r.GS }}</td><td>{{ '%.1f'|format(r.Inn|float) }}</td>
   <td>{{ (r.PO|int) + (r.A|int) + (r.E|int) }}</td><td>{{ r.PO }}</td><td>{{ r.A }}</td><td>{{ r.E }}</td><td>{{ r.DP }}</td>
   <td>{{ r.FPct }}</td><td>{{ '%.2f'|format(r.RF|float) }}</td>
-  {% if r.Pos == 'C' %}<td>{{ r.PB }}</td><td>{{ r.SB }}</td><td>{{ r.CS }}</td><td>{{ '%.2f'|format(r.CERA|float) }}</td>
-  {% elif r.Pos == 'P' %}<td></td><td>{{ r.SB }}</td><td>{{ r.CS }}</td><td></td>
-  {% else %}<td></td><td></td><td></td><td></td>{% endif %}
 </tr>
 {% endfor %}
 </tbody>
@@ -444,7 +441,7 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
 <div class="table-wrap">
 <table class="stats">
 <thead><tr><th>Year</th><th>Age</th><th class="left">Tm</th><th>Lg</th><th>Pos</th><th>G</th><th>GS</th><th>Inn</th><th>Ch</th><th>PO</th><th>A</th><th>E</th><th>DP</th>
-<th>Fld%</th><th>lgFld%</th><th>RF/9</th><th>lgRF9</th><th>RF/G</th><th>+Plays</th><th>&minus;Plays</th><th>PB</th><th>SB</th><th>CS</th><th>CS%</th><th>C.ERA</th><th>PK</th></tr></thead>
+<th>Fld%</th><th>lgFld%</th><th>RF/9</th><th>lgRF9</th><th>RF/G</th><th>+Plays</th><th>&minus;Plays</th></tr></thead>
 <tbody>
 {% for r in fielding_rows %}
 <tr{{ rowstyle(r) }}>
@@ -454,9 +451,6 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
   <td>{{ r.Ch }}</td><td>{{ i(r.PO) }}</td><td>{{ i(r.A) }}</td><td>{{ i(r.E) }}</td><td>{{ i(r.DP) }}</td>
   <td>{{ r3((r.FPct or 0)|float) }}</td><td>{{ r3(r.lgFld) }}</td><td>{{ '%.2f'|format(r.RF9) }}</td><td>{{ '%.2f'|format(r.lgRF9) if r.lgRF9 is not none else '' }}</td>
   <td>{{ '%.2f'|format(r.RFG) }}</td><td>{{ i(r.GoodPlays) }}</td><td>{{ i(r.PoorPlays) }}</td>
-  {% if r.Pos == 'C' %}<td>{{ i(r.PB) }}</td><td>{{ i(r.SB) }}</td><td>{{ i(r.CS) }}</td><td>{{ '%.0f%%'|format(r.CSp) if r.CSp is not none else '' }}</td><td>{{ '%.2f'|format((r.CERA or 0)|float) }}</td>
-  {% else %}<td></td><td>{{ i(r.SB) if r.Pos == 'P' else '' }}</td><td>{{ i(r.CS) if r.Pos == 'P' else '' }}</td><td></td><td></td>{% endif %}
-  <td>{{ i(r.PK) if r.Pos in ['P','C'] else '' }}</td>
 </tr>
 {% endfor %}
 {% for pos, tot in fielding_career_by_pos.items() %}
@@ -464,9 +458,7 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
   <td>{{ i((tot.PO|float) + (tot.A|float) + (tot.E|float)) }}</td><td>{{ i(tot.PO) }}</td><td>{{ i(tot.A) }}</td><td>{{ i(tot.E) }}</td><td>{{ i(tot.DP) }}</td>
   <td>{{ r3(tot.FPct|float) }}</td><td></td><td>{{ '%.2f'|format(tot.RF|float) }}</td><td></td>
   <td>{{ '%.2f'|format(((tot.PO|float) + (tot.A|float)) / (tot.GP|float)) if tot.GP else '' }}</td><td>{{ i(tot.GoodPlays) if tot.GoodPlays is defined else '' }}</td><td>{{ i(tot.PoorPlays) if tot.PoorPlays is defined else '' }}</td>
-  {% if pos == 'C' %}<td>{{ i(tot.PB) }}</td><td>{{ i(tot.SB) }}</td><td>{{ i(tot.CS) }}</td><td>{{ '%.0f%%'|format(100 * (tot.CS|float) / ((tot.SB|float) + (tot.CS|float))) if ((tot.SB|float) + (tot.CS|float)) else '' }}</td><td>{{ '%.2f'|format(tot.CERA|float) }}</td>
-  {% else %}<td></td><td>{{ i(tot.SB) if pos == 'P' else '' }}</td><td>{{ i(tot.CS) if pos == 'P' else '' }}</td><td></td><td></td>{% endif %}
-  <td>{{ i(tot.PK) if pos in ['P','C'] else '' }}</td></tr>
+</tr>
 {% endfor %}
 </tbody>
 </table>

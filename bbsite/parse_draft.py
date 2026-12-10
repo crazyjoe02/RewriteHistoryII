@@ -1,0 +1,167 @@
+"""Turn a pasted draft thread into data/<season>/draft.csv (and exclusives.csv).
+
+Usage:  python parse_draft.py SEASON DRAFT.txt [EXCLUSIVES.txt]
+
+DRAFT.txt is the draft as copied from the WIS forum:
+    Round 1
+    Team	Pick
+    New York Yankees via PHI	Babe Ruth, OF
+    Boston Red Sox	Tris Speakers, OF
+    ...
+Forum clutter (post dates, "crazyjoe02", "Posts:", notes) is ignored, a team and
+its pick may be on one line or two, and slots that only hold a deadline
+("4PM 11/1") are skipped. "X via ABC" means X made the pick with ABC's slot.
+
+EXCLUSIVES.txt lists players a team kept without drafting them:
+    National League
+    Boston Braves - FINAL (23)
+    1B George Sisler
+    ...
+Player names are corrected to the spelling used in the stats where a fix is
+listed in NAME_FIXES below; names the stats don't have are reported.
+"""
+import csv, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(HERE, "data")
+sys.path.insert(0, HERE)
+from parse_standings import clean_name, eras_for  # noqa: E402
+
+# Draft-thread spelling -> spelling in the WIS stats
+NAME_FIXES = {
+    "Tris Speakers": "Tris Speaker",
+    "Heine Groh": "Heinie Groh",
+    "Jeff Pffeffer": "Jeff Pfeffer",
+    "Frank MIller": "Frank Miller",
+    "Jim Bagby, Sr.": "Jim Bagby Sr.",
+    "Sweetbread Bailey": "Sweetbreads Bailey",
+    "Marv Goodwill": "Marv Goodwin",
+    "Chuck Gandil": "Chick Gandil",
+    "Greasy Neal": "Greasy Neale",
+    "Bevo LeBourveau": "Bevo Lebourveau",
+    "Nig Clark": "Nig Clarke",
+    "Howie Caton": "Howdy Caton",
+}
+# Old/real-life codes people write in "via" notes -> this league's code for that season
+VIA_FIXES = {"CLE": "CLV", "NY1": "NYG"}
+
+POS = r"(P|C|1B|2B|3B|SS|LF|CF|RF|OF|DH|IF|UT)"
+
+
+def team_abbr(name, season, eras):
+    wanted = clean_name(re.sub(r"\s*-\s*FINAL.*$", "", name).strip())
+    active = eras_for(season, eras)
+    match = [e for e in active if e["FranchiseName"].lower() == wanted]
+    if not match:
+        fids = {e["FranchiseID"] for e in eras if e["FranchiseName"].lower() == wanted}
+        match = [e for e in active if e["FranchiseID"] in fids]
+    return match[0] if len(match) == 1 else None
+
+
+def via_abbr(code, season, eras):
+    code = code.strip().upper()
+    active = {e["Abbr"] for e in eras_for(season, eras)}
+    if code in active:
+        return code
+    return VIA_FIXES.get(code, code)
+
+
+def split_pick(text):
+    """'Babe Ruth, OF' / 'Ivy Griffin,1B' / 'Lefty Leifield. P' -> (name, pos)."""
+    m = re.match(rf"^(.*?)[,.]\s*{POS}\s*$", text.strip())
+    if not m:
+        return None
+    name = NAME_FIXES.get(m.group(1).strip(), m.group(1).strip())
+    if name.endswith(","):
+        name = name[:-1]
+    return name, m.group(2)
+
+
+def known_names(season):
+    names = set()
+    for f in ("batting.csv", "pitching.csv"):
+        p = os.path.join(DATA, str(season), f)
+        if os.path.exists(p):
+            for r in csv.DictReader(open(p, encoding="utf-8")):
+                last, _, first = r["Player"].partition(",")
+                names.add(f"{first.strip()} {last.strip()}".strip())
+    return names
+
+
+def main(season, draft_path, excl_path=None):
+    season = int(season)
+    eras = list(csv.DictReader(open(os.path.join(DATA, "franchises.csv"), encoding="utf-8")))
+    team_names = sorted({e["FranchiseName"] for e in eras} | {"New York Giants"}, key=len, reverse=True)
+    picks, problems = [], []
+    rnd, pick_no, pending_team = None, 0, None
+    for raw in open(draft_path, encoding="utf-8"):
+        line = raw.strip()
+        m = re.match(r"^Round\s+(\d+)", line)
+        if m:
+            rnd, pick_no, pending_team = int(m.group(1)), 0, None
+            continue
+        if rnd is None or not line or line.startswith("Team") or line.startswith("**") \
+                or re.search(r"\(edited\)|^Posts:|Hall of Famer|^crazyjoe02$", line):
+            continue
+        parts = [p for p in re.split(r"\t+", line) if p.strip()]
+        team_txt, pick_txt = (parts[0], parts[1] if len(parts) > 1 else None)
+        if pending_team and len(parts) == 1 and split_pick(parts[0]):
+            team_txt, pick_txt = pending_team, parts[0]          # team on the line before
+        pending_team = None
+        tm = re.match(r"^(.*?)(?:\s+via\s+([A-Z0-9]{2,3}))?\s*$", team_txt.strip())
+        if not tm or not team_abbr(tm.group(1), season, eras):
+            problems.append(f"round {rnd}: skipped '{line}'")
+            continue
+        if pick_txt is None:
+            pending_team = team_txt                              # pick follows on the next line
+            continue
+        sp = split_pick(pick_txt)
+        if not sp:
+            continue                                             # deadline note, no pick made
+        pick_no += 1
+        team = team_abbr(tm.group(1), season, eras)
+        picks.append({"Season": season, "Round": rnd, "Pick": pick_no, "TeamAbbr": team["Abbr"],
+                      "Via": via_abbr(tm.group(2), season, eras) if tm.group(2) else "",
+                      "Player": sp[0], "Pos": sp[1]})
+
+    excl = []
+    if excl_path:
+        league, team = "", None
+        for raw in open(excl_path, encoding="utf-8"):
+            line = raw.strip()
+            if not line or line == "Exclusives":
+                continue
+            if line in ("National League", "American League"):
+                league = "NL" if line.startswith("National") else "AL"
+                continue
+            m = re.match(rf"^{POS}\s+(.+)$", line)
+            if m and team:
+                name = NAME_FIXES.get(m.group(2).strip(), m.group(2).strip())
+                excl.append({"Season": season, "League": league, "TeamAbbr": team["Abbr"],
+                             "Pos": m.group(1), "Player": name})
+                continue
+            team = team_abbr(line, season, eras)
+            if not team:
+                problems.append(f"exclusives: skipped '{line}'")
+
+    d = os.path.join(DATA, str(season))
+    with open(os.path.join(d, "draft.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["Season", "Round", "Pick", "TeamAbbr", "Via", "Player", "Pos"])
+        w.writeheader(); w.writerows(picks)
+    print(f"wrote data/{season}/draft.csv ({len(picks)} picks, {max((p['Round'] for p in picks), default=0)} rounds)")
+    if excl:
+        with open(os.path.join(d, "exclusives.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=["Season", "League", "TeamAbbr", "Pos", "Player"])
+            w.writeheader(); w.writerows(excl)
+        print(f"wrote data/{season}/exclusives.csv ({len(excl)} players)")
+
+    names = known_names(season)
+    for r in picks + excl:
+        if r["Player"] not in names:
+            problems.append(f"no {season} stats for '{r['Player']}' ({r['TeamAbbr']})")
+    for p in problems:
+        print("CHECK:", p)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

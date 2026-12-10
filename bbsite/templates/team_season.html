@@ -168,7 +168,6 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
     <tr>
         <th class="left">Player</th><th>Pos</th><th>GP</th><th>GS</th><th>Inn</th>
         <th>E</th><th>PO</th><th>A</th><th>DP</th><th>F.Pct</th><th>RF</th>
-        <th>SB</th><th>CS</th><th>C.ERA</th><th>PB</th><th>PK</th>
     </tr>
     </thead>
     <tbody>
@@ -179,8 +178,6 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
         <td>{{ p.GP }}</td><td>{{ p.GS }}</td><td>{{ '%.1f'|format(p.Inn|float) }}</td>
         <td>{{ p.E }}</td><td>{{ p.PO }}</td><td>{{ p.A }}</td><td>{{ p.DP }}</td>
         <td>{{ '%.3f'|format(p.FPct|float) }}</td><td>{{ '%.2f'|format(p.RF|float) }}</td>
-        <td>{{ p.SB }}</td><td>{{ p.CS }}</td><td>{{ '%.2f'|format(p.CERA|float) }}</td>
-        <td>{{ p.PB }}</td><td>{{ p.PK }}</td>
     </tr>
     {% endfor %}
     </tbody>
@@ -191,16 +188,13 @@ See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this sit
         <td>{{ fielding_totals.GP }}</td><td>{{ fielding_totals.GS }}</td><td>{{ '%.1f'|format(fielding_totals.Inn) }}</td>
         <td>{{ fielding_totals.E }}</td><td>{{ fielding_totals.PO }}</td><td>{{ fielding_totals.A }}</td><td>{{ fielding_totals.DP }}</td>
         <td>{{ '%.3f'|format(fielding_totals.FPct) }}</td><td>{{ '%.2f'|format(fielding_totals.RF) }}</td>
-        <td>{{ fielding_totals.SB }}</td><td>{{ fielding_totals.CS }}</td><td>&mdash;</td>
-        <td>{{ fielding_totals.PB }}</td><td>{{ fielding_totals.PK }}</td>
     </tr>
     </tfoot>
     {% endif %}
 </table>
 </div>
 <div class="standings-note">Team Totals: counting stats are column sums; F.Pct and RF are re-derived from the
-summed PO/A/E/Inn (not averaged per player). C.ERA isn't shown for the team total since it's specific to
-each individual catcher's time behind the plate and isn't meaningfully combinable across players.</div>
+summed PO/A/E/Inn (not averaged per player).</div>
 {% endif %}
 
 {% if playoff_batters %}
@@ -264,7 +258,6 @@ each individual catcher's time behind the plate and isn't meaningfully combinabl
     <tr>
         <th class="left">Player</th><th>Pos</th><th>GP</th><th>GS</th><th>Inn</th>
         <th>E</th><th>PO</th><th>A</th><th>DP</th><th>F.Pct</th><th>RF</th>
-        <th>SB</th><th>CS</th><th>C.ERA</th><th>PB</th><th>PK</th>
     </tr>
     </thead>
     <tbody>
@@ -275,8 +268,6 @@ each individual catcher's time behind the plate and isn't meaningfully combinabl
         <td>{{ p.GP }}</td><td>{{ p.GS }}</td><td>{{ '%.1f'|format(p.Inn|float) }}</td>
         <td>{{ p.E }}</td><td>{{ p.PO }}</td><td>{{ p.A }}</td><td>{{ p.DP }}</td>
         <td>{{ '%.3f'|format(p.FPct|float) }}</td><td>{{ '%.2f'|format(p.RF|float) }}</td>
-        <td>{{ p.SB }}</td><td>{{ p.CS }}</td><td>{{ '%.2f'|format(p.CERA|float) }}</td>
-        <td>{{ p.PB }}</td><td>{{ p.PK }}</td>
     </tr>
     {% endfor %}
     </tbody>
