@@ -71,7 +71,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Kennedy, Monte",STL,NL,1950,P,48,0,61.2,0,1,2,0,0,0,1.000,.44,,,,,,
 "Zarilla, Al",STL,NL,1950,RF,12,4,51.0,0,13,1,0,0,0,1.000,2.47,,,,,,
 "Morgan, Bobby",STL,NL,1950,2B,6,6,49.0,0,19,17,4,0,2,1.000,6.61,,,,,,
-"Leonard, Dutch",STL,NL,1950,P,57,0,48.0,0,0,1,0,0,0,1.000,.19,,,,,,
+"Leonard, Dutch #2",STL,NL,1950,P,57,0,48.0,0,0,1,0,0,0,1.000,.19,,,,,,
 "Munger, Red",STL,NL,1950,P,33,0,46.1,0,3,3,0,0,0,1.000,1.17,,,,,,
 "Andujar, Joaquiin",STL,NL,2026,P,46,0,42.1,0,2,0,0,0,0,1.000,.43,,,,,,Y
 "Herr, Tommy",STL,NL,2026,2B,15,0,42.0,0,16,14,4,0,0,1.000,6.43,,,,,,Y
@@ -364,7 +364,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Bauer, Hank",NYY,AL,1950,LF,4,3,28.0,0,3,0,0,0,0,1.000,.96,,,,,,
 "Jensen, Jackie",NYY,AL,1950,LF,5,1,20.0,0,5,0,0,0,0,1.000,2.25,,,,,,
 "Woodling, Gene",NYY,AL,1950,CF,3,1,11.2,0,4,0,0,0,0,1.000,3.09,,,,,,
-"Johnson, Don",NYY,AL,1950,P,3,0,2.2,0,0,0,0,0,0,.000,.00,,,,,,
+"Johnson, Don #2",NYY,AL,1950,P,3,0,2.2,0,0,0,0,0,0,.000,.00,,,,,,
 "Niarhos, Gus",NYY,AL,1950,C,2,0,2.0,0,2,0,0,0,0,1.000,9.00,,,,,,
 "Johnson, Billy",NYY,AL,1950,2B,1,0,2.0,0,0,2,0,0,0,1.000,9.00,,,,,,
 "Dimaggio, Dom",NYY,AL,1950,RF,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,

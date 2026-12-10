@@ -68,7 +68,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Wilks, Ted",STL,NL,1951,P,87,0,78.0,0,4,10,0,0,0,1.000,1.62,,,,,,
 "Gorman, Nolan",STL,NL,2026,SS,10,10,76.0,2,21,27,5,0,0,.960,5.68,,,,,,Y
 "O'Neill, Tyler",STL,NL,2026,1B,9,9,76.0,0,80,7,2,0,2,1.000,10.30,,,,,,Y
-"Leonard, Dutch",STL,NL,1951,P,77,0,67.2,0,1,6,0,0,0,1.000,.93,,,,,,
+"Leonard, Dutch #2",STL,NL,1951,P,77,0,67.2,0,1,6,0,0,0,1.000,.93,,,,,,
 "Musial, Stan",STL,NL,1951,2B,8,8,60.0,6,24,11,1,0,0,.854,5.25,,,,,,
 "Rondon, Jose",STL,NL,2026,2B,7,7,54.0,2,21,25,5,0,1,.958,7.67,,,,,,Y
 "O'Neill, Tyler",STL,NL,2026,RF,17,3,53.2,1,14,0,0,0,2,.933,2.35,,,,,,Y
@@ -385,7 +385,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Majeski, Hank",NYY,AL,1951,3B,46,0,84.1,0,13,24,3,0,0,1.000,3.95,,,,,,
 "McDermott, Mickey",NYY,AL,1951,P,57,0,75.2,1,2,5,1,0,2,.875,.83,,,,,,
 "Dimaggio, Joe",NYY,AL,1951,RF,11,8,74.0,0,12,0,0,1,0,1.000,1.46,,,,,,
-"Johnson, Don",NYY,AL,1951,P,49,0,60.1,0,1,2,0,0,0,1.000,.45,,,,,,
+"Johnson, Don #2",NYY,AL,1951,P,49,0,60.1,0,1,2,0,0,0,1.000,.45,,,,,,
 "McDonald, Jim",NYY,AL,1951,P,41,0,55.2,1,1,1,0,0,0,.667,.32,,,,,,
 "Dimaggio, Joe",NYY,AL,1951,CF,21,0,43.0,1,15,0,0,0,0,.938,3.14,,,,,,
 "Friend, Bob",NYY,AL,1951,P,25,0,34.2,0,0,1,0,0,0,1.000,.26,,,,,,

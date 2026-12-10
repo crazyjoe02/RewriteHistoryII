@@ -84,7 +84,9 @@ def known_names(season):
         if os.path.exists(p):
             for r in csv.DictReader(open(p, encoding="utf-8")):
                 last, _, first = r["Player"].partition(",")
-                names.add(f"{first.strip()} {last.strip()}".strip())
+                mark = re.search(r"\s*(#\d+)$", first)
+                names.add(f"{first[:mark.start()].strip()} {last.strip()} {mark.group(1)}" if mark
+                          else f"{first.strip()} {last.strip()}".strip())
     return names
 
 
@@ -143,6 +145,20 @@ def main(season, draft_path, excl_path=None):
             team = team_abbr(line, season, eras)
             if not team:
                 problems.append(f"exclusives: skipped '{line}'")
+
+    # Same-name players told apart in data/player_splits.csv (e.g. "Sam Jones" 1919 CLV -> Sad Sam Jones)
+    sp_path = os.path.join(DATA, "player_splits.csv")
+    if os.path.exists(sp_path):
+        splits = {(int(r["Season"]), r["Team"], r["Player"]): r["NewName"]
+                  for r in csv.DictReader(open(sp_path, encoding="utf-8"))}
+        for r in picks + excl:
+            first, _, last = r["Player"].rpartition(" ")
+            new = splits.get((season, r["TeamAbbr"], f"{last}, {first}"))
+            if new:
+                l, _, f_ = new.partition(",")
+                mark = re.search(r"\s*(#\d+)$", f_)
+                r["Player"] = (f"{f_[:mark.start()].strip()} {l.strip()} {mark.group(1)}" if mark
+                               else f"{f_.strip()} {l.strip()}")
 
     d = os.path.join(DATA, str(season))
     with open(os.path.join(d, "draft.csv"), "w", newline="", encoding="utf-8") as f:

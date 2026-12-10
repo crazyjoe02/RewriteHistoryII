@@ -21,6 +21,9 @@ Site conventions applied:
   * WIS roster-filler players (modern card years such as 2026 with no prospect
     tag) are skipped: they get no season stats or player pages.
   * Innings are written baseball-style (WIS "x.3" / "x.7" -> "x.1" / "x.2").
+  * Two different players WIS lists under one name are told apart with
+    data/player_splits.csv (Season,Team,Player,NewName), e.g. the two
+    George Burnses -> "Burns, George J." (CIN/NYY/BOS) and "Burns, George H." (DET).
   * Only seasons present in the file are rewritten; other files are untouched.
 """
 import csv, os, re, sys
@@ -57,6 +60,11 @@ def main(path):
     eras = list(csv.DictReader(open(os.path.join(DATA, "franchises.csv"), encoding="utf-8")))
 
     team_cache, problems = {}, set()
+    splits = {}
+    sp_path = os.path.join(DATA, "player_splits.csv")
+    if os.path.exists(sp_path):
+        for r in csv.DictReader(open(sp_path, encoding="utf-8")):
+            splits[(int(r["Season"]), r["Team"], r["Player"])] = r["NewName"]
     playoff_teams = defaultdict(set)
     pr_path = os.path.join(DATA, "postseason_results.csv")
     if os.path.exists(pr_path):
@@ -111,6 +119,7 @@ def main(path):
             continue
         rec["Prospect"] = "Y" if prospect else ""
         rec["Team"] = team["Abbr"]
+        rec["Player"] = splits.get((season, team["Abbr"], rec["Player"]), rec["Player"])
         if section.startswith("postseason"):
             if team["Abbr"] not in playoff_teams.get(season, ()):
                 continue                      # not a playoff team: WIS shows other numbers here

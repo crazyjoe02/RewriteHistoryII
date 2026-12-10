@@ -284,7 +284,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Rice, Sam",CLV,AL,1934,CF,27,23,197.0,2,53,1,1,0,3,.964,2.47,,,,,,
 "Adams, Sparky",CLV,AL,1934,3B,25,23,193.2,2,23,47,3,0,3,.972,3.25,,,,,,
 "Broaca, Johnny",CLV,AL,1934,P,32,0,192.0,0,7,8,0,0,3,1.000,.70,,,,,,
-"Jones, Sam",CLV,AL,1934,P,32,0,191.0,0,6,13,1,0,2,1.000,.90,,,,,,
+"Jones, Sad Sam",CLV,AL,1934,P,32,0,191.0,0,6,13,1,0,2,1.000,.90,,,,,,
 "Maggard, Gerry",CLV,AL,2026,LF,18,16,138.0,2,28,1,0,0,0,.935,1.89,,,,,,Y
 "Rice, Sam",CLV,AL,1934,LF,22,13,137.1,2,35,0,0,0,1,.946,2.29,,,,,,
 "Stewart, Lefty",CLV,AL,1934,P,103,0,123.1,1,10,4,0,0,1,.933,1.02,,,,,,
@@ -471,7 +471,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Newsom, Bobo",WSH,AL,1934,P,70,0,148.0,0,5,8,0,0,2,1.000,.79,,,,,,
 "Mahaffey, Roy",WSH,AL,1934,P,100,0,121.1,4,6,9,1,0,1,.789,1.11,,,,,,
 "Travis, Cecil",WSH,AL,1934,3B,55,0,120.2,2,11,34,3,0,0,.957,3.36,,,,,,
-"Leonard, Dutch",WSH,AL,1934,P,54,0,108.1,0,3,12,0,1,0,1.000,1.25,,,,,,
+"Leonard, Dutch #2",WSH,AL,1934,P,54,0,108.1,0,3,12,0,1,0,1.000,1.25,,,,,,
 "Haas, Mule",WSH,AL,1934,CF,42,0,105.2,1,35,0,0,0,0,.972,2.98,,,,,,
 "Fischer, Carl",WSH,AL,1934,P,83,0,86.2,0,8,4,0,0,4,1.000,1.25,,,,,,
 "Klein, Chuck",WSH,AL,1934,RF,18,6,76.0,0,13,0,0,1,0,1.000,1.54,,,,,,

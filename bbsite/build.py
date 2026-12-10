@@ -55,11 +55,25 @@ def slugify_manager(name):
 
 
 def display_name(raw):
-    """Convert 'Last, First' -> 'First Last' for display."""
+    """Convert 'Last, First' -> 'First Last' for display. A trailing '#2' marks a
+    second player with the same name (data/player_splits.csv); it is kept at the
+    end of the name ('Dutch Leonard #2') so each player gets his own page, and
+    write() removes it from the finished HTML."""
     if "," in raw:
         last, first = [p.strip() for p in raw.split(",", 1)]
+        mark = re.search(r"\s*(#\d+)$", first)
+        if mark:
+            return f"{first[:mark.start()].strip()} {last} {mark.group(1)}"
         return f"{first} {last}"
     return raw
+
+
+_SAME_NAME_MARK = re.compile(r"(?<=[A-Za-z.']) #[2-9](?=[<\"\s,|)\]]|$)")
+
+
+def hide_name_marks(text):
+    """'Dutch Leonard #2' -> 'Dutch Leonard' in page output (pages/IDs stay separate)."""
+    return _SAME_NAME_MARK.sub("", text)
 
 
 def last_name_of(raw):
@@ -305,7 +319,7 @@ def main():
         ctx["root"] = "../" * depth if depth else "./"
         tmpl = env.get_template(template_name)
         with open(full_path, "w", encoding="utf-8") as f:
-            f.write(tmpl.render(**ctx))
+            f.write(hide_name_marks(tmpl.render(**ctx)))
 
     # --- Home page (latest season standings; data written later once postseason data is ready) ---
 
@@ -1178,9 +1192,6 @@ def main():
     NAME_ALIASES = {
         "Charlie Bassett": "Charley Bassett",
         "Thomas Esterbrook": "Dude Esterbrook",
-        # WIS lists both 1910s-20s George Burnses as "George Burns", so both share one page
-        "George J. Burns": "George Burns",
-        "George H. Burns": "George Burns",
     }
 
     def resolve_player_name(name):
@@ -1545,6 +1556,12 @@ def main():
                     f'<a href="../teams/{hub_abbr.get(t["ToTeamAbbr"], t["ToTeamAbbr"])}/index.html">{t["ToTeamName"]}</a>.')
             trade_entries.append({"season": t["Season"], "html": html})
 
+        # Exclusives: kept by a team at the start of the league without being drafted
+        ex = pdata.get("exclusive")
+        if ex:
+            trade_entries.insert(0, {"season": ex["Season"], "html":
+                f'Exclusive assigned to <a href="../teams/{hub_for(ex["TeamAbbr"], ex["Season"])}/index.html">'
+                f'{ex["TeamName"]}</a> in the <a href="../draft/{ex["Season"]}.html">{ex["Season"]} Draft</a>.'})
         # Interleave by season: draft pick(s) for a season, then trade(s) for that season.
         tx_seasons = sorted(set(d["Season"] for d in draft_picks) | set(e["season"] for e in trade_entries))
         transactions = []
@@ -1781,8 +1798,10 @@ def main():
         else:
             live_games = [rec["W"] + rec["L"] for (abbr, s), rec in live_standings_by_season_team.items() if s == season]
             total_team_games += max(live_games, default=162)
-    career_min_ab = int(round(3.1 * total_team_games))
-    career_min_ip = total_team_games
+    # Baseball-Reference career minimums (3,000 PA for rate stats, 1,000 IP for ERA/WHIP);
+    # early in a league's history, scale down to 3.1 AB / 1 IP per team game.
+    career_min_ab = min(3000, int(round(3.1 * total_team_games)))
+    career_min_ip = min(1000, total_team_games)
 
     career_batting_pool = []
     career_pitching_pool = []
@@ -2176,6 +2195,8 @@ def main():
 
     search_index_path = os.path.join(SITE_DIR, "static", "search-index.json")
     os.makedirs(os.path.dirname(search_index_path), exist_ok=True)
+    for e_ in search_entries:
+        e_["name"] = hide_name_marks(e_.get("name", ""))
     with open(search_index_path, "w", encoding="utf-8") as f:
         json.dump(search_entries, f)
 

@@ -223,7 +223,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Harder, Mel",CLV,AL,1933,P,63,0,261.0,2,9,18,0,6,0,.931,.93,,,,,,
 "Stewart, Lefty",CLV,AL,1933,P,64,0,228.1,0,6,18,1,0,0,1.000,.95,,,,,,
 "Allen, Johnny",CLV,AL,1933,P,36,0,217.0,0,12,14,2,0,3,1.000,1.08,,,,,,
-"Jones, Sam",CLV,AL,1933,P,36,0,215.0,3,7,12,0,0,2,.864,.80,,,,,,
+"Jones, Sad Sam",CLV,AL,1933,P,36,0,215.0,3,7,12,0,0,2,.864,.80,,,,,,
 "Botos, Caleb",CLV,AL,2026,CF,23,22,194.0,1,62,1,0,0,3,.984,2.92,,,,,,Y
 "Satterfield, Reggie",CLV,AL,2026,3B,29,20,194.0,2,20,40,5,4,0,.968,2.78,,,,,,Y
 "Bone, Jake",CLV,AL,2026,CF,26,20,188.0,0,66,1,0,0,1,1.000,3.21,,,,,,Y
@@ -473,7 +473,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Mahaffey, Roy",WSH,AL,1933,P,28,0,78.0,0,4,3,1,0,1,1.000,.81,,,,,,
 "Earnshaw, George",WSH,AL,1933,P,34,0,69.2,0,3,9,0,2,0,1.000,1.55,,,,,,
 "Farrell, Doc",WSH,AL,1933,2B,12,6,57.1,0,18,21,6,0,1,1.000,6.12,,,,,,
-"Leonard, Dutch",WSH,AL,1933,P,60,0,50.0,0,3,2,0,0,0,1.000,.90,,,,,,
+"Leonard, Dutch #2",WSH,AL,1933,P,60,0,50.0,0,3,2,0,0,0,1.000,.90,,,,,,
 "Boken, Bob",WSH,AL,1933,2B,13,2,38.0,1,10,18,1,0,2,.966,6.63,,,,,,
 "Miller, Bing",WSH,AL,1933,RF,13,0,18.0,0,5,0,0,0,0,1.000,2.50,,,,,,
 "Boken, Bob",WSH,AL,1933,3B,8,0,15.0,0,0,4,1,0,0,1.000,2.40,,,,,,

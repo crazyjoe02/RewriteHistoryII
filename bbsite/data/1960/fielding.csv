@@ -156,7 +156,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Williams, Ted",BOS,AL,1960,LF,103,102,913.0,4,237,3,0,0,10,.984,2.37,,,,,,
 "Chiti, Harry",BOS,AL,1960,C,108,99,880.0,12,493,18,1,0,0,.977,5.23,,,,,,
 "Landrith, Hobie",BOS,AL,1960,C,72,63,564.0,2,316,19,1,0,0,.994,5.35,,,,,,
-"Smith, Al",BOS,AL,1960,LF,49,49,407.0,3,91,0,0,4,0,.968,2.01,,,,,,
+"Smith, Al #2",BOS,AL,1960,LF,49,49,407.0,3,91,0,0,4,0,.968,2.01,,,,,,
 "Monbouquette, Bill",BOS,AL,1960,P,42,0,283.0,0,6,11,2,0,2,1.000,.54,,,,,,
 "Brewer, Tom",BOS,AL,1960,P,42,0,251.1,0,10,18,1,4,0,1.000,1.00,,,,,,
 "Conley, Gene",BOS,AL,1960,P,39,0,236.0,9,8,12,1,0,3,.690,.76,,,,,,
@@ -171,7 +171,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Stigman, Dick",BOS,AL,1960,P,34,0,48.0,0,3,0,0,0,0,1.000,.56,,,,,,
 "Runnels, Pete",BOS,AL,1960,2B,5,5,43.0,1,14,13,6,0,0,.964,5.65,,,,,,
 "Moore, Ray",BOS,AL,1960,P,40,0,35.2,0,1,2,0,0,0,1.000,.76,,,,,,
-"Smith, Al",BOS,AL,1960,RF,13,3,34.0,0,6,0,0,0,0,1.000,1.59,,,,,,
+"Smith, Al #2",BOS,AL,1960,RF,13,3,34.0,0,6,0,0,0,0,1.000,1.59,,,,,,
 "Henry, Bill",BOS,AL,1960,P,32,0,31.0,0,2,2,0,0,0,1.000,1.16,,,,,,
 "Maxwell, Charlie",BOS,AL,1960,LF,11,0,19.0,0,1,0,0,0,0,1.000,.47,,,,,,
 "Kemmerer, Russ",BOS,AL,1960,P,7,0,9.1,0,0,0,0,0,0,.000,.00,,,,,,
@@ -229,7 +229,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Green, Pumpsie",CLV,AL,1960,2B,26,13,142.2,2,41,29,3,0,5,.972,4.42,,,,,,
 "Stobbs, Chuck",CLV,AL,1960,P,86,0,124.2,0,6,2,0,0,0,1.000,.58,,,,,,
 "Lee, Don",CLV,AL,1960,P,30,0,100.1,0,3,8,0,0,0,1.000,.99,,,,,,
-"Averill, Earl",CLV,AL,1960,LF,18,8,99.0,2,21,0,0,0,0,.913,1.91,,,,,,
+"Averill Jr., Earl",CLV,AL,1960,LF,18,8,99.0,2,21,0,0,0,0,.913,1.91,,,,,,
 "Locke, Bobby",CLV,AL,1960,P,66,0,88.1,0,2,5,0,0,0,1.000,.71,,,,,,
 "Latman, Barry",CLV,AL,1960,P,55,0,75.0,0,4,4,0,0,0,1.000,.96,,,,,,
 "Snyder, Russ",CLV,AL,1960,RF,23,3,62.0,0,14,1,0,0,0,1.000,2.18,,,,,,
@@ -238,16 +238,16 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Dela Hoz, Mike",CLV,AL,1960,SS,11,2,48.0,1,10,20,4,0,2,.968,5.63,,,,,,
 "Dark, Alvin",CLV,AL,1960,2B,2,2,17.2,0,5,4,1,0,1,1.000,4.58,,,,,,
 "Snyder, Russ",CLV,AL,1960,LF,8,0,17.0,0,3,0,0,0,0,1.000,1.59,,,,,,
-"Averill, Earl",CLV,AL,1960,3B,8,0,14.2,0,5,5,1,0,0,1.000,6.14,,,,,,
+"Averill Jr., Earl",CLV,AL,1960,3B,8,0,14.2,0,5,5,1,0,0,1.000,6.14,,,,,,
 "Dela Hoz, Mike",CLV,AL,1960,3B,8,0,11.0,0,1,2,1,0,0,1.000,2.45,,,,,,
-"Averill, Earl",CLV,AL,1960,C,4,0,8.2,0,5,0,0,0,0,1.000,5.19,,,,,,
+"Averill Jr., Earl",CLV,AL,1960,C,4,0,8.2,0,5,0,0,0,0,1.000,5.19,,,,,,
 "Kindall, Jerry",CLV,AL,1960,SS,2,0,6.0,0,2,1,1,0,0,1.000,4.50,,,,,,
 "Dark, Alvin",CLV,AL,1960,1B,4,0,5.0,0,5,0,1,0,0,1.000,9.00,,,,,,
 "Cueto, Johnny",CLV,AL,2026,P,3,0,4.2,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Marcum, Shaun",CLV,AL,2026,P,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Taylor, Tony",CLV,AL,1960,3B,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Dark, Alvin",CLV,AL,1960,CF,2,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
-"Averill, Earl",CLV,AL,1960,RF,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
+"Averill Jr., Earl",CLV,AL,1960,RF,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Dark, Alvin",CLV,AL,1960,RF,1,0,1.0,0,1,0,0,0,0,1.000,9.00,,,,,,
 "Dark, Alvin",CLV,AL,1960,LF,1,0,1.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Grant, Mudcat",CLV,AL,1960,P,5,0,30.0,0,0,4,0,0,1,1.000,1.20,,,,,,
@@ -258,7 +258,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Virdon, Bill",PIT,NL,1960,CF,108,100,873.0,8,246,3,0,5,0,.969,2.57,,,,,,
 "Skinner, Bob",PIT,NL,1960,LF,84,73,678.1,2,173,4,0,1,2,.989,2.35,,,,,,
 "Clemente, Roberto",PIT,NL,1960,LF,80,80,666.1,7,164,3,0,0,0,.960,2.26,,,,,,
-"Smith, Hal",PIT,NL,1960,C,108,70,657.2,2,332,23,0,0,0,.994,4.86,,,,,,
+"Smith, Hal #2",PIT,NL,1960,C,108,70,657.2,2,332,23,0,0,0,.994,4.86,,,,,,
 "Clemente, Roberto",PIT,NL,1960,RF,62,61,519.2,3,106,2,0,0,3,.973,1.87,,,,,,
 "Skinner, Bob",PIT,NL,1960,RF,55,49,418.2,2,68,3,0,0,0,.973,1.53,,,,,,
 "Nelson, Rocky",PIT,NL,1960,1B,71,40,383.2,0,392,26,31,0,8,1.000,9.81,,,,,,
@@ -277,7 +277,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Virdon, Bill",PIT,NL,1960,RF,15,13,119.0,0,24,1,0,4,0,1.000,1.89,,,,,,
 "Kasko, Eddie",PIT,NL,1960,SS,16,13,118.0,3,30,43,14,0,2,.961,5.57,,,,,,
 "Haddix, Harvey",PIT,NL,1960,P,32,0,116.0,0,5,5,0,0,0,1.000,.78,,,,,,
-"Johnson, Bob",PIT,NL,1960,3B,14,13,114.1,1,13,32,1,0,2,.978,3.54,,,,,,
+"Johnson, Bob #2",PIT,NL,1960,3B,14,13,114.1,1,13,32,1,0,2,.978,3.54,,,,,,
 "Jones, Dalton",PIT,NL,2026,2B,24,10,104.0,0,22,30,5,0,3,1.000,4.50,,,,,,Y
 "Clemente, Roberto",PIT,NL,1960,CF,14,12,101.1,0,30,1,0,0,1,1.000,2.75,,,,,,
 "Maye, Lee",PIT,NL,1960,RF,12,11,97.1,0,18,0,0,0,0,1.000,1.66,,,,,,
@@ -306,10 +306,10 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Bastian, Charlie",PIT,NL,2026,CF,2,2,16.0,0,6,0,0,0,0,1.000,3.38,,,,,,Y
 "Goody, Nick",PIT,NL,2026,P,11,0,10.1,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Tucker, Michael",PIT,NL,2026,RF,4,0,8.0,0,5,0,0,0,0,1.000,5.63,,,,,,Y
-"Johnson, Bob",PIT,NL,1960,SS,4,0,5.0,0,1,2,1,0,0,1.000,5.40,,,,,,
+"Johnson, Bob #2",PIT,NL,1960,SS,4,0,5.0,0,1,2,1,0,0,1.000,5.40,,,,,,
 "Jones, Ryder",PIT,NL,2026,1B,3,0,4.2,1,4,0,0,0,0,.800,7.71,,,,,,Y
 "Jones, Ryder",PIT,NL,2026,CF,1,0,3.0,0,0,0,0,0,0,.000,.00,,,,,,Y
-"Johnson, Bob",PIT,NL,1960,2B,1,0,3.0,0,2,1,1,0,0,1.000,9.00,,,,,,
+"Johnson, Bob #2",PIT,NL,1960,2B,1,0,3.0,0,2,1,1,0,0,1.000,9.00,,,,,,
 "Smeltzer, Devin",PIT,NL,2026,P,3,0,2.0,0,0,1,0,0,0,1.000,4.50,,,,,,Y
 "Tucker, Michael",PIT,NL,2026,LF,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Jones, Ryder",PIT,NL,2026,LF,1,0,1.0,0,0,0,0,0,0,.000,.00,,,,,,Y
@@ -454,7 +454,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Yost, Eddie",SFO,NL,1960,3B,161,161,1320.1,23,165,323,23,0,12,.955,3.33,,,,,,
 "Siebern, Norm",SFO,NL,1960,RF,161,161,1316.2,4,248,2,0,7,1,.984,1.71,,,,,,
 "Adcock, Joe",SFO,NL,1960,1B,152,152,1287.1,2,1358,141,111,8,0,.999,10.48,,,,,,
-"McCormick, Mike",SFO,NL,1960,P,42,0,288.1,1,10,17,1,1,0,.964,.84,,,,,,
+"McCormick, Mike #2",SFO,NL,1960,P,42,0,288.1,1,10,17,1,1,0,.964,.84,,,,,,
 "Spahn, Warren",SFO,NL,1960,P,41,0,284.1,2,15,18,0,0,0,.943,1.04,,,,,,
 "Fisher, Jack",SFO,NL,1960,P,40,0,225.1,1,9,13,0,0,0,.957,.88,,,,,,
 "Pierce, Billy",SFO,NL,1960,P,40,0,218.0,0,7,10,0,0,2,1.000,.70,,,,,,

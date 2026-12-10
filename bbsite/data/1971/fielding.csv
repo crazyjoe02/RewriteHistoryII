@@ -386,7 +386,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Oliver, Al",PIT,NL,1971,CF,30,19,177.0,1,44,0,0,2,0,.978,2.24,,,,,,
 "Lopez, Nicky",PIT,NL,2026,3B,34,19,169.0,0,21,38,1,0,0,1.000,3.14,,,,,,Y
 "Montanez, Willie",PIT,NL,1971,LF,25,14,143.2,0,42,0,0,1,0,1.000,2.63,,,,,,
-"Johnson, Bob",PIT,NL,1971,P,23,0,115.1,1,5,4,0,0,1,.900,.70,,,,,,
+"Johnson, Bob #3",PIT,NL,1971,P,23,0,115.1,1,5,4,0,0,1,.900,.70,,,,,,
 "Miller, Bob",PIT,NL,1971,P,59,0,105.0,0,7,6,0,1,0,1.000,1.11,,,,,,
 "Lamb, Ray",PIT,NL,1971,P,53,0,100.1,0,5,4,1,0,0,1.000,.81,,,,,,
 "Theobald, Ron",PIT,NL,1971,2B,39,4,83.0,1,28,29,9,0,1,.983,6.18,,,,,,
@@ -432,7 +432,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Alou, Matty",PIT,NL,1971,RF,2,0,3.0,0,2,0,0,0,0,1.000,6.00,,,,,,
 "Kenney, Jerry",PIT,NL,1971,DH,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Wills, Maury",PIT,NL,1971,3B,2,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
-"Johnson, Bob",PIT,NL,1971,DH,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
+"Johnson, Bob #3",PIT,NL,1971,DH,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Heyward, Jason",PIT,NL,2026,DH,1,0,2.0,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Stargell, Willie",PIT,NL,1971,CF,1,0,1.0,0,1,0,0,0,0,1.000,9.00,,,,,,
 "Lopez, Nicky",PIT,NL,2026,LF,1,0,1.0,0,1,0,0,0,0,1.000,9.00,,,,,,Y

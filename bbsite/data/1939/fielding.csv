@@ -382,7 +382,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Travis, Cecil",PHA,AL,1939,2B,70,70,587.0,33,155,194,48,0,8,.914,5.35,,,,,,
 "Case, George",PHA,AL,1939,CF,76,60,531.2,10,167,4,0,5,1,.945,2.89,,,,,,
 "Travis, Cecil",PHA,AL,1939,SS,64,47,461.1,12,103,193,29,0,1,.961,5.77,,,,,,
-"Leonard, Dutch",PHA,AL,1939,P,53,0,332.0,2,13,19,1,0,0,.941,.87,,,,,,
+"Leonard, Dutch #2",PHA,AL,1939,P,53,0,332.0,2,13,19,1,0,0,.941,.87,,,,,,
 "Newsom, Bobo",PHA,AL,1939,P,55,0,289.2,3,12,12,0,3,0,.889,.75,,,,,,
 "Nelson, Lynn",PHA,AL,1939,P,51,0,226.0,0,7,18,1,0,1,1.000,1.00,,,,,,
 "Etten, Nick",PHA,AL,1939,1B,54,11,192.2,1,229,12,23,0,1,.996,11.26,,,,,,
@@ -418,7 +418,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Foxx, Jimmie",PHI,NL,1939,1B,141,140,1223.0,5,1453,130,142,1,4,.997,11.65,,,,,,
 "Chapman, Ben",PHI,NL,1939,CF,144,140,1167.1,15,338,6,1,2,2,.958,2.65,,,,,,
 "Arnovich, Morrie",PHI,NL,1939,LF,99,95,844.1,0,233,1,0,13,0,1.000,2.49,,,,,,
-"Mueller, Heinie",PHI,NL,1939,2B,109,94,844.0,15,213,336,70,0,8,.973,5.85,,,,,,
+"Mueller, Heinie #2",PHI,NL,1939,2B,109,94,844.0,15,213,336,70,0,8,.973,5.85,,,,,,
 "Hartnett, Gabby",PHI,NL,1939,C,111,89,804.2,2,288,19,6,0,0,.994,3.43,,,,,,
 "Scharein, George",PHI,NL,1939,SS,90,67,612.2,11,161,240,39,0,6,.973,5.89,,,,,,
 "Todd, Al",PHI,NL,1939,C,84,68,606.2,8,214,17,5,0,0,.967,3.43,,,,,,
@@ -456,7 +456,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Estalella, Bobby",PHI,NL,1939,CF,9,0,22.0,0,3,0,0,0,0,1.000,1.23,,,,,,
 "Thompson, Tommy",PHI,NL,1939,RF,2,2,18.0,0,1,0,0,0,0,1.000,.50,,,,,,
 "Christman, Mark",PHI,NL,1939,3B,4,1,17.0,0,0,9,0,0,0,1.000,4.76,,,,,,
-"Mueller, Heinie",PHI,NL,1939,3B,5,1,14.0,0,1,2,0,0,0,1.000,1.93,,,,,,
+"Mueller, Heinie #2",PHI,NL,1939,3B,5,1,14.0,0,1,2,0,0,0,1.000,1.93,,,,,,
 "Christman, Mark",PHI,NL,1939,2B,2,1,12.0,0,2,5,1,0,0,1.000,5.25,,,,,,
 "Scheffel, Antoine",PHI,NL,2026,P,9,0,10.2,0,0,0,0,0,0,.000,.00,,,,,,Y
 "Hay, Ryan",PHI,NL,2026,3B,2,1,10.0,0,3,1,1,0,0,1.000,3.60,,,,,,Y
@@ -464,7 +464,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Thompson, Tommy",PHI,NL,1939,LF,2,0,4.0,0,1,0,0,0,0,1.000,2.25,,,,,,
 "Nicholson, Bill",PHI,NL,1939,CF,2,0,3.0,0,2,0,0,0,0,1.000,6.00,,,,,,
 "Hay, Ryan",PHI,NL,2026,1B,2,0,2.0,0,4,0,0,0,0,1.000,18.00,,,,,,Y
-"Mueller, Heinie",PHI,NL,1939,SS,1,0,1.0,0,0,0,0,0,0,.000,.00,,,,,,
+"Mueller, Heinie #2",PHI,NL,1939,SS,1,0,1.0,0,0,0,0,0,0,.000,.00,,,,,,
 "Vaughan, Arky",PIT,NL,1939,SS,154,154,1367.2,40,283,585,122,14,0,.956,5.71,,,,,,
 "Greenberg, Hank",PIT,NL,1939,1B,150,148,1283.2,1,1577,131,142,0,4,.999,11.98,,,,,,
 "Brown, Jimmy",PIT,NL,1939,2B,145,139,1211.2,23,343,439,104,0,10,.971,5.81,,,,,,

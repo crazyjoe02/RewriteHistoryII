@@ -20,7 +20,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Russell, Jack",STL,NL,1928,P,42,0,196.0,2,9,14,1,0,0,.920,1.06,,,,,,
 "Bressler, Rube",STL,NL,1928,CF,24,23,194.2,0,65,2,0,0,1,1.000,3.10,,,,,,
 "Hendrick, Harvey",STL,NL,1928,2B,22,22,189.1,13,51,61,11,0,1,.896,5.32,,,,,,
-"Smith, Earl",STL,NL,1928,C,22,21,187.1,0,45,6,0,0,0,1.000,2.45,,,,,,
+"Smith, Earl #2",STL,NL,1928,C,22,21,187.1,0,45,6,0,0,0,1.000,2.45,,,,,,
 "Bressler, Rube",STL,NL,1928,RF,25,20,186.1,1,39,2,0,0,1,.976,1.98,,,,,,
 "Blades, Ray",STL,NL,1928,CF,28,19,160.0,3,52,0,0,0,4,.945,2.93,,,,,,
 "Perez, Delvin",STL,NL,2026,SS,22,19,160.0,2,43,67,17,0,4,.982,6.19,,,,,,Y
@@ -55,7 +55,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Perez, Delvin",STL,NL,2026,1B,4,4,32.0,1,44,3,3,0,1,.979,13.22,,,,,,Y
 "Stripp, Joe",STL,NL,1928,RF,4,4,30.0,1,8,0,0,0,0,.889,2.40,,,,,,
 "Stripp, Joe",STL,NL,1928,3B,19,0,27.0,0,6,5,1,0,0,1.000,3.67,,,,,,
-"Smith, Earl",STL,NL,1928,1B,3,3,24.0,0,28,5,3,0,1,1.000,12.38,,,,,,
+"Smith, Earl #2",STL,NL,1928,1B,3,3,24.0,0,28,5,3,0,1,1.000,12.38,,,,,,
 "Coleman, Paul",STL,NL,2026,2B,3,3,23.0,0,4,6,1,0,1,1.000,3.91,,,,,,Y
 "Schulte, Johnny",STL,NL,1928,1B,3,3,22.0,0,26,0,2,0,0,1.000,10.64,,,,,,
 "Blades, Ray",STL,NL,1928,LF,7,1,18.0,0,4,0,0,0,0,1.000,2.00,,,,,,
@@ -242,7 +242,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Pipp, Wally",CLV,AL,1928,1B,87,83,740.1,5,913,80,66,0,6,.995,12.07,,,,,,
 "Fonseca, Lew",CLV,AL,1928,1B,87,79,708.0,5,903,94,61,0,5,.995,12.67,,,,,,
 "Shea, Merv",CLV,AL,1928,C,34,28,256.1,5,80,11,1,0,0,.948,3.20,,,,,,
-"Jones, Sam",CLV,AL,1928,P,32,0,224.2,0,12,22,0,0,0,1.000,1.36,,,,,,
+"Jones, Sad Sam",CLV,AL,1928,P,32,0,224.2,0,12,22,0,0,0,1.000,1.36,,,,,,
 "Petty, Jesse",CLV,AL,1928,P,33,0,203.1,0,6,12,0,0,1,1.000,.80,,,,,,
 "Clark, Watty",CLV,AL,1928,P,32,0,203.0,0,10,8,0,0,0,1.000,.80,,,,,,
 "Shaute, Joe",CLV,AL,1928,P,33,0,200.0,2,9,12,1,0,1,.913,.95,,,,,,
@@ -268,7 +268,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Koenig, Mark",DET,AL,1928,SS,75,68,607.1,32,153,259,43,0,3,.928,6.11,,,,,,
 "Leach, Freddy",DET,AL,1928,RF,44,43,377.2,5,93,1,0,10,0,.949,2.24,,,,,,
 "Myatt, Glenn",DET,AL,1928,C,42,42,363.1,5,124,16,2,0,0,.966,3.47,,,,,,
-"Burns, George",DET,AL,1928,1B,50,39,357.0,2,443,34,29,0,0,.996,12.03,,,,,,
+"Burns, George H.",DET,AL,1928,1B,50,39,357.0,2,443,34,29,0,0,.996,12.03,,,,,,
 "Roseberry, Gary",DET,AL,2026,3B,38,38,336.2,6,41,79,6,2,0,.952,3.21,,,,,,Y
 "Goslin, Goose",DET,AL,1928,CF,37,37,325.0,6,95,1,0,0,1,.941,2.66,,,,,,
 "Sweeney, Bill",DET,AL,1928,1B,34,34,293.0,0,376,38,27,0,1,1.000,12.72,,,,,,
@@ -291,7 +291,7 @@ Player,Team,Lg,SN,Pos,GP,GS,Inn,E,PO,A,DP,GoodPlays,PoorPlays,FPct,RF,SB,CS,CERA
 "Koenig, Mark",DET,AL,1928,3B,5,5,45.0,0,4,13,1,0,0,1.000,3.40,,,,,,
 "Partridge, Jay",DET,AL,1928,1B,4,4,36.0,1,47,2,7,0,0,.980,12.25,,,,,,
 "Stoner, Lil",DET,AL,1928,P,35,0,33.1,1,0,3,0,0,0,.750,.81,,,,,,
-"Burns, George",DET,AL,1928,LF,3,3,25.0,2,4,0,0,0,0,.667,1.44,,,,,,
+"Burns, George H.",DET,AL,1928,LF,3,3,25.0,2,4,0,0,0,0,.667,1.44,,,,,,
 "Koenig, Mark",DET,AL,1928,LF,2,2,16.0,0,1,0,0,0,0,1.000,.56,,,,,,
 "Herman, Babe",DET,AL,1928,RF,2,2,16.0,0,1,0,0,0,0,1.000,.56,,,,,,
 "Leach, Freddy",DET,AL,1928,LF,1,1,9.0,1,0,0,0,0,0,.000,.00,,,,,,
