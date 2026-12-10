@@ -1,21 +1,21 @@
 Season,League,Award,Rank,Pos,Player,Team
-1957,NL,MVP,1,OF,Willie Mays,NY1
+1957,NL,MVP,1,OF,Willie Mays,NYG
 1957,AL,MVP,1,OF,Ted Williams,BOS
-1957,NL,Cy Young,1,P,Billy Pierce,NY1
+1957,NL,Cy Young,1,P,Billy Pierce,NYG
 1957,AL,Cy Young,1,P,Billy O'Dell,BAL
 1957,NL,Rookie of the Year,1,P,Dick Knauer,BRO
 1957,AL,Rookie of the Year,1,C,Kirk Mayfield,WAS
-1957,NL,Fireman,1,P,Marv Grissom,NY1
+1957,NL,Fireman,1,P,Marv Grissom,NYG
 1957,AL,Fireman,1,P,Billy O'Dell,BAL
 1957,NL,Silver Slugger,1,P,Curt Simmons,STL
-1957,NL,Silver Slugger,1,C,Ed Bailey,NY1
+1957,NL,Silver Slugger,1,C,Ed Bailey,NYG
 1957,NL,Silver Slugger,1,1B,Stan Musial,STL
-1957,NL,Silver Slugger,1,2B,Don Blasingame,NY1
+1957,NL,Silver Slugger,1,2B,Don Blasingame,NYG
 1957,NL,Silver Slugger,1,3B,Don Hoak,CIN
 1957,NL,Silver Slugger,1,SS,Ernie Banks,CIN
 1957,NL,Silver Slugger,1,LF,Hank Aaron,CIN
-1957,NL,Silver Slugger,1,CF,Willie Mays,NY1
-1957,NL,Silver Slugger,1,RF,Red Schoendienst,NY1
+1957,NL,Silver Slugger,1,CF,Willie Mays,NYG
+1957,NL,Silver Slugger,1,RF,Red Schoendienst,NYG
 1957,AL,Silver Slugger,1,P,Chuck Stobbs,BOS
 1957,AL,Silver Slugger,1,C,Yogi Berra,NYY
 1957,AL,Silver Slugger,1,1B,Vic Wertz,DET
@@ -26,14 +26,14 @@ Season,League,Award,Rank,Pos,Player,Team
 1957,AL,Silver Slugger,1,CF,Mickey Mantle,NYY
 1957,AL,Silver Slugger,1,RF,Rocky Colavito,CLV
 1957,NL,Gold Glove,1,P,Don Drysdale,BRO
-1957,NL,Gold Glove,1,C,Ed Bailey,NY1
+1957,NL,Gold Glove,1,C,Ed Bailey,NYG
 1957,NL,Gold Glove,1,1B,Stan Musial,STL
-1957,NL,Gold Glove,1,2B,Don Blasingame,NY1
+1957,NL,Gold Glove,1,2B,Don Blasingame,NYG
 1957,NL,Gold Glove,1,3B,Dick Williams,BRO
 1957,NL,Gold Glove,1,SS,Johnny Logan,PIT
-1957,NL,Gold Glove,1,LF,Duke Snider,NY1
+1957,NL,Gold Glove,1,LF,Duke Snider,NYG
 1957,NL,Gold Glove,1,CF,Richie Ashburn,PHI
-1957,NL,Gold Glove,1,RF,Red Schoendienst,NY1
+1957,NL,Gold Glove,1,RF,Red Schoendienst,NYG
 1957,AL,Gold Glove,1,P,Tom Brewer,BOS
 1957,AL,Gold Glove,1,C,Hal W. Smith,BAL
 1957,AL,Gold Glove,1,1B,Bill Skowron,NYY

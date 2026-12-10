@@ -1,7 +1,7 @@
 Season,League,Award,Rank,Pos,Player,Team
 1931,NL,MVP,1,OF,Wally Berger,PHI
 1931,AL,MVP,1,OF,Al Simmons,BOS
-1931,NL,Cy Young,1,P,Carl Hubbell,BRR
+1931,NL,Cy Young,1,P,Carl Hubbell,BRO
 1931,AL,Cy Young,1,P,Red Ruffing,NYY
 1931,NL,Rookie of the Year,1,SS,Delvin Perez,STL
 1931,AL,Rookie of the Year,1,3B,Gregory Bel,DET
@@ -9,7 +9,7 @@ Season,League,Award,Rank,Pos,Player,Team
 1931,AL,Fireman,1,P,Bump Hadley,NYY
 1931,NL,Silver Slugger,1,P,Wes Ferrell,BSN
 1931,NL,Silver Slugger,1,C,Eddie Phillips,BSN
-1931,NL,Silver Slugger,1,1B,Bill Terry,BRR
+1931,NL,Silver Slugger,1,1B,Bill Terry,BRO
 1931,NL,Silver Slugger,1,2B,Ben Chapman,PHI
 1931,NL,Silver Slugger,1,3B,Jimmie Foxx,PHI
 1931,NL,Silver Slugger,1,SS,Joe Cronin,PIT
@@ -25,15 +25,15 @@ Season,League,Award,Rank,Pos,Player,Team
 1931,AL,Silver Slugger,1,LF,Goose Goslin,DET
 1931,AL,Silver Slugger,1,CF,Earl Averill,DET
 1931,AL,Silver Slugger,1,RF,Al Simmons,BOS
-1931,NL,Gold Glove,1,P,Freddie Fitzsimmons,BRR
-1931,NL,Gold Glove,1,C,Shanty Hogan,BRR
+1931,NL,Gold Glove,1,P,Freddie Fitzsimmons,BRO
+1931,NL,Gold Glove,1,C,Shanty Hogan,BRO
 1931,NL,Gold Glove,1,1B,Paul Waner,BSN
 1931,NL,Gold Glove,1,2B,Tony Cuccinello,BSN
 1931,NL,Gold Glove,1,3B,Jimmie Foxx,PHI
 1931,NL,Gold Glove,1,SS,Hal Rhyne,PHI
 1931,NL,Gold Glove,1,LF,Buzz Arlett,PHI
 1931,NL,Gold Glove,1,CF,Lloyd Waner,BSN
-1931,NL,Gold Glove,1,RF,Johnny Frederick,BRR
+1931,NL,Gold Glove,1,RF,Johnny Frederick,BRO
 1931,AL,Gold Glove,1,P,Wilcy Moore,NYY
 1931,AL,Gold Glove,1,C,Mickey Cochrane,PHA
 1931,AL,Gold Glove,1,1B,Lew Fonseca,CLV

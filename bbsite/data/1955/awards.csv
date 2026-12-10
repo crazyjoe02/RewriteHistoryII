@@ -1,5 +1,5 @@
 Season,League,Award,Rank,Pos,Player,Team
-1955,NL,MVP,1,OF,Willie Mays,NY1
+1955,NL,MVP,1,OF,Willie Mays,NYG
 1955,AL,MVP,1,OF,Mickey Mantle,NYY
 1955,NL,Cy Young,1,P,Robin Roberts,PHI
 1955,AL,Cy Young,1,P,Whitey Ford,NYY
@@ -11,11 +11,11 @@ Season,League,Award,Rank,Pos,Player,Team
 1955,NL,Silver Slugger,1,C,Roy Campanella,BRO
 1955,NL,Silver Slugger,1,1B,Ted Kluszewski,CIN
 1955,NL,Silver Slugger,1,2B,Johnny Temple,CIN
-1955,NL,Silver Slugger,1,3B,Hank Thompson,NY1
+1955,NL,Silver Slugger,1,3B,Hank Thompson,NYG
 1955,NL,Silver Slugger,1,SS,Ernie Banks,CIN
 1955,NL,Silver Slugger,1,LF,Wally Post,CIN
-1955,NL,Silver Slugger,1,CF,Willie Mays,NY1
-1955,NL,Silver Slugger,1,RF,Carl Furillo,NY1
+1955,NL,Silver Slugger,1,CF,Willie Mays,NYG
+1955,NL,Silver Slugger,1,RF,Carl Furillo,NYG
 1955,AL,Silver Slugger,1,P,Willard Nixon,BOS
 1955,AL,Silver Slugger,1,C,Yogi Berra,NYY
 1955,AL,Silver Slugger,1,1B,Walt Dropo,DET
@@ -26,12 +26,12 @@ Season,League,Award,Rank,Pos,Player,Team
 1955,AL,Silver Slugger,1,CF,Mickey Mantle,NYY
 1955,AL,Silver Slugger,1,RF,Al Smith,BOS
 1955,NL,Gold Glove,1,P,Chet Nichols Jr.,CIN
-1955,NL,Gold Glove,1,C,Del Crandall,NY1
+1955,NL,Gold Glove,1,C,Del Crandall,NYG
 1955,NL,Gold Glove,1,1B,Ted Kluszewski,CIN
 1955,NL,Gold Glove,1,2B,Gene Baker,PHI
 1955,NL,Gold Glove,1,3B,Don Hoak,CIN
 1955,NL,Gold Glove,1,SS,Ernie Banks,CIN
-1955,NL,Gold Glove,1,LF,Duke Snider,NY1
+1955,NL,Gold Glove,1,LF,Duke Snider,NYG
 1955,NL,Gold Glove,1,CF,Richie Ashburn,PHI
 1955,NL,Gold Glove,1,RF,Irv Noren,STL
 1955,AL,Gold Glove,1,P,Tom Brewer,BOS

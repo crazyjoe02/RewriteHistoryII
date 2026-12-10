@@ -148,6 +148,14 @@ def main():
         current_era_by_franchise[fid] = current
         for e in eras:
             hub_abbr[e["Abbr"]] = current["Abbr"]
+    hub_by_fid = {fid: e["Abbr"] for fid, e in current_era_by_franchise.items()}
+
+    def hub_for(abbr, season=None):
+        """Franchise (current code) for a team code in a given season. Needed because
+        one code can belong to two franchises in different years (NYG = the 1919-28
+        Giants who became the Dodgers, and the 1945-57 Giants who became the Pilots)."""
+        e = era_for(abbr, season) if season is not None else None
+        return hub_by_fid.get(e["FranchiseID"]) if e else hub_abbr.get(abbr, abbr)
 
     seasons = discover_seasons()
     # Latest season that actually has player stats (a preseason folder may hold only a draft).
@@ -255,6 +263,8 @@ def main():
             row["Inn"] = float(str(row["Inn"]).replace(",", "") or 0)
 
         all_standings[season] = standings_rows
+        for row in batting_rows + pitching_rows + ps_batting_rows + ps_pitching_rows:
+            row["Season"] = season
         all_batting[season] = batting_rows
         all_pitching[season] = pitching_rows
         all_ps_batting[season] = ps_batting_rows
@@ -271,6 +281,7 @@ def main():
     # --- Set up Jinja ---
     env = Environment(loader=FileSystemLoader(TEMPLATES_DIR), trim_blocks=True, lstrip_blocks=True)
     env.globals["hub_abbr"] = hub_abbr
+    env.globals["hub_by_fid"] = hub_by_fid
     env.globals["team_name_by_abbr"] = {abbr: t["FranchiseName"] for abbr, t in teams_by_abbr.items()}
 
     # --- Reset output dir (keep static/) ---
@@ -522,7 +533,7 @@ def main():
         how a player's most-played team should lead a multi-team display."""
         groups = defaultdict(list)
         for r in rows:
-            fr = hub_abbr.get(r["Team"], r["Team"])
+            fr = hub_for(r["Team"], r.get("Season"))
             groups[fr].append(r)
         out = []
         for fr, grp in groups.items():
@@ -643,7 +654,8 @@ def main():
             has_standing = any(r["TeamAbbr"] == abbr for r in all_standings[season])
             has_schedule = bool(schedule_by_team_season.get((abbr, season)))
             if has_standing or has_schedule:
-                franchise_season_pages[team["FranchiseID"]].append((season, abbr))
+                era = era_for(abbr, season) or team   # the franchise that used this code that season
+                franchise_season_pages[era["FranchiseID"]].append((season, abbr))
     for fid in franchise_season_pages:
         franchise_season_pages[fid].sort(key=lambda t: t[0])
 
@@ -948,7 +960,10 @@ def main():
         era_abbrs = {e["Abbr"] for e in eras}
         franchise_seasons = []
         for season in seasons:
-            for era in eras:
+            # only the era(s) active that season: a code can cover several eras
+            # (CIN = Reds / Redlegs / Reds), which used to list a season once per era
+            for era in [e for e in eras if int(e["StartSeason"]) <= season
+                        and (not e["EndSeason"] or int(e["EndSeason"]) >= season)]:
                 match = next((r for r in all_standings[season] if r["TeamAbbr"] == era["Abbr"]), None)
                 if match:
                     entry = dict(match)
@@ -1022,9 +1037,11 @@ def main():
                                if best and str(best[1].get("WAR") or "").strip() else None)
 
         # Gather non-prospect rows for this franchise across every era.
-        bat_rows = [r for s_ in seasons for r in all_batting[s_] if r["Team"] in era_abbrs and _not_prospect(r)]
-        pit_rows = [r for s_ in seasons for r in all_pitching[s_] if r["Team"] in era_abbrs and _not_prospect(r)]
-        fld_rows = [r for s_ in seasons for r in all_fielding[s_] if r["Team"] in era_abbrs and _not_prospect(r)]
+        def _in_fr(r, s_):
+            return r["Team"] in era_abbrs and hub_for(r["Team"], s_) == hub_by_fid[fid] and _not_prospect(r)
+        bat_rows = [r for s_ in seasons for r in all_batting[s_] if _in_fr(r, s_)]
+        pit_rows = [r for s_ in seasons for r in all_pitching[s_] if _in_fr(r, s_)]
+        fld_rows = [r for s_ in seasons for r in all_fielding[s_] if _in_fr(r, s_)]
 
         def _entries(rows, line_fn, career):
             groups = defaultdict(list)
@@ -1460,8 +1477,14 @@ def main():
         # breakdown rows shown under the career totals on this player's own page.
         batting_franchise_groups = group_rows_by_franchise(batting_rows, _pa_weight)
         pitching_franchise_groups = group_rows_by_franchise(pitching_rows, _ip_weight)
-        pdata["teams_by_pa"] = [g["franchise"] for g in batting_franchise_groups]
-        pdata["teams_by_ip"] = [g["franchise"] for g in pitching_franchise_groups]
+        def _teams_played(rows, weight_fn):
+            w = defaultdict(float)
+            for r in rows:
+                w[r["Team"]] += weight_fn(r)
+            return sorted(w, key=lambda t: -w[t])
+        # Leaderboards list the teams as they were when he played (B-Ref style), e.g. CIN/NYY/CLV
+        pdata["teams_by_pa"] = _teams_played(batting_rows, _pa_weight)
+        pdata["teams_by_ip"] = _teams_played(pitching_rows, _ip_weight)
 
         batting_by_franchise = []
         if len(batting_franchise_groups) > 1:
@@ -1979,7 +2002,10 @@ def main():
 
     # --- Season hub pages (standings + condensed awards + All-Star Game link + postseason) ---
     for season in seasons:
+        _i = seasons.index(season)
         write(f"years/{season}.html", "standings.html",
+              prev_year=seasons[_i - 1] if _i > 0 else None,
+              next_year=seasons[_i + 1] if _i < len(seasons) - 1 else None,
               leagues=year_leagues_ctx[season], season=season,
               categories=awards_by_season[season],
               has_allstar_game=season in allstar_game_seasons,

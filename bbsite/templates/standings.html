@@ -5,6 +5,13 @@
 {% endblock %}
 {% block content %}
 <h1 class="page-title">{{ season }} Season</h1>
+{% if prev_year or next_year %}
+<div class="subtitle" style="margin-bottom:6px;">
+{% if prev_year %}<a href="{{ root }}years/{{ prev_year }}.html">&laquo; {{ prev_year }} Season</a>{% endif %}
+{% if prev_year and next_year %} &middot; {% endif %}
+{% if next_year %}<a href="{{ root }}years/{{ next_year }}.html">{{ next_year }} Season &raquo;</a>{% endif %}
+</div>
+{% endif %}
 <div class="subtitle">
 {% if is_preseason %}Standings for the {{ season }} season &mdash; season not yet underway (teams listed alphabetically){% elif is_live %}Standings for the {{ season }} season &mdash; season in progress{% else %}Final standings for the {{ season }} season{% endif %}
 {% if has_allstar_game %} &middot; <a href="{{ root }}allstar-game/{{ season }}.html">All-Star Game Box Score</a>{% endif %}
@@ -61,8 +68,7 @@
         <tr>
             <th class="left">Team</th>
             <th>W</th><th>L</th><th>PCT</th><th>GB</th>
-            {% if teams and teams[0].Division %}<th>Div</th>{% endif %}
-            <th>RS</th><th>RA</th><th>Home</th><th>Away</th><th>1-Run</th><th>Extra Inn</th><th>Exp%</th>
+            <th>RS</th><th>RA</th><th>Home</th><th>Away</th><th>1-Run</th>
         </tr>
         </thead>
         <tbody>
@@ -73,14 +79,11 @@
             <td>{{ t.L }}</td>
             <td>{{ '%.3f'|format(t.PCT|float) }}</td>
             <td>{{ t.GB }}</td>
-            {% if teams and teams[0].Division %}<td>{{ t.DivRecord }}</td>{% endif %}
             <td>{{ t.RF }}</td>
             <td>{{ t.RA }}</td>
             <td>{{ t.Home }}</td>
             <td>{{ t.Away }}</td>
             <td>{{ t.OneRunRecord }}</td>
-            <td>{{ t.ExtraInnRecord }}</td>
-            <td>{{ t.ExpPct }}</td>
         </tr>
         {% endfor %}
         </tbody>

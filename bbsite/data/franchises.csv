@@ -9,9 +9,9 @@ MIN,WAS,Washington Senators,AL,Washington,#012169,#C8102E,1957,1960
 MIN,MIN,Minnesota Twins,AL,Minnesota,#00263A,#BA0C2F,1961,
 NYY,NYY,New York Yankees,AL,New York,#0C2340,#B8BFC4,1919,
 SEP,BSN,Boston Braves,NL,Boston,#0C2340,#C8102E,1919,1935
-SEP,BBE,Boston Bees,NL,Boston,#002D72,#FFC72C,1936,1940
+SEP,BSN,Boston Bees,NL,Boston,#002D72,#FFC72C,1936,1940
 SEP,BSN,Boston Braves,NL,Boston,#0C2340,#C8102E,1941,1944
-SEP,NY1,New York Giants,NL,New York,#010101,#E35205,1945,1957
+SEP,NYG,New York Giants,NL,New York,#010101,#E35205,1945,1957
 SEP,SFO,San Francisco Giants,NL,San Francisco,#010101,#E35205,1958,1966
 SEP,SEP,Seattle Pilots,AL,Seattle,#012169,#FED141,1967,
 CIN,CIN,Cincinnati Reds,NL,Cincinnati,#D50032,#010101,1919,1953
@@ -23,11 +23,11 @@ HOU,WSH,Washington Senators,AL,Washington,#0C2340,#BA0C2F,1933,1937
 HOU,PHA,Philadelphia Athletics,AL,Philadelphia,#0032A0,#C8102E,1938,1947
 HOU,SLB,St. Louis Browns,AL,St. Louis,#5D2A2C,#DC4405,1948,1953
 HOU,BAL,Baltimore Orioles,AL,Baltimore,#FF6720,#010101,1954,1962
-HOU,HCO,Houston Colt .45s,AL,Houston,#012169,#FA4616,1963,1964
+HOU,HOU,Houston Colt .45s,AL,Houston,#012169,#FA4616,1963,1964
 HOU,HOU,Houston Astros,AL,Houston,#FA4616,#012169,1965,1969
 HOU,HOU,Houston Astros,NL,Houston,#FA4616,#012169,1970,
 LAD,NYG,New York Giants,NL,New York,#0C2340,#BA0C2F,1919,1928
-LAD,BRR,Brooklyn Robins,NL,Brooklyn,#003087,#C8102E,1929,1931
+LAD,BRO,Brooklyn Robins,NL,Brooklyn,#003087,#C8102E,1929,1931
 LAD,BRO,Brooklyn Dodgers,NL,Brooklyn,#003087,#C8102E,1932,1957
 LAD,LAD,Los Angeles Dodgers,NL,Los Angeles,#003087,#E4002B,1958,
 NYM,CLV,Cleveland Indians,AL,Cleveland,#0C2340,#C8102E,1919,1966

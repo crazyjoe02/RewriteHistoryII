@@ -3,7 +3,7 @@
 {% block breadcrumb %}
 <div class="breadcrumb">
 <a href="{{ root }}index.html">Home</a> &rsaquo;
-<a href="{{ root }}teams/{{ hub_abbr.get(team.Abbr, team.Abbr) }}/index.html">{{ team.FranchiseName }}</a> &rsaquo;
+<a href="{{ root }}teams/{{ hub_by_fid.get(team.FranchiseID, hub_abbr.get(team.Abbr, team.Abbr)) }}/index.html">{{ team.FranchiseName }}</a> &rsaquo;
 {{ season }}
 </div>
 {% endblock %}
