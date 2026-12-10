@@ -43,6 +43,8 @@ NAME_FIXES = {
     "Howie Caton": "Howdy Caton",
     "Timmy Hendryx": "Tim Hendryx",
     "Bill Haefnner": "Bill Haeffner",
+    "Bob Fothergil": "Bob Fothergill",
+    "Curley Ogden": "Curly Ogden",
 }
 # Old/real-life codes people write in "via" notes -> this league's code for that season
 VIA_FIXES = {"CLE": "CLV", "NY1": "NYG"}

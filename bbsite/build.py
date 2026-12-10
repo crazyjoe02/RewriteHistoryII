@@ -1199,7 +1199,10 @@ def main():
         return name_to_pid.get(name)
 
     placeholder_count = 0
-    for draft_path in sorted(glob.glob(os.path.join(DATA_DIR, "*", "draft.csv"))):
+    # Drafted players with no stats yet.
+    # (Filler prospects are not given pages: trade write-ups show them as "Name (Prospect)".)
+    _placeholder_sources = [(p_, False) for p_ in sorted(glob.glob(os.path.join(DATA_DIR, "*", "draft.csv")))]
+    for draft_path, _from_trade in _placeholder_sources:
         for row in load_csv(draft_path):
             raw_name = row["Player"].strip()
             name = NAME_ALIASES.get(raw_name, raw_name)
@@ -1216,6 +1219,8 @@ def main():
                 n += 1
             players[pid]["name"] = name
             players[pid]["is_placeholder"] = True
+            if _from_trade:
+                players[pid]["is_filler"] = True
             name_to_pid[name] = pid
             placeholder_count += 1
     if placeholder_count:
@@ -1249,7 +1254,7 @@ def main():
             nm = row["Player"].strip()
             pid = name_to_pid.get(nm)
             if not pid:
-                print(f"WARNING: All-Star '{nm}' ({season}) not found among loaded players -- check spelling.")
+                print(f"WARNING: All-Star '{nm}' ({season}) has no stats -- listed as a prospect without a page.")
                 continue
             players[pid]["allstar_seasons"].append({
                 "Season": row["Season"], "League": row["League"],
@@ -1285,7 +1290,7 @@ def main():
             for row in raw_rows:
                 row["PlayerID"] = name_to_pid.get(row["Player"].strip())
                 if not row["PlayerID"]:
-                    print(f"WARNING: Award entry '{row['Player']}' ({season}, {row['Award']}) not found among loaded players -- check spelling.")
+                    print(f"WARNING: Award entry '{row['Player']}' ({season}, {row['Award']}) has no stats -- listed as a prospect without a page.")
                 if row["Award"] in ("Champion Hurler", "Cy Young Award"):  # WIS / old-league name
                     row["Award"] = "Cy Young"
                 by_award[row["Award"]].append(row)
@@ -1334,7 +1339,7 @@ def main():
                 players[mvp_pid]["awards_won"].append({"Season": season, "Label": label})
                 mvp["pid"] = mvp_pid
             else:
-                print(f"WARNING: World Series MVP '{mvp['player']}' ({season}) not found among loaded players -- check spelling.")
+                print(f"WARNING: World Series MVP '{mvp['player']}' ({season}) has no stats -- listed as a prospect without a page.")
         postseason_by_season[season] = series
 
     # --- Transactions (draft picks + trades; loaded early so player pages can show them) ---
@@ -1360,6 +1365,7 @@ def main():
             else:
                 print(f"NOTE: Draft pick for '{row['Player']}' ({row['Season']}) has no matching player page -- shown as plain text.")
 
+    filler_trade_names = set()
     for trades_path in sorted(glob.glob(os.path.join(DATA_DIR, "*", "trades.csv"))):
         for row in load_csv(trades_path):
             row["Season"] = int(row["Season"])
@@ -1373,7 +1379,10 @@ def main():
             if pid:
                 players[pid]["trades"].append(row)
             else:
-                print(f"WARNING: Trade involving '{row['Player']}' ({row['Season']}) not found among loaded players -- check spelling.")
+                # WIS filler prospects (card year other than the season being simmed, e.g.
+                # "Brendan Hubert '26") who never played get no page; shown as "(Prospect)".
+                filler_trade_names.add(row["Player"].strip())
+                print(f"NOTE: Trade involving '{row['Player']}' ({row['Season']}) has no stats -- listed as a prospect without a page.")
 
     for season_key in draft_by_season:
         draft_by_season[season_key].sort(key=lambda r: (r["Round"], r["Pick"]))
@@ -1420,6 +1429,8 @@ def main():
             return f'<a href="../players/{pid}.html">{name}</a>'
 
         text = _team_pattern.sub(_team_sub, text)
+        for _fn in filler_trade_names:
+            text = re.sub(r"(?<![\w>])" + re.escape(_fn) + r"(?! \(Prospect\))", _fn + " (Prospect)", text)
         if _player_pattern:
             text = _player_pattern.sub(player_sub, text)
         return text, matched_pids
@@ -1676,7 +1687,7 @@ def main():
         _pos_main = [p for p in position_summary.split("-") if p][:3]
         _pw = [POS_NAME.get(p, p) for p in _pos_main]
         extras["position_words"] = (", ".join(_pw[:-1]) + " and " + _pw[-1]) if len(_pw) > 1 else "".join(_pw)
-        is_generated = any(str(r.get("Prospect") or "").upper() == "Y"
+        is_generated = pdata.get("is_filler", False) or any(str(r.get("Prospect") or "").upper() == "Y"
                            for r in pdata["batting"] + pdata["pitching"])
         write(f"players/{pid}.html", "player.html", x=extras, is_generated=is_generated,
               player_name=pdata["name"], bats=pdata["bats"], throws=pdata["throws"],
@@ -1692,7 +1703,7 @@ def main():
               ps_batting_career=ps_batting_career, ps_pitching_career=ps_pitching_career,
               fielding_rows=fielding_display_rows, fielding_career_by_pos=fielding_career_by_pos,
               transactions=transactions, current_team=current_team, is_pitcher=is_pitcher,
-              is_placeholder=pdata.get("is_placeholder", False))
+              is_placeholder=pdata.get("is_placeholder", False), is_filler=pdata.get("is_filler", False))
 
     # --- WAR explanation page ---
     write("war-explained.html", "war_explained.html")

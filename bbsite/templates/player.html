@@ -78,7 +78,9 @@
   </div>
 </div>
 
-{% if is_placeholder %}
+{% if is_filler %}
+<div class="standings-note">Never appeared in a Rewrite History II game.</div>
+{% elif is_placeholder %}
 <div class="standings-note">No Rewrite League stats yet &mdash; check back once this player takes the field.</div>
 {% endif %}
 
