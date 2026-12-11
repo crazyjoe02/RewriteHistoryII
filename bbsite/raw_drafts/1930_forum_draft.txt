@@ -1,0 +1,84 @@
+Round 1
+Team	Pick
+Philadelphia Phillies via STL	Wally Berger, OF
+Pittsburgh Pirates via CHW	Al Lopez, C
+Boston Braves	Tony Cuccinello, 3B
+Philadelphia Phillies	Ben Chapman, 3B
+Cincinnati Reds	Si Johnson, P
+Boston Red Sox	Doc Cramer, OF
+Cleveland Indians	Clint Brown, P
+Philadelphia A's	Roy Mahaffey, P
+Detroit Tigers	Tommy Bridges, P
+New York Yankees	Lefty Gomez, P
+Chicago White Sox via PIT	Joe Kuhel, 1B
+Brooklyn Dodgers	Gus Mancuso, C
+
+Round 2
+Team	Pick
+St. Louis Cardinals	Benny Frey, P
+Chicago White Sox	Pat Caraway, P
+Boston Braves	Rabbit Warstler, SS
+Philadelphia Phillies	Gus Suhr, 1B
+Cincinnati Reds	Sam Gray, P
+Boston Red Sox	Ed Durham, P
+Cleveland Indians	Johnny Burnett, 3B
+Philadelphia A's	Charlie Engle, 3B
+Detroit Tigers	Eric McNair, SS
+New York Yankees	Doc Marshall, SS
+Pittsburgh Pirates	Glenn Spencer, P
+Brooklyn Dodgers	George Watkins, OF
+
+Round 3
+Team	Pick
+St. Louis Cardinals	Jimmie Reese, 2B
+Chicago White Sox	Smead Jolley, OF
+Boston Braves	Joe Heving, P
+Philadelphia Phillies	Snipe Hansen, P
+Cincinnati Reds	Herb Pennock, P
+Boston Red Sox	Tom Oliver, OF
+Cleveland Indians	Phil Todt, 1B
+Philadelphia A's	Lynn Nelson, P
+St. Louis Cardinals via NYY	Clise Dudley, P
+Pittsburgh Pirates	Harry McCurdy, C
+Brooklyn Dodgers	Ray Phelps, P
+
+Round 4
+Team	Pick
+St. Louis Cardinals	Bud Teachout, P
+Chicago White Sox	Dutch Henry, P
+Boston Braves	Jim Lindsey, P
+Philadelphia Phillies	John Milligan, P
+Cincinnati Reds	Dusty Cooke, OF
+Cleveland Indians	Jim Moore, P
+Philadelphia A's	Art Shires, 1B
+New York Yankees	Leon Chagnon, P
+Pittsburgh Pirates	Dave Harris, OF
+Brooklyn Dodgers	Tiny Chaplin, P
+
+Round 5
+Team	Pick
+St. Louis Cardinals	Showboat Fisher, OF
+Chicago White Sox	Buster Chatham, 3B
+Boston Braves	Al Bool, C
+Philadelphia Phillies	Ray Hayworth, C
+Cincinnati Reds	Gene Desautels, C
+Cleveland Indians	Hod Ford, SS
+Philadelphia A's	Belve Bean, P
+New York Yankees	Bill Akers, SS
+Pittsburgh Pirates	Ike Boone, OF
+Brooklyn Dodgers	Jimmy Moore, OF
+
+Round 6
+Team	Pick
+Chicago White Sox	Jakie May, P
+Cincinnati Reds	Bob Seeds, OF
+Cleveland Indians	Monk Sherlock, 1B
+Philadelphia A's	Carl Fischer, P
+New York Yankees	Hal McKain, P
+Brooklyn Dodgers	Ed Montague, SS
+Chicago White Sox	Andy High, 3B
+Cincinnati Reds	Eddie Moore, 2B
+Philadelphia A's	Tony Rensa, C
+New York Yankees	Joe Genewich, P
+Cincinnati Reds	Pat Crawford, 2B
+Philadelphia A's	Liz Funk, OF

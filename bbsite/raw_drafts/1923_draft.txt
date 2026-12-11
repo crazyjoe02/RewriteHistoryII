@@ -1,0 +1,100 @@
+
+Round 1
+Team	Pick
+New York Giants (coled)	Charlie Root, P
+Boston Red Sox (danidon)	Heinie Manush, OF
+Pittsburgh Pirates (cammer2002)	George Grantham, 2B
+Cleveland Indians (JAMESA)	Willie Kamm, 3B
+Boston Red Sox (danidon) via STL	Lefty O'Doul, P
+Philadelphia A's (fabulous)	Homer Summa, OF
+New York Yankees (edsortails)	Harvey Hendrick, OF
+Detroit Tigers (gbakker)	Firpo Marberry, P
+Boston Braves (brian1648)	Joe Genewich, P
+Boston Red Sox (danidon) via PHI	Rube Walberg, P
+Chicago Black Sox (jmarino2)	Sloppy Thurston, P
+New York Giants (coled) via CIN	Travis Jackson, SS
+
+Round 2
+Team	Pick
+New York Giants (coled)	Larry Benton, P
+Boston Red Sox (danidon)	George Pipgras, P
+Pittsburgh Pirates (cammer2002)	Bill Harris, P
+Cleveland Indians (JAMESA)	Earl Whitehill, P
+St. Louis Cardinals (dn3524)	Les Bell, SS
+Cincinnati Reds (crazyjoe02) via PHA	Sparky Adams, SS
+Philadelphia Phillies (whoscraig) via NYY	Freddy Leach, OF
+Detroit Tigers (gbakker)	Ken Holloway, P
+Detroit Tigers (gbakker) via BSN	Pinky Hargrave, 3B
+Philadelphia Phillies (whoscraig)	Jimmie Wilson, C
+Chicago Black Sox (jmarino2)	Dutch Henry, P
+New York Yankees (edsortails) via CIN	Gene Robertson, 3B
+
+Round 3
+Team	Pick
+New York Giants (coled)	Rube Lutzke, 3B
+Boston Red Sox (danidon)	Heinie Sand, SS
+Pittsburgh Pirates (cammer2002)	Charlie Hargreaves, C
+Cleveland Indians (JAMESA)	Joe Shaute, P
+St. Louis Cardinals (dn3524)	Johnny Stuart, P
+Philadelphia A's (fabulous)	Harry Riconda, 3B
+New York Yankees (edsortails)	Benny Bengough, C
+Boston Braves (brian1648) via DET	Gus Felix, OF
+Pittsburgh Pirates (cammer2002) via BSN	Johnny Mitchell, SS
+Pittsburgh Pirates (cammer2002) via PHI	Mike Cvengros, P
+St. Louis Cardinals (dn3524) via CHW	Howard Freigau, SS
+Cincinnati Reds (crazyjoe02)	Clarence Mitchell, P
+
+Round 4
+Team	Pick
+New York Giants (coled)	Al Nixon, OF
+Boston Red Sox (danidon)	Bill Barrett, OF
+Pittsburgh Pirates (cammer2002)	Hy Myers, OF
+Cleveland Indians (JAMESA)	Jack Bentley, P
+Chicago Black Sox (jmarino2) via STL	Ivy Olson, SS
+Philadelphia A's (fabulous)	Wid Mathews, OF
+New York Yankees (edsortails)	Herb McQuaid, P
+Detroit Tigers (gbakker)	Bob Jones, 3B
+Boston Braves (brian1648)	Dutch Schliebner, 1B
+Philadelphia Phillies (whoscraig)	Bill Bayne, P
+Chicago Black Sox (jmarino2)	Harry McCurdy, C
+Cincinnati Reds (crazyjoe02)	Hank Deberry, C
+
+Round 5
+Team	Pick
+New York Giants (coled)	Maurice Archdeacon, OF
+Boston Red Sox (danidon)	Les Howe, P
+Pittsburgh Pirates (cammer2002)	Dennis Burns, P
+Cleveland Indians (JAMESA)	Fred Hofmann, C
+St. Louis Cardinals (dn3524)	Bob Smith, SS
+Philadelphia A's (fabulous)	Mickey O'Neill, C
+New York Yankees (edsortails)	Curt Fullerton, P
+Boston Braves (brian1648)	Leo Dickerman, P
+Cincinnati Reds (crazyjoe02)	Roy Meeker, P
+
+Round 6
+Team	Pick
+Pittsburgh Pirates (cammer2002)	Pinky Pittinger, 2B
+Cleveland Indians (JAMESA)	Denver Grigsby, OF
+St. Louis Cardinals (dn3524)	Paul Zahniser, P
+New York Yankees (edsortails)	Ralph Head, P
+Boston Braves (brian1648)	Buck Crouse, C
+Cincinnati Reds (crazyjoe02)	Moe Berg, SS
+
+Round 7
+Team	Pick
+Pittsburgh Pirates (cammer2002)	Steve O'Neill, C
+Cleveland Indians (JAMESA)	Ray Steineder, P
+St. Louis Cardinals (dn3524)	Fred Fussell, P
+New York Yankees (edsortails)	Tilly Walker, OF
+Boston Braves (brian1648)	Homer Ezzell, 3B
+
+Round 8
+Team	Pick
+Cleveland Indians (JAMESA)	Ray Francis, P
+St. Louis Cardinals (dn3524)	George Murray, P
+Boston Braves (brian1648)	Joe Connolly, OF
+
+Round 9
+Team	Pick
+St. Louis Cardinals (dn3524)	Reb Russell, OF
+Boston Braves (brian1648)	Dana Fillingim, P

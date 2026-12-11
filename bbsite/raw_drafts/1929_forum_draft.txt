@@ -1,0 +1,93 @@
+Round 1
+Team	Pick
+Chicago White Sox	Whit Wyatt, P
+Boston Braves	Wes Ferrell, P
+Pittsburgh Pirates via PHI, NYY	Larry French, P
+St. Louis Cardinals	Lyn Lary, 3B
+Detroit Tigers	Earl Averill, OF
+Detroit Tigers via PHI	Dale Alexander, 1B
+Cleveland Indians	Dick Porter, OF
+Cincinnati Reds	Johnny Moore, OF
+New York Yankees	Roy Johnson, OF
+Boston Red Sox	Rick Ferrell, C
+New York Yankees	Bill Dickey, C
+Brooklyn Dodgers	Johnny Frederick, OF
+
+Round 2
+Team	Pick
+Chicago White Sox	Johnny Watwood, OF
+Boston Braves	Bruce Cunningham, P
+Philadelphia Phillies	Phil Collins, P
+St. Louis Cardinals	Bob Weiland, P
+Detroit Tigers	Johnny Heving, C
+Detroit Tigers via PHA	Footsie Blair, 3B
+Cleveland Indians	Socks Seibold, P
+Cincinnati Reds	Charlie Gelbert, SS
+Pittsburgh Pirates	Heinie Meine, P
+Boston Red Sox	Milt Shoffner, P
+New York Yankees	Sammy Byrd, OF
+Brooklyn Dodgers	Ralph Judd, P
+
+Round 3
+Team	Pick
+Chicago White Sox	Norm McMillan, 3B
+Boston Braves	Joe Shaute, P
+Philadelphia Phillies	Hal Rhyne, SS
+St. Louis Cardinals	Chick Fullis, OF
+Detroit Tigers	Chief Hogsett, P
+Philadelphia A's	Charlie Gooch, 1B
+Cleveland Indians	Hal McKain, P
+Cincinnati Reds	Evar Swanson, OF
+Pittsburgh Pirates	Steve Swetonic, P
+Boston Red Sox	Gordon Rhodes, P
+Philadelphia Phillies via NYY	Ad Liska, P
+Brooklyn Dodgers	Buzz Boyle, OF
+
+Round 4
+Team	Pick
+Chicago White Sox	Bill Shores, P
+Boston Braves	Dutch Henry, P
+Philadelphia Phillies	Clise Dudley, P
+St. Louis Cardinals	Al Grabowski, P
+Philadelphia A's	Jack Warner, SS
+Cleveland Indians	Bill Sherdel, P
+Cincinnati Reds	Ken Ash, P
+Pittsburgh Pirates	Earl Grace, C
+Boston Red Sox	Bill Narleski, SS
+New York Yankees	Roy Sherid, P
+Brooklyn Dodgers	Cy Moore, P
+
+Round 5
+Team	Pick
+Chicago White Sox	Wally Schang, C
+Boston Braves	Eddie Phillips, C
+Philadelphia A's	Jim Cronin, 2B
+Cincinnati Reds	Russ Scarritt, OF
+Pittsburgh Pirates	Merv Shea, C
+New York Yankees	Art Herring, P
+Brooklyn Dodgers	Marv Gudat, P
+
+Round 6
+Team	Pick
+Chicago White Sox	Dutch Hoffman, OF
+Boston Braves	Carmen Hill, P
+Philadelphia A's	Carroll Yerkes, P
+Cincinnati Reds	Ray Moss, P
+New York Yankees	Bernie James, 2B
+Brooklyn Dodgers	John Kerr, 2B
+
+Round 7
+Team	Pick
+Chicago White Sox	Randy Reese, 2B
+Boston Braves	Billy Rhiel, 2B
+Cincinnati Reds	Ossie Orwoll, P
+New York Yankees	Ed Carroll, P
+Brooklyn Dodgers	Fred Brickell, OF
+Chicago White Sox	Lou Koupal, P
+Boston Braves	Johnny Miljus, P
+Cincinnati Reds	Red Peery, P
+New York Yankees	Ray Gardner, SS
+Boston Braves	Chad Kimsey, P
+Cincinnati Reds	Art Nehf, P
+Boston Braves	Cedric Durst, OF
+Boston Braves	Buck Crouse, C

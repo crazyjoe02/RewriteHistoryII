@@ -45,6 +45,7 @@ ALIASES = {"philadelphia a's": "philadelphia athletics",
            "n,y. mets": "new york mets",
            "cal angeles": "california angels",
            "houston colt 45's": "houston colt .45s",
+           "houston colt 45s": "houston colt .45s",
            "senators of washington": "washington senators",
            "athletics of philadelphia": "philadelphia athletics"}
 

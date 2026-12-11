@@ -1,0 +1,87 @@
+Round 1
+Team	Pick
+Boston Braves	Paul Waner, OF
+Pittsburgh Pirates via PHI	Joe Cronin, 2B
+New York Yankees via PHA, STL	Tony Lazzeri, 2B
+Chicago White Sox	Tommy Thomas, P
+Detroit Tigers via NYY	Babe Herman, 1B
+Detroit Tigers	Charlie Gehringer, 2B
+New York Giants	Mel Ott, OF
+St. Louis Cardinals	Jack Russell, P
+Cleveland Indians	Willis Hudlin, P
+Boston Red Sox via CIN	Allen Sothoron, P
+Pittsburgh Pirates	Dick Cox, OF
+Boston Red Sox	Buddy Myer, SS
+
+Round 2
+Team	Pick
+Detroit Tigers via BSN	Alvin Crowder, P
+Philadelphia Phillies	Bill Hallahan, P
+Philadelphia A's	Alex Metzler, OF
+Chicago White Sox	Bill Hunnefield, SS
+New York Yankees	Danny Taylor, OF
+Boston Braves via DET	Chick Davies, P
+New York Giants	Jack Smith, OF
+St. Louis Cardinals	Joe Bush, P
+Cleveland Indians	Heinie Mueller, OF
+Boston Braves via CIN	Ernie Nevers, P
+Philadelphia Phillies via PIT	Larry Woodall, C
+Boston Red Sox	Ski Melillo, 2B
+
+Round 3
+Team	Pick
+Boston Braves	Johnny Werts, P
+Philadelphia Phillies	Denny Sothern, OF
+Philadelphia A's	LAST PICK Joe Pate, P
+Chicago White Sox	Hal Rhyne, 2B
+New York Yankees	Sam Gibson, P
+Detroit Tigers	LAST PICK Johhny Grabowski, C
+New York Giants	Bill Wambsganss, SS
+St. Louis Cardinals	Jimmy Ring, P
+Cleveland Indians	Dutch Levsen, P
+Cincinnati Reds	Clyde Beck, 2B
+Pittsburgh Pirates	Al Wingo, OF
+Boston Red Sox	LAST PICK Bennie Tate, C
+
+Round 4
+Team	Pick
+Boston Braves	Bunny Hearn, P
+Pittsburgh Pirates via PHI	Don Songer, P
+Chicago White Sox	Ike Eichrodt, OF
+New York Yankees	Mike Gazella, 3B
+New York Giants	Ty Tyson, OF
+St. Louis Cardinals	LAST PICK Jake Flowers, 2B
+Cleveland Indians	LAST PICK Wattie Holm, OF
+Cincinnati Reds	Cuckoo Christensen, OF
+Pittsburgh Pirates	Bob Osborn, P
+
+Round 5
+Team	Pick
+Boston Braves	Win Ballou, P
+Philadelphia Phillies	Myles Thomas, P
+Chicago White Sox	Si Rosenthal, OF
+New York Yankees	John Bischoff, C
+New York Giants	LAST PICK Jack Bentley, 1B
+Cincinnati Reds	Alex Gaston, C
+Pittsburgh Pirates	Hal Wiltse, P
+
+Round 6
+Team	Pick
+Boston Braves	LAST PICK Ed Taylor, 3B
+Philadelphia Phillies	LAST PICK Johnny Butler, SS
+Chicago White Sox	Hal Goldsmith, P
+New York Yankees	Augie Johns, P
+Cincinnati Reds	Lefty Wllis, P
+Pittsburgh Pirates	Roger Peckinpaugh, SS
+
+Round 7
+Team	Pick
+Chicago White Sox	Billy Zitzmann, OF
+New York Yankees	Wayland Dean, P
+Cincinnati Reds	Mickey O'Neil, C
+Pittsburgh Pirates	Bill Regan, 2B
+Chicago White Sox	LAST PICK Alex Ferguson, P
+New York Yankees	LAST PICK Merwin Jacobson, OF
+Cincinnati Reds	Foster Edwards, P
+Pittsburgh Pirates	LAST PICK Stuffy McInnis, 1B
+Cincinnati Reds	LAST PICK Walter Beall, P

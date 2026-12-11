@@ -208,6 +208,11 @@ class LeagueContext:
             dates += [r["Date"] for r in _load(os.path.join(data_dir, str(s), "schedule.csv"))
                       if str(r.get("HomeScore", "")).strip() != "" and r.get("Date")]
         self.sim_date = max(dates) if dates else ""
+        if not self.sim_date:
+            # No game logs: the league has finished through its last season with standings, so
+            # deaths are revealed through December 31 of that season (e.g. 1971 -> before 1972).
+            done = [s for s in self.seasons if os.path.exists(os.path.join(data_dir, str(s), "standings.csv"))]
+            self.sim_date = f"{max(done)}-12-31" if done else ""
 
         self._build_leaderboards()
 

@@ -528,7 +528,7 @@ def main():
             whole, _, frac = str(r.get("IP") or "0").partition(".")
             outs += int(whole or 0) * 3 + {"": 0, "0": 0, "1": 1, "3": 1, "2": 2, "7": 2}.get(frac[:1], 0)
         war_sum = sum(float(r.get("WAR") or 0) for r in rows)
-        psums["IP"] = f"{outs // 3}.{ {0: 0, 1: 3, 2: 7}[outs % 3] }"
+        psums["IP"] = f"{outs // 3}.{outs % 3}"
         ip = outs / 3 or 1
         era = 9 * psums["ER"] / ip
         whip = (psums["BB"] + psums["H"]) / ip
@@ -1399,6 +1399,21 @@ def main():
             if row["PlayerID"]:
                 players[row["PlayerID"]].setdefault("exclusive", row)
 
+    # --- Expansion drafts (data/<season>/expansion_draft.csv) ---
+    expansion_by_season = {}
+    for _xp in sorted(glob.glob(os.path.join(DATA_DIR, "*", "expansion_draft.csv"))):
+        _rows = load_csv(_xp)
+        for row in _rows:
+            row["Season"] = int(row["Season"]); row["Round"] = int(row["Round"]); row["Pick"] = int(row["Pick"])
+            row["PlayerID"] = resolve_player_name(row["Player"])
+            _te, _fe = era_for(row["TeamAbbr"], row["Season"]), era_for(row["FromTeamAbbr"], row["Season"])
+            row["TeamName"] = _te["FranchiseName"] if _te else row["TeamAbbr"]
+            row["FromTeamName"] = _fe["FranchiseName"] if _fe else row["FromTeamAbbr"]
+            if row["PlayerID"]:
+                players[row["PlayerID"]].setdefault("expansion", []).append(row)
+        if _rows:
+            expansion_by_season[_rows[0]["Season"]] = _rows
+
     # --- Narrative draft-day trades (multi-asset trades involving picks + players) ---
     # Full team names (every era in franchises.csv) -> code, for linking team names in trade write-ups
     TEAM_LINK_ALIASES = {}
@@ -1557,6 +1572,11 @@ def main():
             trade_entries.append({"season": t["Season"], "html": html})
 
         # Exclusives: kept by a team at the start of the league without being drafted
+        for xd in pdata.get("expansion", []):
+            trade_entries.insert(0, {"season": xd["Season"], "html":
+                f'Selected by the <a href="../teams/{hub_for(xd["TeamAbbr"], xd["Season"])}/index.html">{xd["TeamName"]}</a> '
+                f'from the <a href="../teams/{hub_for(xd["FromTeamAbbr"], xd["Season"])}/index.html">{xd["FromTeamName"]}</a> '
+                f'in the <a href="../draft/{xd["Season"]}-expansion.html">{xd["Season"]} Expansion Draft</a>.'})
         ex = pdata.get("exclusive")
         if ex:
             trade_entries.insert(0, {"season": ex["Season"], "html":
@@ -2045,6 +2065,7 @@ def main():
               postseason=postseason_by_season.get(season),
               series_results=series_results.get(season, []),
               has_draft=season in draft_by_season,
+              has_expansion_draft=season in expansion_by_season,
               trades=trades_by_season.get(season, []),
               pick_trades=pick_trades_by_season.get(season, []),
               is_preseason=year_is_preseason[season], is_live=year_is_live[season])
@@ -2062,6 +2083,9 @@ def main():
                 _ex_groups.append({"league": LEAGUE_NAMES[_lg], "teams": _teams})
         write(f"draft/{season}.html", "draft_results.html", season=season, draft_picks=picks,
               exclusive_groups=_ex_groups)
+
+    for season, picks in expansion_by_season.items():
+        write(f"draft/{season}-expansion.html", "expansion_draft.html", season=season, draft_picks=picks)
 
     # --- Seasons index page (modeled on baseball-reference.com/leagues/) ---
     SUMMARY_AWARDS = ["MVP", "Cy Young", "Fireman", "Rookie of the Year"]

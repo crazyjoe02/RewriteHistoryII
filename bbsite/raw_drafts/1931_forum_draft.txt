@@ -1,0 +1,80 @@
+Round 1
+Team	Pick
+Cleveland Indians	Joe Vosmik, OF
+St. Louis Cardinals via PHA	Ripper Collins, 1B
+Cincinnati Reds via STL	Ernie Lombardi, C
+Chicago White Sox	Luke Appling, SS
+Boston Braves	Billy Herman, 2B
+St. Louis Cardinals via CIN	Paul Derringer, P
+St. Louis Cardinals via PHI	Lon Warneke, P
+Chicago White Sox via PIT	Vic Frasier, P
+Brooklyn Dodgers via DET	Billy Jurges, 3B
+Boston Red Sox	Ivy Andrews, P
+St. Louis Cardinals via NYY	Pepper Martin, OF
+Brooklyn Dodgers	Van Mungo, P
+
+Round 2
+Team	Pick
+Cleveland Indians	Odell Hale, 3B
+Cincinnati Reds via PHA	Gee Walker, OF
+St. Louis Cardinals	Roy Parmelee, P
+Chicago White Sox	Marv Owen, 3B
+Boston Braves	Billy Urbanski, 3B
+Cincinnati Reds	Jim Weaver, P
+Philadelphia Phillies	Johnny Vergez, 3B
+Pittsburgh Pirates	Carl Reynolds, OF
+Detroit Tigers	Jack Burns, 1B
+Boston Red Sox	Dib Williams, SS
+New York Yankees	Oral Hildebrand, P
+Brooklyn Dodgers	Sam Leslie, 1B
+
+Round 3
+Team	Pick
+Cleveland Indians	Billy Sullivan, 3B
+Philadelphia A's	Vince Barton, OF
+St. Louis Cardinals	Jake Flowers, 2B
+Chicago White Sox	Tony Piet, 2B
+Boston Braves	Wes Schulmerich, OF
+Cincinnati Reds	Bill Harris, P
+Philadelphia Phillies	Hal Haid, P
+Pittsburgh Pirates	Woody Jensen, OF
+Detroit Tigers	Ed Baecht, P
+New York Yankees	Jim Levey, SS
+
+Round 4
+Team	Pick
+Cleveland Indians	Ed Morris, P
+Philadelphia A's	Bob Kline, P
+Chicago White Sox	Frank Grube, C
+Boston Braves	Red Worthington, OF
+Cincinnati Reds	Gordon Slade, SS
+Philadelphia Phillies	Buzz Arlett, OF
+Pittsburgh Pirates	Joe Shaute, P
+New York Yankees	Bill Sherdel, P
+
+Round 5
+Team	Pick
+Philadelphia A's	Fred Bennett, OF
+Chicago White Sox	Rip Collins, P
+Boston Braves	Chad Kimsey, P
+Cincinnati Reds	Hal Lee, OF
+Philadelphia Phillies	Jim Mooney, P
+Pittsburgh Pirates	Casper Aspjornsen, C
+New York Yankees	Clyde Sukeforth, C
+
+Round 6
+Team	Pick
+Philadelphia A's	Estel Crabtree, OF
+Cincinnati Reds	Wally Hebert, P
+Philadelphia Phillies	Jack Berly, P
+New York Yankees	Neal Finn, 2B
+Philadelphia A's	Ed Grimes, 3B
+Cincinnati Reds	Johnny Welch, P
+Philadelphia Phillies	Earl Grace, C
+New York Yankees	Urbane Pickering, 3B
+Philadelphia A's	Howdy Groskloss, 2B
+Philadelphia Phillies	Hank McDonald, P
+New York Yankees	Frank Watt, P
+Philadelphia A's	Les Mallon, 2B
+New York Yankees	Hub Walker, OF
+Philadelphia A's	Stew Bolen, P

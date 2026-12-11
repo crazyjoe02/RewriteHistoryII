@@ -1,0 +1,82 @@
+Round 1
+Team	Pick
+Boston Red Sox	Lefty Grove, P
+Philadelphia Athletics via STL	Mickey Cochrane, C
+Boston Braves	Kent Greenfield, P
+New York Yankees via CHW, DET	Red Ruffing, P
+New York Yankees	Lou Gehrig, 1B
+Detroit Tigers via NYG	Freddy Leach, OF
+Cincinnati Reds	Milt Gaston, P
+New York Yankees via PIT	Earle Combs, OF
+Cleveland Indians	Jesse Petty, P
+Boston Red Sox via PHI	Billy Rogell, 2B
+Detroit Tigers via PHA, STL	Mark Koenig, SS
+New York Giants via DET	Freddie Fitzsimmons, P
+
+Round 2
+Team	Pick
+Philadelphia Phillies via BOS	Lloyd Brown, P
+St. Louis Cardinals	Skinny Graham, P
+Boston Braves	Jimmy Welsh, OF
+Chicago White Sox	Johnny Hodapp, 3B
+New York Yankees	Ownie Carroll, P
+New York Giants	Jigger Statz, OF
+Cleveland Indians via CIN	Dick Cox, OF
+Boston Red Sox via PIT	Jack Rothrock, SS
+Cleveland Indians	Jake Miller, P
+Philadelphia Phillies	Clarence Huber, 3B
+Philadelphia Athletics	Hank Johnson, P
+Detroit Tigers	Bobby Lamotte, SS
+
+Round 3
+Team	Pick
+Boston Red Sox	Ben Paschal, OF
+St. Louis Cardinals	Art Reinhart, P
+Boston Braves	Frank Snyder, C
+Chicago White Sox	Dave Harris, OF
+New York Yankees	Eddie Dyer, P
+New York Giants	Garland Buckeye, P
+Cincinnati Reds	Tom Sheehan, P
+Boston Red Sox via PIT	Mandy Brooks, OF
+Cleveland Indians	Freddy Spurgeon, 3B
+Philadelphia Phillies	Dutch Ulrich, P
+Philadelphia Athletics	Jim Poole, 1B
+Detroit Tigers	Stuffy McInnis, 1B
+
+Round 4
+Team	Pick
+St. Louis Cardinals	Dutch Leonard, P
+Boston Braves	William Marriott, 3B
+Chicago White Sox	Ike Davis, SS
+New York Yankees	Doc Farrell, SS
+Detroit Tigers via NYG	Babe Pinelli, 3B
+Cincinnati Reds	Chuck Dressen, 3B
+Pittsburgh Pirates	By Speece, P
+Philadelphia Phillies	Chick Fewster, 2B
+Philadelphia Athletics	Walter French, OF
+
+Round 5
+Team	Pick
+St. Louis Cardinals	Duster Mails, P
+Boston Braves	Jack Bentley, P
+Chicago White Sox	Jackie Tavener, SS
+New York Giants	George Mogridge, P
+Cincinnati Reds	Neal Brady, P
+Pittsburgh Pirates	Bobby Veach, OF
+Philadelphia Phillies	Johnny Neun, 1B
+Philadelphia Athletics	Red Oldham, P
+
+Round 6
+Team	Pick
+St. Louis Cardinals	Charlie Robertson, P
+Boston Braves	Harry Biemiller, P
+Cincinnati Reds	Ike Kamp, P
+Pittsburgh Pirates	Tommy Griffith, OF
+Philadelphia Phillies	Billy Zitzmann, OF
+Philadelphia Athletics	Doc Gautreau, 2B
+Boston Braves	Joe Klugmann, 2B
+Cincinnati Reds	Paul Zahniser, P
+Boston Braves	Art Decatur, P
+Cincinnati Reds	Pea Ridge Day, P
+Boston Braves	Buster Ross, P
+Cincinnati Reds	Pat McNulty, OF

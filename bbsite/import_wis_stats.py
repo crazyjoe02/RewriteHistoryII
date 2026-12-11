@@ -118,6 +118,7 @@ def main(path):
             skipped[section] += 1          # WIS roster filler
             continue
         rec["Prospect"] = "Y" if prospect else ""
+        rec["SN"] = str(season)   # WIS gives a prospect's card year (e.g. 2026); show the season he played
         rec["Team"] = team["Abbr"]
         rec["Player"] = splits.get((season, team["Abbr"], rec["Player"]), rec["Player"])
         if section.startswith("postseason"):

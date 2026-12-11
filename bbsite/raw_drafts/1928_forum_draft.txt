@@ -1,0 +1,92 @@
+Round 1
+Team	Pick
+Philadelphia Phillies	Chuck Klein, OF
+St. Louis Cardinals	Spud Davis, C
+Cleveland Indians	Mel Harder, P
+Chicago White Sox	Red Kress, SS
+Boston Braves	Pinky Whitney, 3B
+Philadelphia A's	George Earnshaw, P
+Boston Red Sox	Ed Morgan, 1B
+Detroit Tigers	Dick Bartell, 2B
+Pittsburgh Pirates	Ed Brandt, P
+New York Giants	Carl Hubbell, P
+Philadelphia A's via CIN	George Blaeholder, P
+St. Louis Cardinals via NYY	Leo Durocher, 2B
+
+Round 2
+Team	Pick
+Philadelphia Phillies	Pat Malone, P
+St. Louis Cardinals	Bill Walker, P
+Cleveland Indians	John Stone, OF
+Chicago White Sox	Grady Adkins, P
+Boston Braves	Ray Benge, P
+Philadelphia A's	Mule Haas, OF
+Boston Red Sox	Ed Morris, P
+Detroit Tigers	Vic Sorrell, P
+Pittsburgh Pirates	Del Bissonette, 1B
+New York Giants	Ben Cantwell, P
+Cincinnati Reds	Rollie Hemsley, C
+New York Yankees	Chick Autry, C
+
+Round 3
+Team	Pick
+Philadelphia Phillies	Don Hurst, 1B
+St. Louis Cardinals	Joe Stripp, OF
+Cleveland Indians	Bill Cissell, SS
+Chicago White Sox	Charlie Berry, C
+Boston Braves	Randy Moore, OF
+Philadelphia A's	Jackie Hayes, 2B
+Boston Red Sox	Clyde Sukeforth, C
+Detroit Tigers	Bill Sweeney, 1B
+Pittsburgh Pirates	Erv Brame, P
+New York Giants	Dick Coffman, P
+Cincinnati Reds	Boom-Boom Beck, P
+New York Yankees	Eddie Kenna, C
+
+Round 4
+Team	Pick
+Philadelphia Phillies	Wally Gilbert, 3B
+New York Yankees via STL	Red Barnes, OF
+Cleveland Indians	Carl Lind, 2B
+Chicago White Sox	Percy Jones, P
+Boston Braves	Art Delaney, P
+Philadelphia A's	Larry Bettencourt, 3B
+Pittsburgh Pirates	Wally Roettger, OF
+New York Giants	Jack Ogden, P
+Cincinnati Reds	Hod Lisenbee, P
+New York Yankees	Andy Cohen, 2B
+
+Round 5
+Team	Pick
+Philadelphia Phillies	Hal Haid, P
+Cleveland Indians	Carl Reynolds, OF
+Chicago White Sox	Otis Brannan, 2B
+Boston Braves	Freddy Maguire, 2B
+Philadelphia A's	John Milligan, P
+Pittsburgh Pirates	Ed Holley, P
+New York Giants	Earl Clark, OF
+Cincinnati Reds	Jim Faulkner, P
+New York Yankees	George Loepp, OF
+
+Round 6
+Team	Pick
+Philadelphia Phillies	Al Spohrer, C
+Cleveland Indians	Merv Shea, C
+Chicago White Sox	Hal Carlson, P
+Boston Braves	Stan Coveleski, P
+Philadelphia A's	Moe Berg, C
+New York Giants	Red Dorman, OF
+New York Yankees	Augie Walsh, P
+
+Round 7
+Team	Pick
+Cleveland Indians	Pat Simmons, P
+Boston Braves	Walt Lerian, C
+Philadelphia A's	Paul Easterling, OF
+New York Yankees	Tris Speaker, OF
+
+Round 8
+Team	Pick
+Boston Braves	Heinie Sand, SS
+Boston Braves	Gene Robertson, 3B
+Boston Braves	Rube Ehrhardt, P

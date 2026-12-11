@@ -169,8 +169,8 @@
 {% endfor %}
 
 <h2 class="section-title">Transactions</h2>
-{% if has_draft %}
-<div class="standings-note"><a href="{{ root }}draft/{{ season }}.html">{{ season }} Draft Results</a></div>
+{% if has_draft or has_expansion_draft %}
+<div class="standings-note">{% if has_expansion_draft %}<a href="{{ root }}draft/{{ season }}-expansion.html">{{ season }} Expansion Draft</a>{% if has_draft %} &nbsp;&middot;&nbsp; {% endif %}{% endif %}{% if has_draft %}<a href="{{ root }}draft/{{ season }}.html">{{ season }} Draft Results</a>{% endif %}</div>
 {% endif %}
 {% if pick_trades %}
 <h3>Trades</h3>

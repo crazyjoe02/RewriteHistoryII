@@ -1,0 +1,84 @@
+Round 1
+Team	Pick
+Philadelphia Phillies via NYY	Jimmie Foxx, 1B
+Boston Braves	Lloyd Waner, OF
+New York Yankees via PIT, PHI	Wilcy Moore, P
+Philadelphia A's	Woody English, SS
+Boston Red Sox	Danny Macfayden, P
+New York Giants	Ethan Allen, OF
+New York Yankees via PHI	Bump Hadley, P
+Chicago White Sox	Sam West, OF
+St. Louis Cardinals	Fred Frankhouse, P
+Cleveland Indians	Lefty Stewart, P
+Boston Braves via DET	Jumbo Elliott, P
+Cincinnati Reds	Johnny Miljus, P
+
+Round 2
+Team	Pick
+Boston Red Sox via NYY	Fred Schulte, OF
+Boston Braves	Lance Richbourg, OF
+Pittsburgh Pirates	Fresco Thompson, 2B
+Philadelphia A's	Hod Lisenbee, P
+New York Yankees via BOS	Jing Johnson, P
+New York Giants	Shanty Hogan, C
+Philadelphia Phillies	Zack Taylor, C
+Chicago White Sox	Ted Blankenship, P
+St. Louis Cardinals	Johnny Schulte, C
+Cleveland Indians	Wally Pipp, 1B
+St. Louis Cardinals via DET	Ernie Orsatti, OF
+Philadelphia Phillies via CIN	Bobby Burke, P
+
+Round 3
+Team	Pick
+Detroit Tigers via NYY	Earl Webb, OF
+Boston Braves	Jack Warner, 3B
+Pittsburgh Pirates	Adam Comorosky, OF
+Philadelphia A's	Joe Boley, SS
+Boston Red Sox	Pete Appleton, P
+New York Giants	Pete Scott, OF
+Philadelphia Phillies	George Smith, P
+Chicago White Sox	Bud Clancy, 1B
+St. Louis Cardinals	Wally Gerber, SS
+Cleveland Indians	Roy Spencer, C
+Detroit Tigers	Grover Hartley, C
+Cincinnati Reds	Clyde Sukeforth, C
+
+Round 4
+Team	Pick
+Boston Braves	Luke Urban, C
+Pittsburgh Pirates	Joe Dawson, P
+Philadelphia A's	Charlie Robertson, P
+Boston Red Sox	Fred Hofmann, C
+New York Giants	Les Mann, OF
+Philadelphia Phillies	Dick Spalding, OF
+Chicago White Sox	Elmer Jacobs, P
+St. Louis Cardinals	Heinie Schuble, SS
+Cleveland Indians	Foster Edwards, P
+Detroit Tigers	Josh Billings, P
+Cincinnati Reds	Mike Cvengros, P
+
+Round 5
+Team	Pick
+Boston Braves	Art Mills, P
+Philadelphia A's	Bill Clarkson, P
+Boston Red Sox	Jack Cummings, C
+New York Giants	Ben Paschal, OF
+Philadelphia Phillies	Claude Willoughby, P
+Detroit Tigers	Bert Cole, P
+Cincinnati Reds	Merv Shea, C
+
+Round 6
+Team	Pick
+Boston Braves	Guy Morrison, P
+Philadelphia A's	Norman Plitt, P
+New York Giants	Bobby Reeves, SS
+Philadelphia Phillies	Otto Miller, SS
+Detroit Tigers	Bubber Jonnard, C
+Cincinnati Reds	Randy Reese, 3B
+
+Round 7
+Team	Pick
+Boston Braves	Fred Haney, 3B
+Philadelphia Phillies	Les Sweetland, P
+Detroit Tigers	Jay Partridge, 2B
+Cincinnati Reds	Hub Pruett, P

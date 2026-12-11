@@ -1,0 +1,78 @@
+Round 1
+Team	Pick
+Chicago White Sox	Hal Schumacher, P
+Cincinnati Reds	Stan Hack, 3B
+St. Louis Browns	Dizzy Dean, P
+Pittsburgh Pirates	Arky Vaughan, SS
+St. Louis Cardinals	Joe Medwick, OF
+Cleveland Indians	Johnny Allen, P
+Boston Braves	Buck Jordan, 1B
+Boston Red Sox	Bucky Walters, 3B
+Brooklyn Dodgers via DET	Bill Swift, P
+St. Louis Cardinals via PHI	Tex Carleton, P
+Brooklyn Dodgers	Jo-Jo Moore, OF
+New York Yankees	Frankie Crosetti, SS
+
+Round 2
+Team	Pick
+Boston Braves via CHW	Bob Brown, P
+St. Louis Browns via CIN	Bruce Campbell, OF
+St. Louis Browns	Frank Demaree, OF
+Pittsburgh Pirates	Benny Frey, P
+St. Louis Cardinals	Ed Holley, P
+Cleveland Indians	Jack Rothrock, OF
+Philadelphia Phillies via BSN	Charlie Gelbert, SS
+Boston Red Sox	Monte Weaver, P
+Detroit Tigers	Dick Coffman, P
+Philadelphia Phillies	Al Todd, C
+Brooklyn Dodgers	Len Koenecke, OF
+New York Yankees	Kiddo Davis, OF
+
+Round 3
+Team	Pick
+Chicago White Sox	Sugar Cain, P
+St. Louis Cardinals via CIN	Bud Tinning, P
+St. Louis Browns	Bud Clancy, 1B
+Pittsburgh Pirates	Red Worthington, OF
+Cleveland Indians	Joe Judge, 1B
+Boston Braves	Debs Garms, OF
+Boston Red Sox	Benny Bengough, C
+Detroit Tigers	Carey Selph, 3B
+Philadelphia Phillies	Dib Williams, 2B
+New York Yankees	Jumbo Brown, P
+
+Round 4
+Team	Pick
+Chicago White Sox	Paul Gregory, P
+Cincinnati Reds	Rabbit Maranville, 2B
+St. Louis Browns	Art Scharein, 3B
+Pittsburgh Pirates	Bob Seeds, OF
+Cleveland Indians	Marv Olson, 2B
+Boston Braves	Fritz Knothe, 3B
+Boston Red Sox	Tony Freitas, P
+Detroit Tigers	Tom Jenkins, OF
+Philadelphia Phillies	Ed Coleman, OF
+New York Yankees	Myril Hoag, OF
+
+Round 5
+Team	Pick
+Chicago White Sox	Bill Chamberlain, P
+Cincinnati Reds	Rabbit Warstler, SS
+St. Louis Browns	Johnny Heving, C
+Pittsburgh Pirates	Tom Padden, C
+Cleveland Indians	Buck Marrow, P
+Boston Braves	Bennie Tate, C
+Detroit Tigers	Jo-Jo White, OF
+Philadelphia Phillies	Reggie Grabowski, P
+New York Yankees	Rogers Hornsby, OF
+
+Round 6
+Team	Pick
+Chicago White Sox	Lew Krausse, Sr, P
+Cincinnati Reds	Ray Phelps, P
+Cleveland Indians	Harry Davis, 1B
+Boston Braves	Moe Berg, C
+Philadelphia Phillies	Dutch Holland, OF
+New York Yankees	Phil Gallivan, P
+Cincinnati Reds	Allyn Stout, P
+Cincinnati Reds	Bruce Cunningham, P

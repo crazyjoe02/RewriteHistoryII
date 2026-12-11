@@ -45,9 +45,101 @@ NAME_FIXES = {
     "Bill Haefnner": "Bill Haeffner",
     "Bob Fothergil": "Bob Fothergill",
     "Curley Ogden": "Curly Ogden",
+    "Wid Mathews": "Wid Matthews",
+    "Sarge Connelly": "Sarge Connally",
+    "Johhny Grabowski": "Johnny Grabowski",
+    "Jim Bagby": "Jim Bagby Jr.",
+    "Lefty Wllis": "Lefty Willis",
+    "Freddy Maguire": "Freddie Maguire",
+    "Casper Aspjornsen": "Casper Asbjornson",
+    "Jo-Jo Moore": "Jo-jo Moore",
+    "Jo-Jo White": "Jo-jo White",
+    "Jo-Jo Morrissey": "Jo-jo Morrissey",
+    "Lew Krausse, Sr": "Lew Krausse Sr.",
+    "School Boy Rowe": "Schoolboy Rowe",
+    "Eldon Auker": "Elden Auker",
+    "Taylor Douhit": "Taylor Douthit",
+    "Aguie Galan": "Augie Galan",
+    "Harlond Cliff": "Harlond Clift",
+    "Rip Radcliffe": "Rip Radcliff",
+    "Johnny Fredrick": "Johnny Frederick",
+    "LeRoy Herrmann": "Leroy Herrmann",
+    "Joe DiMaggio": "Joe Dimaggio",
+    "Randy Gumpbert": "Randy Gumpert",
+    "Birbie Tebbetts": "Birdie Tebbetts",
+    "George Myer": "Buddy Myer",
+    "Emmerson Dickman": "Emerson Dickman",
+    "Frank Frankhouse": "Fred Frankhouse",
+    "Maurice Van Robays": "Maurice Vanrobays",
+    "Marv Bruer": "Marv Breuer",
+    "Nick Strincivich": "Nick Strincevich",
+    "Phil Rizutto": "Phil Rizzuto",
+    "Early Winn": "Early Wynn",
+    "Johnny Beazly": "Johnny Beazley",
+    "Clyde Klutz": "Clyde Kluttz",
+    "Harry Breechen": "Harry Brecheen",
+    "Paul O'Day": "Paul O'Dea",
+    "Frank Coleman": "Frank Colman",
+    "Al Gettei": "Al Gettel",
+    "Ken Holcomb": "Ken Holcombe",
+    "Jim Bagby Jr": "Jim Bagby Jr.",
+    "Ty LaForest": "Ty Laforest",
+    "Earl Torgenson": "Earl Torgeson",
+    "Stan Rojeck": "Stan Rojek",
+    "Lenny Merullo": "Lennie Merullo",
+    "Earl Harriest": "Earl Harrist",
+    "Larry Dolby": "Larry Doby",
+    "Al Dark": "Alvin Dark",
+    "Ron Smalley": "Roy Smalley",
+    "Del Crandell": "Del Crandall",
+    "MIckey Mantle": "Mickey Mantle",
+    "Clem LaBine": "Clem Labine",
+    "Chet Nichols Jr": "Chet Nichols Jr.",
+    "Ebba St Claire": "Ebba St. Claire",
+    "Lew Burdet": "Lew Burdette",
+    "Willie Miranda": "Willy Miranda",
+    "Ray Jablonsky": "Ray Jablonski",
+    "Johnny O’Brien": "Johnny O'Brien",
+    "Nelson Burbink": "Nelson Burbrink",
+    "Jose Valdevisio": "Jose Valdivielso",
+    "Norm Sierbern": "Norm Siebern",
+    "Hal R. Smith": "Hal Smith #2",
+    "Don Blassingame": "Don Blasingame",
+    "Mike Forniels": "Mike Fornieles",
+    "Félix Mantilla": "Felix Mantilla",
+    "Chico Fernadnez": "Chico Fernandez",
+    "Juan Pizzaro": "Juan Pizarro",
+    "Rus Nixon": "Russ Nixon",
+    "Ryan Duren": "Ryne Duren",
+    "Roman Meijas": "Roman Mejias",
+    "Wille McCovey": "Willie McCovey",
+    "Ken Hadley": "Kent Hadley",
+    "Pumsie Green": "Pumpsie Green",
+    "John Blanchard": "Johnny Blanchard",
+    "Mike de la Hoz": "Mike Dela Hoz",
+    "Dick LeMay": "Dick Lemay",
+    "Lew Krausse Jr": "Lew Krausse Jr.",
+    "Bill Freehand": "Bill Freehan",
+    "Jimmy Wynn": "Jim Wynn",
+    "Vic Davilillo": "Vic Davalillo",
+    "Al Weise": "Al Weis",
+    "Mel Stottlemyre": "Mel Stottlemyre Sr.",
+    "Chariey Smith": "Charley Smith",
+    "Glen Beckert": "Glenn Beckert",
+    "Phil Neikro": "Phil Niekro",
+    "Jim Lefebevre": "Jim Lefebvre",
+    "JC Martin": "J.C. Martin",
+    "Bill Mazeroskim": "Bill Mazeroski",
+    "Gene Tennace": "Gene Tenace",
+    "Bob D. Johnson": "Bob Johnson #3",
+    "Jim Shellenbach": "Jim Shellenback",
+    "MIlt Wilcox": "Milt Wilcox",
+    "Garry Jesdat": "Garry Jestadt",
+    "Mickey O'Neill": "Mickey O'Neil",
 }
 # Old/real-life codes people write in "via" notes -> this league's code for that season
-VIA_FIXES = {"CLE": "CLV", "NY1": "NYG"}
+VIA_FIXES = {"CLE": "CLV", "NY1": "NYG", "SLB": "BAL", "WSH": "WAS", "WSA": "WAS", "SFG": "SFO",
+             "SEA": "SEP", "CBS": "CHW", "CLV": "CLE"}
 
 POS = r"(P|C|1B|2B|3B|SS|LF|CF|RF|OF|DH|IF|UT)"
 
@@ -67,18 +159,36 @@ def via_abbr(code, season, eras):
     active = {e["Abbr"] for e in eras_for(season, eras)}
     if code in active:
         return code
-    return VIA_FIXES.get(code, code)
+    fixed = VIA_FIXES.get(code, code)
+    return fixed if fixed in active else code
+
+
+POS_FIX = {"SP": "P", "RP": "P"}
 
 
 def split_pick(text):
-    """'Babe Ruth, OF' / 'Ivy Griffin,1B' / 'Lefty Leifield. P' -> (name, pos)."""
-    m = re.match(rf"^(.*?)[,.]\s*{POS}\s*$", text.strip())
-    if not m:
+    """'Babe Ruth, OF' / 'Ivy Griffin,1B' / 'Lefty Leifield. P' / 'Albie Pearson OF' /
+    'P Chubby Dean' / 'Gary Nolan, SP' / 'Butch Nieman,' -> (name, pos)."""
+    t = text.strip()
+    pos_any = r"(P|C|1B|2B|3B|SS|LF|CF|RF|OF|DH|IF|UT|SP|RP)"
+    m = (re.match(rf"^([A-Z][^\t]*?)\s*[,.]?\s+{pos_any}\s*$", t, re.I)
+         or re.match(rf"^([A-Z][^\t]*?)[,.]\s*{pos_any}\s*$", t, re.I))
+    if m:
+        name, pos = m.group(1).strip(), m.group(2).upper()
+    else:
+        m = re.match(rf"^{pos_any}\s+([A-Z][a-z].*?[a-z.])\s*$", t)
+        if m:
+            name, pos = m.group(2).strip(), m.group(1).upper()
+        else:
+            m = re.match(r"^([A-Z][a-z'.]+(?: [A-Z][A-Za-z'.]+)+),$", t)
+            if not m:
+                return None
+            name, pos = m.group(1), ""
+    name = re.sub(r"^LAST PICK\s+", "", name.rstrip(",. "), flags=re.I)
+    if len(name.split()) < 2 or re.search(r"\d|\b(via|PM|AM)\b", name):
         return None
-    name = NAME_FIXES.get(m.group(1).strip(), m.group(1).strip())
-    if name.endswith(","):
-        name = name[:-1]
-    return name, m.group(2)
+    name = NAME_FIXES.get(name, name)
+    return name, POS_FIX.get(pos, pos)
 
 
 def known_names(season):
@@ -109,6 +219,13 @@ def main(season, draft_path, excl_path=None):
         if rnd is None or not line or line.startswith("Team") or line.startswith("**") \
                 or re.search(r"\(edited\)|^Posts:|Hall of Famer|^crazyjoe02$", line):
             continue
+        line = line.replace("{", "(").replace("}", ")")
+        if line.count("(") > line.count(")"):                       # "(BullMoose via CIN"
+            line = re.sub(r"\(([^()]*?)(\s+via\b|$)", r"(\1)\2", line, count=1)
+        line = re.sub(r"(\bvia\s+[A-Z0-9]{2,3}(?:\s*,\s*[A-Z0-9]{2,3})*)\)\s*$", r"\1", line)  # "via SLB, NYY)"
+        line = line.rstrip(" .")                                       # "(owner)."
+        if not line:
+            continue
         parts = [p for p in re.split(r"\t+", line) if p.strip()]
         team_txt, pick_txt = (parts[0], parts[1] if len(parts) > 1 else None)
         if pending_team and len(parts) == 1 and split_pick(parts[0]):
@@ -125,6 +242,8 @@ def main(season, draft_path, excl_path=None):
         sp = split_pick(pick_txt)
         if not sp:
             continue                                             # deadline note, no pick made
+        if any(p_["Player"] == sp[0] for p_ in picks):
+            continue                                             # same pick listed again later in the thread
         pick_no += 1
         team = team_abbr(tm.group(1), season, eras)
         picks.append({"Season": season, "Round": rnd, "Pick": pick_no, "TeamAbbr": team["Abbr"],
