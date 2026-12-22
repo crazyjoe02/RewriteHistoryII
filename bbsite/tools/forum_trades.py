@@ -312,6 +312,13 @@ T = [
  (1971, "Pilots", ["the Angels 1st Round Pick in 1971"], "Indians", ["Manny Mota"]),
  (1971, "Twins", [P("Twins", 2, 1971)], "Reds", [P("Reds", 4, 1971), P("Reds", 2, 1973)]),
  (1971, "Dodgers", ["Enzo Hernandez"], "Yankees", ["Pete Mikkelsen", P("Yankees", 3, 1973)]),
+ # ---- 1972 ----
+ (1972, "Cardinals", [P("Cardinals", 1, 1972)], "Red Sox", [P("Red Sox", 1, 1974)]),
+ (1972, "Reds", ["Willie Crawford", "Frank Robinson", "Bob Bailey", P("Reds", 1, 1973)], "Angels", ["the Angels 1st Round Pick in 1972 (1.01)"]),
+ (1972, "Reds", ["Leo Cardenas", "the 1st Round Pick in 1972 (1.01)"], "Giants", ["the Giants 1st Round Pick in 1972 (1.02)", P("Giants", 1, 1973)]),
+ (1972, "Mets", ["the Mets 1st Round Pick in 1972 (1.04)"], "Phillies", ["Dave Cash"]),
+ (1972, "Phillies", ["Jose Cardenal", "the Phillies 4th Round Pick in 1972 (4.09)"], "Reds", ["Johnny Edwards", "the Reds 3rd Round Pick in 1972 (3.10)"]),
+ (1972, "Reds", ["Ted Abernathy"], "Red Sox", ["Tim McCarver"]),
 ]
 
 ALT = {"Dodgers": ["Robins"], "Robins": ["Dodgers"], "Braves": ["Bees"], "Bees": ["Braves"], "Reds": ["Redlegs"],

@@ -1,0 +1,106 @@
+Round 1
+Team	Pick
+San Francisco Giants (Ribbentrop) via CAL, CIN	Rick Reuschel, P
+Cincinnati Reds (crazyjoe02) via SFG	Buddy Bell, OF
+Cleveland Indians (cpmitchno1)	Jim Bibby, P
+Philadelphia Phillies (bingo_long) via NYM	Bob Boone, C
+Minnesota Twins (BullMoose)	Don Baylor, OF
+Boston Red Sox (JAMESA) via STL	Carlton Fisk, C
+Houston Astros (fabulous)	Derrel Thomas, 2B
+Boston Red Sox (JAMESA)	Dwight Evans, OF
+Kansas City Royals (jgaleo062066)	Jorge Orta, SS
+Cincinnati Reds (crazyjoe02)	Mike Caldwell, P
+Philadelphia Phillies (bingo_long)	Garry Maddox, OF
+Los Angeles Dodgers (20ks)	Burt Hooton, P
+Detroit Tigers (gbakker)	Ben Oglivie, OF
+Pittsburgh Pirates (BullMoose)	Rich Gossage, P
+Seattle Pilots (Copper13)	Wayne Twitchell, P
+New York Yankees (ortails)	Dick Tidrow, P
+
+Round 2
+Team	Pick
+California Angels (danidon)	Doug Rau, P
+San Francisco Giants (Ribbentrop)	Dick Woodson, P
+Cleveland Indians (cpmitchno1)	Eric Soderholm, 3B
+New York Mets (Disco Dogs)	Buzz Capra, P
+Minnesota Twins (BullMoose)	Dave Goltz, P
+St. Louis Cardinals (dn3524)	Lynn McGlothen, P
+Houston Astros (fabulous)	Randy Moffitt, P
+Boston Red Sox (JAMESA)	Bobby Darwin, OF
+Kansas City Royals (jgaleo062066)	Steve Busby, P
+Cincinnati Reds (crazyjoe02)	Pedro Borbon, P
+Philadelphia Phillies (bingo_long)	Mike Paul, P
+Los Angeles Dodgers (20ks)	Lee Lacy, 2B
+Detroit Tigers (gbakker)	Chuck Seelbach, P
+Pittsburgh Pirates (BullMoose)	Gene Clines, OF
+Seattle Pilots (Copper13)	Brock Davis, OF
+New York Yankees (ortails)	Fred Beene, P
+
+Round 3
+Team	Pick
+California Angels (danidon)	Tom Griffin, P
+San Francisco Giants (Ribbentrop)	Dave Rader, C
+Cleveland Indians (cpmitchno1)	Steve Yeager, C
+New York Mets (Disco Dogs)	Richie Scheinblum, OF
+Minnesota Twins (BullMoose)	Frank Howard. 1B
+St. Louis Cardinals (dn3524)	Ken Reitz, 3B
+Houston Astros (fabulous)	Bill Greif, P
+Boston Red Sox (JAMESA)	Frank Duffy, SS
+Kansas City Royals (jgaleo062066)	Scipio Spinks, P
+Philadelphia Phillies (bingo_long) via CIN	Wayne Garrett, 3B
+Philadelphia Phillies (bingo_long)	Tom Hutton, 1B
+Los Angeles Dodgers (20ks)	Johnny Oates, C
+Detroit Tigers (gbakker)	Bill Slayback, P
+Pittsburgh Pirates (BullMoose)	Phil Hennigan, P
+New York Yankees (ortails)	Larvell Blanks, 2B
+
+Round 4
+Team	Pick
+California Angels (danidon)	Randy Hundley, C
+San Francisco Giants (Ribbentrop)	Billy North, OF
+Cleveland Indians (cpmitchno1)	Roric Harrison, P
+New York Mets (Disco Dogs)	Glenn Borgmann, C
+Minnesota Twins (BullMoose)	Steve Barber, P
+Minnesota Twins (BullMoose) via STL	Mike Ferraro, 3B
+Houston Astros (fabulous)	Tim Cullen, 2B
+Kansas City Royals (jgaleo062066)	Ted Ford, OF
+Cincinnati Reds (crazyjoe02) via PHI	John Lowenstein, OF
+Detroit Tigers (gbakker)	Balor Moore, P
+Pittsburgh Pirates (BullMoose)	John Stephenson, C
+Seattle Pilots (Copper13)	Mike Hegan, 1B
+Los Angeles Dodgers (20ks) via NYY	Lerrin Lagrow, P
+
+Round 5 - All Players available to all teams
+Team	Pick
+California Angels (danidon)	Gary Matthews, OF
+San Francisco Giants (Ribbentrop)	Gene Michael, SS
+Minnesota Twins (BullMoose)	Ed Goodson, 1B
+St. Louis Cardinals (dn3524)	Jim Willoughby, P
+Houston Astros (fabulous)	Leroy Stanton, OF
+
+Round 6
+Team	Pick
+California Angels (danidon)	Brent Strom, P
+San Francisco Giants (Ribbentrop)	Darrel Chaney, SS
+Houston Astros (fabulous)	Dave Lemonds, P
+Pittsburgh Pirates (BullMoose)	Al Gallagher, 3B
+
+Round 7
+Team	Pick
+San Francisco Giants (Ribbentrop)	Tommie Agee, OF
+Pittsburgh Pirates (BullMoose)	Jerry Bell, P
+
+Round 8
+Team	Pick
+San Francisco Giants (Ribbentrop)	Jerry Morales, OF
+Pittsburgh Pirates (BullMoose)	Pete Richert, P
+
+Round 9
+Team	Pick
+San Francisco Giants (Ribbentrop)	George Culver, P
+Pittsburgh Pirates (BullMoose)	Rich Hand, P
+
+Round 10
+Team	Pick
+San Francisco Giants (Ribbentrop)	Dave Roberts, 3B
+Pittsburgh Pirates (BullMoose)	Celerino Sanchez, 3B
